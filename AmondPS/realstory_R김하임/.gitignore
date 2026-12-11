@@ -1,0 +1,4 @@
+# 환자 사진·환자 얼굴이 들어간 결과물은 저장소에 올리지 않음
+hero/img/main.jpg
+hero/img/sub*.jpg
+hero/*.png
