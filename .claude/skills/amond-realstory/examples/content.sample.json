@@ -1,0 +1,50 @@
+{
+  "title": "아몬드 논현 REAL STORY - 자연유착 & 비절개눈매교정 & 앞트임",
+  "theme": "blue",
+  "procedures": ["자연유착", "비절개눈매교정", "앞트임"],
+
+  "hero": {
+    "eyebrow": "눈매는 또렷하게, 분위기는 청순하게!",
+    "headline": "무쌍일땐 몰랐던 내 눈의 예쁨 ♡",
+    "photo": "img/hero.jpg",
+    "focus": "50% 30%",
+    "chips": ["앞트임", "비절개눈매교정", "자연유착"]
+  },
+
+  "before": {
+    "quote": "쌍꺼풀이 없는 눈인데 평소 졸려 보인다고 많이 듣고\n눈 뜰때도 힘이 들어가서 불편함이 컸어요.",
+    "photo": "img/before.jpg",
+    "focus": "50% 40%",
+    "eyeFocus": "50% 36%",
+    "labels": [
+      { "text": "답답한 무쌍 눈", "side": "left" },
+      { "text": "답답해 보이는 눈 앞머리", "side": "left" },
+      { "text": "흐릿해 보이는 눈매", "side": "right" }
+    ],
+    "prefix": "아몬드 논현 눈성형",
+    "joiner": "X"
+  },
+
+  "timeline": [
+    { "label": "BEFORE", "sub": "수술 전", "photo": "img/t0_before.jpg",
+      "text": "**평생 쌍꺼풀이 없는 무쌍**으로 살아왔는데\n어느 순간부터 눈 위에 변화를 주고 싶어지면서\n**쌍꺼풀 있는 눈이 궁금해졌어요.** 😊\n그래서 아몬드성형외과 논현점을 찾아갔어요!" },
+    { "label": "D-DAY", "sub": "수술 당일", "photo": "img/t1_dday.jpg",
+      "text": "**평생 없던 쌍꺼풀이 생기니까 신기해요!**\n눈 앞 실밥도 크게 티 나지 않고\n**생각보다 잘 어울리는 것 같아서**\n얼른 붓기 빠지길 기다리고 있어요😆" },
+    { "label": "7DAY", "sub": "수술 7일차", "photo": "img/t2_7day.jpg",
+      "text": "[후기 필요]" },
+    { "label": "2WEEK", "sub": "수술 2주차", "photo": "img/t3_2week.jpg",
+      "text": "[후기 필요]" },
+    { "label": "4WEEK", "sub": "수술 4주차", "photo": "img/t4_4week.jpg",
+      "text": "평생 무쌍으로 살아와서 쌍꺼풀이 갖고 싶었지만\n항상 어울릴지 걱정이 많았거든요😂\n**딱 어울리는 라인으로 잘 추천해주신 것 같아요!**\n예뻐지기도 하고, 눈 뜰때도 편해지고 정말 대만족입니다😍" }
+  ],
+
+  "closing": {
+    "hook": "답답하고 졸려보이는 몽고주름 무쌍 눈도\n나와 맞는 인아웃 쌍꺼풀로 예쁨 지수 UP ♡",
+    "before": "img/t0_before.jpg",
+    "after": "img/t4_4week.jpg"
+  },
+
+  "video": null,
+
+  "disclaimer": "※ 본 후기는 실제 환자분의 동의를 받아 게재하였으며, 개인에 따라 붓기·멍·비대칭 등 부작용이 발생할 수 있습니다."
+}
