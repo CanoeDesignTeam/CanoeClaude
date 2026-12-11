@@ -7,7 +7,7 @@
    ========================================================================== */
 
 .at-page { color: #4a4238; word-break: keep-all; overflow-wrap: break-word; }
-.at-page img { max-width: 100%; height: auto; display: block; }
+@layer base { .at-page img { max-width: 100%; height: auto; display: block; } } /* base 레이어: Tailwind h-full 등 유틸리티가 우선 */
 .at-wrap { max-width: 72rem; margin: 0 auto; padding: 0 1.5rem; }
 .at-wrap--sm { max-width: 56rem; }
 .at-sec { padding: 5rem 0; }
