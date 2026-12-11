@@ -13,3 +13,4 @@ body{width:1280px;height:720px;overflow:hidden;background:#000}
 .h{font-family:GM;letter-spacing:-0.04em;line-height:1;white-space:nowrap}
 .white{color:#fff;filter:drop-shadow(0 4px 0 rgba(0,0,0,.55)) drop-shadow(0 0 14px rgba(0,0,0,.8))}
 .badge{position:absolute;right:26px;top:22px;width:104px}
+@font-face{font-family:BHS;src:url(fonts/BlackHanSans-Regular.ttf)}
