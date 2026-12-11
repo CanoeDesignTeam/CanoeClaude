@@ -271,7 +271,7 @@
                     </ul>
                 </div>
                 <div class="slide-in-right at-face-img">
-                    <img src="../../img/alltite/alltite_face.jpg" alt="얼굴 라인 고민 부위" width="560" height="970" loading="lazy" class="w-full h-auto block scale-100 hover:scale-103 transition-transform duration-[1.5s] ease-[cubic-bezier(0.25,1,0.5,1)]">
+                    <img src="../../img/alltite/alltite_face.jpg" alt="얼굴 라인 고민 부위" width="1000" height="1000" loading="lazy" class="w-full h-auto block scale-100 hover:scale-103 transition-transform duration-[1.5s] ease-[cubic-bezier(0.25,1,0.5,1)]">
                 </div>
             </div>
         </div>
