@@ -4,3 +4,5 @@ hero/img/*.jpg
 !hero/img/rings.jpg
 !hero/img/paper.jpg
 hero/*.png
+bg_options/img/*.jpg
+bg_options/*.png
