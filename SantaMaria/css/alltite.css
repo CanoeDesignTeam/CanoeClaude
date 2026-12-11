@@ -11,7 +11,7 @@
 .at-wrap { max-width: 72rem; margin: 0 auto; padding: 0 1.5rem; }
 .at-wrap--sm { max-width: 56rem; }
 .at-sec { padding: 5rem 0; }
-.at-sec--tight { padding-top: 0; }
+.at-sec.at-sec--tight { padding-top: 0; }
 .at-bg-ivory { background: #fbfaf8; }
 .at-bg-cream { background: #f6f2ed; }
 .at-bg-sand { background: #e9e0d5; }
