@@ -1,0 +1,15 @@
+@font-face{font-family:GM;src:url(fonts/GmarketSansBold.woff)}
+@font-face{font-family:PB;src:url(fonts/Pretendard-Black.otf)}
+@font-face{font-family:PX;src:url(fonts/Pretendard-ExtraBold.otf)}
+@font-face{font-family:GG;src:url(fonts/Gaegu-Bold.ttf)}
+@font-face{font-family:MJ;src:url(fonts/NanumMyeongjo-ExtraBold.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1280px;height:720px;overflow:hidden;background:#000}
+.cv{position:relative;width:1280px;height:720px;overflow:hidden}
+.abs{position:absolute}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:brightness(.5) saturate(.9)}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 70% 35%,rgba(0,0,0,0) 30%,rgba(0,0,0,.55) 100%)}
+.btm{position:absolute;left:0;right:0;bottom:0;height:360px;background:linear-gradient(to bottom,rgba(0,0,0,0),rgba(0,0,0,.88) 70%,#000)}
+.h{font-family:GM;letter-spacing:-0.04em;line-height:1;white-space:nowrap}
+.white{color:#fff;filter:drop-shadow(0 4px 0 rgba(0,0,0,.55)) drop-shadow(0 0 14px rgba(0,0,0,.8))}
+.badge{position:absolute;right:26px;top:22px;width:104px}
