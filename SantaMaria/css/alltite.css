@@ -1,0 +1,212 @@
+@charset "utf-8";
+/* ==========================================================================
+   대치성모여성의원 · 피부클리닉 · 올타이트(Alltite) 상세
+   - 기존 sub 페이지(style.css / Tailwind) 위에 추가로 로드하는 페이지 전용 스타일
+   - 컬러/폰트는 기존 사이트 토큰을 그대로 사용
+     #4A4238(본문) #6A5445(브라운) #A58B74(포인트) #CDB8A3 #E9E0D5 #F5F0EB #F6F2ED #808080
+   ========================================================================== */
+
+.at-page { color: #4a4238; word-break: keep-all; overflow-wrap: break-word; }
+.at-page img { max-width: 100%; height: auto; display: block; }
+.at-wrap { max-width: 72rem; margin: 0 auto; padding: 0 1.5rem; }
+.at-wrap--sm { max-width: 56rem; }
+.at-sec { padding: 5rem 0; }
+.at-sec--tight { padding-top: 0; }
+.at-bg-ivory { background: #fbfaf8; }
+.at-bg-cream { background: #f6f2ed; }
+.at-bg-sand { background: #e9e0d5; }
+.at-bg-mist { background: #f5f0eb; }
+.at-bg-brown { background: #6a5445; }
+.at-bg-dark { background: #4a4238; }
+.at-obj-top { object-position: 50% 28%; }
+@media (min-width: 768px) { .at-closing { min-height: 520px; } }
+.at-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+/* 섹션 타이틀 (기존 intro 타이틀과 동일 톤) */
+.at-head { text-align: center; margin: 0 auto 3.5rem; }
+.at-head--left { text-align: left; margin-left: 0; }
+.at-eyebrow { display: block; margin-bottom: 1rem; font-size: 10px; letter-spacing: .3em; text-transform: uppercase; color: #6a5445; }
+.at-title { font-size: 1.5rem; line-height: 1.4; color: #4a4238; font-weight: 400; }
+.at-title strong, .at-title em { font-weight: 500; font-style: normal; color: #6a5445; }
+.at-title sup { font-size: .45em; vertical-align: top; position: relative; top: .35em; margin-left: .3em; color: #a58b74; letter-spacing: 0; }
+.at-bar { width: 2rem; height: 1px; background: rgba(106, 84, 69, .4); margin: 1.5rem auto; }
+.at-head--left .at-bar { margin-left: 0; }
+.at-lead { font-size: 1rem; line-height: 1.75; color: rgba(74, 66, 56, .8); }
+.at-lead strong { font-weight: 500; color: #6a5445; }
+.at-on-dark .at-eyebrow { color: #cdb8a3; }
+.at-on-dark .at-title { color: #e9e0d5; }
+.at-on-dark .at-title strong, .at-on-dark .at-title em { color: #fff; }
+.at-on-dark .at-bar { background: rgba(205, 184, 163, .5); }
+.at-on-dark .at-lead { color: #cdb8a3; }
+.at-on-dark .at-lead strong { color: #e9e0d5; }
+
+/* 리스트 블럭 안 이미지 비율 */
+.at-cover { width: 100%; aspect-ratio: 4 / 3.4; object-fit: cover; object-position: 50% 18%; }
+
+/* ---------- 이런 점이 아쉬웠다면 ---------- */
+.at-worry { max-width: 44rem; margin: 0 auto; background: #fff; border: 1px solid rgba(74, 66, 56, .05); box-shadow: 0 0 10px 3px rgba(0, 0, 0, .03); }
+.at-worry li { padding: 1.25rem 1.5rem; text-align: center; font-size: 1rem; line-height: 1.6; color: #808080; }
+.at-worry li + li { border-top: 1px solid rgba(74, 66, 56, .08); }
+.at-worry strong { font-weight: 500; color: #6a5445; }
+
+/* ---------- 전후 케이스 ---------- */
+.at-cases { display: grid; grid-template-columns: 1fr; gap: 3rem 2.5rem; }
+.at-case-no { display: flex; align-items: center; gap: .75rem; margin-bottom: 1rem; font-size: 12px; letter-spacing: .2em; color: #a58b74; }
+.at-case-no::after { content: ""; flex: 1; height: 1px; background: rgba(106, 84, 69, .25); }
+.at-pair { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+.at-pair figure { margin: 0; overflow: hidden; }
+.at-pair img { width: 100%; aspect-ratio: 345 / 400; object-fit: cover; transition: transform 1.5s cubic-bezier(.25, 1, .5, 1); }
+.at-pair figure:hover img { transform: scale(1.03); }
+.at-pair figcaption { padding-top: .75rem; text-align: center; font-size: 14px; color: #808080; }
+.at-note { margin-top: 1.5rem; font-size: 12px; color: #a0a0a0; text-align: right; }
+
+.at-quote { position: relative; max-width: 40rem; margin: 4.5rem auto 0; padding: 2.75rem 1.5rem; text-align: center; font-size: 1.25rem; line-height: 1.6; color: #4a4238; }
+.at-quote strong { font-weight: 500; color: #6a5445; }
+.at-quote i { position: absolute; width: 22px; height: 22px; border-color: #a58b74; border-style: solid; border-width: 0; }
+.at-quote i:nth-child(1) { top: 0; left: 0; border-top-width: 1px; border-left-width: 1px; }
+.at-quote i:nth-child(2) { top: 0; right: 0; border-top-width: 1px; border-right-width: 1px; }
+.at-quote i:nth-child(3) { bottom: 0; left: 0; border-bottom-width: 1px; border-left-width: 1px; }
+.at-quote i:nth-child(4) { bottom: 0; right: 0; border-bottom-width: 1px; border-right-width: 1px; }
+
+/* ---------- 선택해야 하는 이유 (4 points) ---------- */
+.at-points { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.at-point { position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 2rem 1rem; background: #fff; border: 1px solid rgba(74, 66, 56, .05); transition: box-shadow .5s ease-out, border-color .5s ease-out; }
+.at-point::before { content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 2px; background: #6a5445; transform: scaleX(0); transform-origin: left; transition: transform .5s; }
+.at-point:hover { border-color: rgba(106, 84, 69, .2); box-shadow: 0 12px 30px rgba(106, 84, 69, .06); }
+.at-point:hover::before { transform: scaleX(1); }
+.at-ico { width: 72px; height: 72px; margin-bottom: 1.25rem; color: #a58b74; }
+.at-point h3 { font-size: 1.125rem; line-height: 1.45; color: #6a5445; font-weight: 500; margin-bottom: .75rem; }
+.at-point p { font-size: 14px; line-height: 1.65; color: #808080; }
+.at-point small { display: block; margin-top: .5rem; font-size: 12px; color: #a0a0a0; }
+
+/* ---------- DLTD 한눈에 보기 ---------- */
+.at-cmp { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+.at-cmp-card { background: #fff; border: 1px solid rgba(74, 66, 56, .05); box-shadow: 0 4px 25px rgba(0, 0, 0, .03); padding: 2rem 1.5rem; }
+.at-cmp-card.is-on { border-color: rgba(106, 84, 69, .25); }
+.at-tag { display: inline-block; padding: .4rem 1rem; font-size: 1rem; letter-spacing: .02em; color: #fff; background: #9a918a; }
+.at-tag.is-on { background: #6a5445; }
+.at-bul { margin: 1.25rem 0 1.75rem; }
+.at-bul li { position: relative; padding-left: 1rem; font-size: 1rem; line-height: 1.7; color: #808080; }
+.at-bul li::before { content: ""; position: absolute; left: 0; top: .72em; width: 4px; height: 4px; background: #a58b74; }
+.at-bul strong { font-weight: 500; color: #6a5445; }
+.at-diag { display: grid; grid-template-columns: 1fr 3.75rem; gap: .75rem; align-items: stretch; }
+.at-diag ol { position: relative; }
+.at-diag li { position: absolute; left: 0; transform: translateY(-50%); font-size: 13px; line-height: 1; color: #b5aca4; white-space: nowrap; }
+.at-diag li.is-on { color: #6a5445; font-weight: 600; }
+
+/* ---------- Frame Effect ---------- */
+.at-figure { margin: 0 auto; max-width: 860px; overflow: hidden; }
+.at-band { padding: 3rem 1.5rem; text-align: center; font-size: 1.375rem; line-height: 1.5; color: #e9e0d5; }
+.at-band strong { font-weight: 500; color: #fff; }
+
+/* ---------- 얼굴 고민 포인트 ---------- */
+.at-face { display: grid; grid-template-columns: 1fr; gap: 2.5rem; align-items: center; }
+.at-face-img { overflow: hidden; }
+.at-face-list li { display: flex; gap: .9rem; padding: 1.1rem 0; border-top: 1px solid rgba(74, 66, 56, .1); font-size: 1rem; line-height: 1.6; color: #808080; }
+.at-face-list li:last-child { border-bottom: 1px solid rgba(74, 66, 56, .1); }
+.at-face-list li::before { content: ""; flex: none; width: 8px; height: 8px; margin-top: .55em; background: #6a5445; }
+.at-face-list em { font-style: normal; font-weight: 500; color: #a58b74; }
+
+/* ---------- POINT 1~4 ---------- */
+.at-pt { display: grid; grid-template-columns: 1fr; gap: 2.5rem; align-items: center; }
+.at-pt-no { display: flex; align-items: center; gap: .75rem; margin-bottom: 1.25rem; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: #a58b74; }
+.at-pt-no { flex-wrap: wrap; row-gap: .25rem; }
+.at-pt-no b { font-weight: 600; color: #6a5445; white-space: nowrap; }
+.at-pt-no::after { content: ""; flex: 1; max-width: 6rem; height: 1px; background: rgba(106, 84, 69, .3); }
+.at-pt h3 { font-size: 1.5rem; line-height: 1.4; color: #6a5445; font-weight: 400; margin-bottom: 1.5rem; }
+.at-pt p { font-size: 1rem; line-height: 1.75; color: #808080; }
+.at-pt p + p { margin-top: 1rem; }
+.at-pt p strong { font-weight: 500; color: #6a5445; }
+.at-pt-media { overflow: hidden; }
+.at-pt-media img { transition: transform 1.5s cubic-bezier(.25, 1, .5, 1); }
+.at-pt-media:hover img { transform: scale(1.03); }
+.at-pt--rev .at-pt-media { order: 0; }
+
+/* POINT 2 그래프 */
+.at-chart { background: #fff; border: 1px solid rgba(74, 66, 56, .05); box-shadow: 0 4px 25px rgba(0, 0, 0, .03); padding: 1.5rem 1rem 1rem; }
+.at-legend { display: flex; flex-direction: column; gap: .4rem; margin-bottom: 1rem; font-size: 13px; color: #a0a0a0; }
+.at-legend span { display: flex; align-items: center; gap: .5rem; }
+.at-legend b { font-weight: 500; color: #4a4238; }
+.at-legend i { flex: none; width: 12px; height: 12px; }
+.at-chart svg { width: 100%; height: auto; display: block; overflow: visible; }
+
+/* POINT 4 조직 일러스트 */
+.at-tissue { position: relative; max-width: 34rem; margin: 0 auto; }
+.at-tissue-img { position: relative; width: 100%; max-width: 280px; margin: 0 auto; }
+.at-mk { position: absolute; left: 76%; width: 14px; height: 14px; margin: -7px 0 0 -7px; background: #6a5445; border: 3px solid #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, .08); }
+.at-tissue-co { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem; margin-top: 1.5rem; }
+.at-tissue-co li { font-size: 14px; line-height: 1.55; color: #808080; }
+.at-tissue-co b { display: block; margin-bottom: .2rem; font-size: 1rem; font-weight: 500; color: #6a5445; }
+
+/* ---------- 에너지별 비교 ---------- */
+.at-tbl { width: 100%; max-width: 720px; border-collapse: collapse; table-layout: fixed; margin: 2.5rem auto 0; background: #fff; }
+.at-tbl th, .at-tbl td { padding: 1.1rem .5rem; text-align: center; vertical-align: middle; font-size: 14px; line-height: 1.6; color: #808080; border-bottom: 1px solid rgba(74, 66, 56, .1); }
+.at-tbl thead th { font-size: 1rem; font-weight: 500; color: #4a4238; border-bottom-color: rgba(74, 66, 56, .35); }
+.at-tbl .is-on { background: #6a5445; color: #f5f0eb; border-bottom-color: rgba(255, 255, 255, .18); }
+.at-tbl thead .is-on { color: #fff; }
+
+/* ---------- 눈으로 확인한 Frame Effect (dark) ---------- */
+.at-dark-line { display: inline-block; padding: .65rem 1.5rem; border-top: 1px solid rgba(205, 184, 163, .35); border-bottom: 1px solid rgba(205, 184, 163, .35); font-size: 14px; color: #cdb8a3; }
+.at-proof { max-width: 44rem; margin: 3rem auto 0; padding: 1.75rem 1.5rem; text-align: center; background: rgba(255, 255, 255, .05); border: 1px solid rgba(205, 184, 163, .15); }
+.at-proof p { font-size: 14px; line-height: 1.7; color: #e9e0d5; }
+.at-proof p + p { margin-top: .75rem; font-size: 12px; color: rgba(205, 184, 163, .7); }
+
+/* ---------- Q&A ---------- */
+.at-qa { max-width: 56rem; margin: 0 auto; border-top: 1px solid #4a4238; }
+.at-qa > div { padding: 1.75rem 0; border-bottom: 1px solid rgba(74, 66, 56, .15); }
+.at-qa dt { display: flex; align-items: baseline; gap: .75rem; font-size: 1.0625rem; line-height: 1.5; font-weight: 500; color: #4a4238; }
+.at-qa dt span { flex: none; font-family: "Theano Didot", serif; font-size: 1.5rem; line-height: 1; color: #a58b74; }
+.at-qa dd { margin: .75rem 0 0; padding-left: 2rem; font-size: 15px; line-height: 1.75; color: #808080; }
+.at-qa dd small { font-size: inherit; color: #b5aca4; }
+
+/* ---------- 마무리 ---------- */
+.at-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 2rem; }
+.at-chips span { padding: .45rem 1rem; font-size: 14px; color: #6a5445; background: #e9e0d5; }
+.at-chips span:first-child { color: #e9e0d5; background: transparent; border: 1px solid rgba(233, 224, 213, .5); }
+
+/* ---------- 반응형 ---------- */
+@media (min-width: 640px) {
+    .at-sec { padding: 7rem 0; }
+    .at-eyebrow { font-size: 12px; }
+    .at-title { font-size: 1.875rem; }
+    .at-lead { font-size: 1.125rem; }
+    .at-worry li { font-size: 1.0625rem; padding: 1.4rem 2rem; }
+    .at-cases { grid-template-columns: 1fr 1fr; }
+    .at-quote { font-size: 1.5rem; padding: 3rem 2rem; }
+    .at-point { padding: 2.5rem 1.5rem; }
+    .at-point h3 { font-size: 1.25rem; }
+    .at-point p { font-size: 15px; }
+    .at-cmp-card { padding: 2.5rem 2.25rem; }
+    .at-band { font-size: 1.75rem; padding: 3.5rem 1.5rem; }
+    .at-pt h3 { font-size: 1.875rem; }
+    .at-pt p { font-size: 1.125rem; }
+    .at-tbl th, .at-tbl td { font-size: 1rem; padding: 1.5rem 1rem; }
+    .at-tbl thead th { font-size: 1.125rem; }
+    .at-legend { flex-direction: row; flex-wrap: wrap; gap: .4rem 1.5rem; }
+    .at-chart { padding: 2rem 1.75rem 1.5rem; }
+    .at-qa dt { font-size: 1.25rem; }
+    .at-qa dt span { font-size: 1.875rem; }
+    .at-qa dd { font-size: 1rem; padding-left: 2.6rem; }
+    .at-proof { padding: 2.25rem 2.5rem; }
+}
+@media (min-width: 768px) {
+    .at-cmp { grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .at-face { grid-template-columns: 1fr 1.1fr; gap: 4rem; }
+    .at-face .at-head { margin-bottom: 2.5rem; }
+    .at-pt { grid-template-columns: 1fr 1fr; gap: 4rem; }
+    .at-pt--rev .at-pt-media { order: 2; }
+}
+@media (min-width: 1024px) {
+    .at-sec { padding: 8rem 0; }
+    .at-title { font-size: 2.25rem; }
+    .at-points { grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+    .at-point { padding: 3rem 1.5rem; }
+    .at-ico { width: 84px; height: 84px; }
+    /* 조직 일러스트: 콜아웃을 레이어 위치에 정렬 */
+    .at-tissue { max-width: none; }
+    .at-tissue-img { width: 58%; max-width: none; margin: 0; }
+    .at-tissue-co { display: block; position: absolute; top: 0; bottom: 0; left: 64%; right: 0; margin: 0; }
+    .at-tissue-co li { position: absolute; left: 0; right: 0; transform: translateY(-.8em); }
+    .at-tissue-co li::before { content: ""; position: absolute; top: .8em; right: calc(100% + 6px); width: 50%; border-top: 1px dashed #a58b74; }
+    .at-tissue-co b { display: inline; margin-right: .4rem; }
+}
