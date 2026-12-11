@@ -1,4 +1,6 @@
-# 환자 사진·환자 얼굴이 들어간 결과물은 저장소에 올리지 않음
-hero/img/main.jpg
-hero/img/sub*.jpg
+# 환자 사진·환자 얼굴이 들어간 결과물은 저장소에 올리지 않음 (배경·소품 이미지만 커밋)
+hero/img/*.jpg
+!hero/img/plate.jpg
+!hero/img/rings.jpg
+!hero/img/paper.jpg
 hero/*.png
