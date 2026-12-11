@@ -18,7 +18,8 @@
 .at-bg-mist { background: #f5f0eb; }
 .at-bg-brown { background: #6a5445; }
 .at-bg-dark { background: #4a4238; }
-.at-obj-top { object-position: 50% 28%; }
+.at-obj-face { object-position: 50% 24%; }   /* 모델 얼굴 중앙 */
+.at-obj-device { object-position: 50% 6%; } /* 장비 헤드(스크린) 노출 */
 @media (min-width: 768px) { .at-closing { min-height: 520px; } }
 .at-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 
@@ -42,10 +43,13 @@
 
 /* 리스트 블럭 안 이미지 비율 */
 .at-cover { width: 100%; aspect-ratio: 4 / 3.4; object-fit: cover; object-position: 50% 18%; }
+.at-cover--face { object-position: 50% 0; } /* 모델 얼굴 중앙 */
 
 /* ---------- 이런 점이 아쉬웠다면 ---------- */
-.at-worry { max-width: 44rem; margin: 0 auto; background: #fff; border: 1px solid rgba(74, 66, 56, .05); box-shadow: 0 0 10px 3px rgba(0, 0, 0, .03); }
-.at-worry li { padding: 1.25rem 1.5rem; text-align: center; font-size: 1rem; line-height: 1.6; color: #808080; }
+.at-worry-wrap { display: grid; grid-template-columns: 1fr; gap: 0; max-width: 44rem; margin: 0 auto; }
+.at-worry { display: flex; flex-direction: column; background: #fff; border: 1px solid rgba(74, 66, 56, .05); box-shadow: 0 0 10px 3px rgba(0, 0, 0, .03); }
+.at-worry + .at-worry { border-top: 0; }
+.at-worry li { flex: 1; display: flex; align-items: center; justify-content: center; padding: 1.25rem 1.5rem; text-align: center; font-size: 1rem; line-height: 1.6; color: #808080; }
 .at-worry li + li { border-top: 1px solid rgba(74, 66, 56, .08); }
 .at-worry strong { font-weight: 500; color: #6a5445; }
 
@@ -99,9 +103,17 @@
 .at-band { padding: 3rem 1.5rem; text-align: center; font-size: 1.375rem; line-height: 1.5; color: #e9e0d5; }
 .at-band strong { font-weight: 500; color: #fff; }
 
+/* ---------- Frame Effect 2단 ---------- */
+.at-split { display: grid; grid-template-columns: 1fr; gap: 2.5rem; align-items: center; }
+.at-split-media { margin: 0; overflow: hidden; }
+.at-split-media img { width: 100%; transition: transform 1.5s cubic-bezier(.25, 1, .5, 1); }
+.at-split-media:hover img { transform: scale(1.03); }
+.at-split .at-head { margin-bottom: 0; }
+.at-title-tag { display: inline-block; vertical-align: middle; margin: -.2em 0 0 .35em; padding: .3em .6em; font-size: 13px; line-height: 1; letter-spacing: .02em; font-weight: 500; color: #fff; background: #a58b74; }
+
 /* ---------- 얼굴 고민 포인트 ---------- */
 .at-face { display: grid; grid-template-columns: 1fr; gap: 2.5rem; align-items: center; }
-.at-face-img { overflow: hidden; }
+.at-face-img { overflow: hidden; max-width: 27.5rem; width: 100%; margin: 0 auto; }
 .at-face-list li { display: flex; gap: .9rem; padding: 1.1rem 0; border-top: 1px solid rgba(74, 66, 56, .1); font-size: 1rem; line-height: 1.6; color: #808080; }
 .at-face-list li:last-child { border-bottom: 1px solid rgba(74, 66, 56, .1); }
 .at-face-list li::before { content: ""; flex: none; width: 8px; height: 8px; margin-top: .55em; background: #6a5445; }
@@ -132,6 +144,7 @@
 
 /* POINT 4 조직 일러스트 */
 .at-tissue { position: relative; max-width: 34rem; margin: 0 auto; }
+.at-tissue.at-chart { padding: 1.5rem; }
 .at-tissue-img { position: relative; width: 100%; max-width: 280px; margin: 0 auto; }
 .at-mk { position: absolute; left: 76%; width: 14px; height: 14px; margin: -7px 0 0 -7px; background: #6a5445; border: 3px solid #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, .08); }
 .at-tissue-co { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem; margin-top: 1.5rem; }
@@ -189,7 +202,12 @@
     .at-qa dd { font-size: 1rem; padding-left: 2.6rem; }
     .at-proof { padding: 2.25rem 2.5rem; }
 }
+@media (min-width: 640px) {
+    .at-worry-wrap { grid-template-columns: 1fr 1fr; gap: 1rem; max-width: 64rem; }
+    .at-worry + .at-worry { border-top: 1px solid rgba(74, 66, 56, .05); }
+}
 @media (min-width: 768px) {
+    .at-split { grid-template-columns: 1.15fr 1fr; gap: 4rem; }
     .at-cmp { grid-template-columns: 1fr 1fr; gap: 2rem; }
     .at-face { grid-template-columns: 1fr 1.1fr; gap: 4rem; }
     .at-face .at-head { margin-bottom: 2.5rem; }
@@ -204,9 +222,9 @@
     .at-ico { width: 84px; height: 84px; }
     /* 조직 일러스트: 콜아웃을 레이어 위치에 정렬 */
     .at-tissue { max-width: none; }
-    .at-tissue-img { width: 58%; max-width: none; margin: 0; }
-    .at-tissue-co { display: block; position: absolute; top: 0; bottom: 0; left: 64%; right: 0; margin: 0; }
+    .at-tissue-img { width: 50%; max-width: none; margin: 0; }
+    .at-tissue-co { display: block; position: absolute; top: 1.5rem; bottom: 1.5rem; left: calc(1.5rem + (100% - 3rem) * .56); right: 1.5rem; margin: 0; }
     .at-tissue-co li { position: absolute; left: 0; right: 0; transform: translateY(-.8em); }
-    .at-tissue-co li::before { content: ""; position: absolute; top: .8em; right: calc(100% + 6px); width: 50%; border-top: 1px dashed #a58b74; }
+    .at-tissue-co li::before { content: ""; position: absolute; top: .8em; right: calc(100% + 6px); width: calc(41% - 14px); border-top: 1px dashed #a58b74; }
     .at-tissue-co b { display: inline; margin-right: .4rem; }
 }
