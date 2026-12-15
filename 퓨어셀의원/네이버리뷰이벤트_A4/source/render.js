@@ -1,0 +1,6 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1240,height:1754},deviceScaleFactor:2});
+await p.goto('file://'+process.argv[2],{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);
+console.log(await p.evaluate(()=>[...document.fonts].filter(f=>f.status=='loaded').map(f=>f.family).filter((v,i,a)=>a.indexOf(v)==i).join(',')));
+console.log('bottom of last card', await p.evaluate(()=>document.querySelector('.benefit').getBoundingClientRect().bottom));
+await p.screenshot({path:process.argv[3]});await b.close();})();

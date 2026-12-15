@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&display=block">
+<style>
+  :root{
+    --plum:#6E4548; --plum-d:#4E3033; --mauve:#7F666A; --rose:#C8A9A4;
+    --blush:#F1E4E1; --card:rgba(255,251,250,.93); --hl:#F3DCDD; --ink:#3E2A2C;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1240px;height:1754px}
+  body{font-family:Pretendard,sans-serif;color:var(--ink);background:url(bg.jpg) center/cover no-repeat;position:relative;overflow:hidden;-webkit-font-smoothing:antialiased}
+
+  /* watermark like color reference */
+  .wm{position:absolute;right:-170px;top:250px;width:620px;opacity:.07}
+
+  header{text-align:center;padding-top:70px}
+  .logo{height:74px}
+  .eyebrow{margin-top:36px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:40px;letter-spacing:.02em;color:var(--mauve)}
+  h1{margin-top:4px;font-size:90px;font-weight:800;letter-spacing:-.02em;color:var(--plum-d);line-height:1.12}
+  .sub{margin-top:18px;font-size:30px;font-weight:500;color:var(--mauve);letter-spacing:-.01em}
+  .sub b{font-weight:700;color:var(--plum)}
+
+  .wrap{width:1000px;margin:8px auto 0}
+  .card{background:var(--card);margin-top:26px;box-shadow:0 10px 40px rgba(110,69,72,.10)}
+  .bar{background:var(--mauve);color:#fff;text-align:center;font-size:34px;font-weight:600;height:68px;line-height:68px;letter-spacing:-.01em}
+  .bar em{font-style:normal;color:#F6D9DA}
+
+  /* card 1 */
+  .qr-body{display:flex;align-items:center;justify-content:center;gap:70px;padding:34px 60px 34px}
+  .place{width:400px}
+  .place .tag{display:inline-block;font-size:30px;font-weight:700;color:var(--plum-d);background:linear-gradient(transparent 55%,var(--hl) 55%);padding:0 6px;margin-bottom:22px}
+  .pc{background:#fff;border:2px solid #EADCDA;border-radius:22px;padding:26px 28px 22px}
+  .pc .nm{font-size:30px;font-weight:700;color:#222}
+  .pc .nm small{font-size:20px;font-weight:500;color:#9A8C8D;margin-left:8px}
+  .pc .addr{font-size:19px;color:#9A8C8D;margin-top:6px}
+  .pc .btns{display:flex;justify-content:space-between;align-items:center;margin-top:22px;padding:0 6px}
+  .pc .b{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:18px;color:#8A7C7D}
+  .pc .b i{width:52px;height:52px;border-radius:50%;border:2px solid #E3D6D4;display:flex;align-items:center;justify-content:center}
+  .pc .b.on i{width:96px;height:96px;border:3px solid var(--plum);background:#FBF1F1;position:relative}
+  .pc .b.on span{color:var(--plum);font-weight:700;font-size:21px}
+  .tap{position:absolute;right:-26px;bottom:-30px;width:58px}
+  .qr{text-align:center}
+  .qr .frame{width:300px;height:300px;padding:24px;background:#fff;border:3px solid var(--plum);border-radius:26px}
+  .qr .frame svg{width:100%;height:100%;display:block}
+  .qr .frame path{fill:var(--ink)}
+  .qr p{margin-top:16px;font-size:22px;color:var(--mauve);font-weight:500}
+
+  /* card 2 */
+  .steps{display:flex;align-items:center;justify-content:center;gap:34px;padding:30px 40px 32px}
+  .step{display:flex;align-items:center;gap:22px}
+  .ico{width:96px;height:96px;border-radius:24px;background:var(--blush);display:flex;align-items:center;justify-content:center;flex:none}
+  .step .n{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:500;color:var(--plum);letter-spacing:.06em}
+  .step .t{font-size:28px;font-weight:600;color:var(--ink);line-height:1.35;letter-spacing:-.02em}
+  .step .t b{background:linear-gradient(transparent 55%,var(--hl) 55%);font-weight:800;color:var(--plum-d)}
+  .arrow{flex:none;width:40px;height:40px;border-radius:50%;background:var(--rose);display:flex;align-items:center;justify-content:center}
+
+  /* card 3 – benefit area left blank on request */
+  .benefit .bar{height:auto;line-height:1.35;padding:18px 0 16px;font-size:31px}
+  .benefit .blank{height:220px}
+
+  footer{position:absolute;left:0;right:0;bottom:44px;text-align:center;font-size:18px;color:rgba(78,48,51,.6);letter-spacing:.02em}
+</style>
+</head>
+<body>
+
+  <header>
+    <img class="logo" src="logo.png" alt="퓨어셀의원">
+    <div class="eyebrow">Naver Place Review Event</div>
+    <h1>네이버 리뷰 이벤트</h1>
+    <p class="sub">퓨어셀의원 <b>네이버 플레이스</b>에 소중한 후기를 남겨주세요</p>
+  </header>
+
+  <div class="wrap">
+    <section class="card">
+      <div class="bar">QR 찍고 <em>리뷰 작성</em> 바로가기</div>
+      <div class="qr-body">
+        <div class="place">
+          <span class="tag">플레이스 저장도 꾸욱~!</span>
+          <div class="pc">
+            <div class="nm">퓨어셀의원</div>
+            <div class="addr">NAVER PLACE</div>
+            <div class="btns">
+              <div class="b on"><i>
+                <svg width="50" height="50" viewBox="0 0 24 24"><path fill="#6E4548" d="M12 2.6l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg>
+                <svg class="tap" viewBox="0 0 64 70"><path d="M22 6c3.3 0 6 2.7 6 6v18l3-.6c2.2-.4 4.5.5 5.6 2.4l.4.7 2.4-.4c2.3-.4 4.6.7 5.6 2.8l2.6-.3c3.2-.3 6 2.1 6.2 5.3l.6 12.3c.3 6.5-3.6 12.5-9.7 14.8L39 72H25l-9.6-15.2-8-10.4c-1.9-2.4-1.4-5.9 1.1-7.8 2.3-1.7 5.5-1.4 7.4.7l2.1 2.4V12c0-3.3 2.7-6 6-6z" fill="#fff" stroke="#4E3033" stroke-width="3" stroke-linejoin="round"/></svg>
+              </i><span>저장</span></div>
+              <div class="b"><i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#9A8C8D" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></i>길찾기</div>
+              <div class="b"><i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#9A8C8D" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg></i>리뷰</div>
+              <div class="b"><i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#9A8C8D" stroke-width="2"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></i>공유</div>
+            </div>
+          </div>
+        </div>
+        <div class="qr">
+          <div class="frame">QR_SVG</div>
+          <p>휴대폰 카메라로 스캔해 주세요</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="bar">리뷰 작성 <em>조건</em></div>
+      <div class="steps">
+        <div class="step">
+          <div class="ico"><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#6E4548" stroke-width="1.7" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><circle cx="8.5" cy="9.5" r="1.8"/><path d="M3.5 17l5-5 4 4 3-3 5 5"/></svg></div>
+          <div><div class="n">STEP 01</div><div class="t"><b>사진</b>을 첨부해 주세요</div></div>
+        </div>
+        <div class="arrow"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M8 4l8 8-8 8" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="step">
+          <div class="ico"><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#6E4548" stroke-width="1.7" stroke-linejoin="round"><path d="M15.5 4.5l4 4L9 19l-5 1 1-5z"/><path d="M13.5 6.5l4 4"/></svg></div>
+          <div><div class="n">STEP 02</div><div class="t">내용을 <b>75자 이상</b><br>작성해 주세요</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card benefit">
+      <div class="bar">퓨어셀의원 <em>네이버 플레이스 리뷰</em> 남기고!<br>혜택 받아가세요! ☺</div>
+      <div class="blank"></div>
+    </section>
+  </div>
+</body>
+</html>
