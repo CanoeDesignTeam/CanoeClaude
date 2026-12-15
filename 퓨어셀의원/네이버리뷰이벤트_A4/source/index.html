@@ -7,15 +7,15 @@
 <style>
   :root{
     --plum:#6E4548; --plum-d:#4E3033; --mauve:#7F666A; --rose:#C8A9A4;
-    --blush:#F1E4E1; --card:rgba(255,251,250,.93); --hl:#F3DCDD; --ink:#3E2A2C;
+    --blush:#F1E4E1; --card:#FFFAF9; --hl:#F3DCDD; --ink:#3E2A2C;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{width:1240px;height:1754px}
-  body{font-family:Pretendard,sans-serif;color:var(--ink);background:url(bg.jpg) center/cover no-repeat;position:relative;overflow:hidden;-webkit-font-smoothing:antialiased}
+  body{font-family:Pretendard,sans-serif;color:var(--ink);background:url(bg_paper.jpg) center/cover no-repeat;position:relative;overflow:hidden;-webkit-font-smoothing:antialiased}
 
   /* watermark like color reference */
-  .wm{position:absolute;right:-170px;top:250px;width:620px;opacity:.07}
 
+  .wm{position:absolute;right:-150px;bottom:-60px;width:820px;opacity:.09;pointer-events:none;z-index:0}
   header{text-align:center;padding-top:70px}
   .logo{height:58px}
   .eyebrow{margin-top:36px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:40px;letter-spacing:.02em;color:var(--mauve)}
@@ -23,7 +23,7 @@
   .sub{margin-top:18px;font-size:30px;font-weight:500;color:var(--mauve);letter-spacing:-.01em}
   .sub b{font-weight:700;color:var(--plum)}
 
-  .wrap{width:1000px;margin:96px auto 0}
+  .wrap{width:1000px;margin:96px auto 0;position:relative;z-index:1}
   .card{background:var(--card);margin-top:26px;box-shadow:0 10px 40px rgba(110,69,72,.10)}
   .bar{background:var(--mauve);color:#fff;text-align:center;font-size:34px;font-weight:600;height:68px;line-height:68px;letter-spacing:-.01em}
   .bar em{font-style:normal;color:#F6D9DA}
@@ -69,6 +69,7 @@
 </style>
 </head>
 <body>
+  <img class="wm" src="symbol.png" alt="">
 
   <header>
     <img class="logo" src="logo.png" alt="퓨어셀의원">
