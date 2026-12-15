@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <title>청담피어봄의원 주차안내 40x45cm</title>
 <style>
-  @font-face { font-family: 'Pretendard'; font-weight: 400; src: url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/public/static/Pretendard-Regular.otf'); }
   @font-face { font-family: 'Pretendard'; font-weight: 500; src: url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/public/static/Pretendard-Medium.otf'); }
   @font-face { font-family: 'Pretendard'; font-weight: 600; src: url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/public/static/Pretendard-SemiBold.otf'); }
   @font-face { font-family: 'Pretendard'; font-weight: 700; src: url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/public/static/Pretendard-Bold.otf'); }
@@ -12,78 +11,69 @@
 
   :root {
     --burgundy: #762128;   /* 로고 컬러 (AI 원본 RGB 118/33/40) */
-    --burgundy-deep: #5A161C;
-    --blush: #F4E9E7;
     --rose-line: #E2CBC8;
     --ink: #3A2426;
   }
   @page { size: 400mm 450mm; margin: 0; }
   html, body { margin: 0; padding: 0; }
   body { font-family: 'Pretendard', sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  .sign { position: relative; width: 400mm; height: 450mm; overflow: hidden; display: flex; flex-direction: column; align-items: stretch; box-sizing: border-box; }
-  .sign img { display: block; }
+  .sign { position: relative; width: 400mm; height: 450mm; overflow: hidden; display: flex; flex-direction: column; box-sizing: border-box; }
 
-  /* ---------- A안 : 화이트 베이스 ---------- */
-  .A { background: #fff; color: var(--ink); }
-  .A .head { height: 126mm; display: flex; align-items: center; justify-content: center; }
-  .A .head img { width: 268mm; }
-  .A .band { background: var(--burgundy); color: #fff; height: 104mm; display: flex; align-items: center; justify-content: center; gap: 13mm; }
-  .A .band .p { width: 56mm; height: 56mm; border-radius: 10mm; background: #fff; color: var(--burgundy); font-weight: 800; font-size: 46mm; line-height: 56mm; text-align: center; letter-spacing: 0; }
-  .A .band .t { display: flex; flex-direction: column; }
-  .A .band .t small { font-size: 20mm; font-weight: 700; letter-spacing: 0.6mm; line-height: 1; margin-bottom: 6mm; }
-  .A .band .t b { font-size: 44mm; font-weight: 800; letter-spacing: 2mm; line-height: 1; }
-  .A .rows { padding: 10mm 34mm 0; }
-  .A .row { display: flex; justify-content: space-between; height: 46mm; align-items: center; }
-  .A .row + .row { border-top: 0.8mm solid var(--rose-line); }
-  .A .row span { font-size: 23mm; font-weight: 500; letter-spacing: 0.5mm; }
-  .A .row strong { font-size: 32mm; font-weight: 800; color: var(--burgundy); letter-spacing: 0.3mm; }
-  .A .arrow { flex: 1; display: flex; align-items: center; padding: 0 30mm 8mm; }
-  .A .arrow svg { width: 100%; height: 66mm; display: block; }
+  /* 공통: 상단 병원명 (PPT 예시 레이아웃) */
+  .head { height: 156mm; padding-top: 4mm; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+  .head .en { font-size: 13mm; font-weight: 600; letter-spacing: 4.5mm; margin-right: -4.5mm; line-height: 1; }
+  .head .name { font-size: 68mm; font-weight: 800; letter-spacing: 1.5mm; line-height: 1; margin-top: 9mm; }
+  .head .branch { font-size: 28mm; font-weight: 700; letter-spacing: 1.5mm; line-height: 1; margin-top: 8mm; }
+  .title { font-size: 56mm; font-weight: 800; letter-spacing: 4mm; margin-right: -4mm; line-height: 1; }
+  .row { display: flex; justify-content: space-between; align-items: center; }
+  .row + .row { border-top: 0.8mm solid var(--rose-line); }
+  .row span { font-weight: 500; letter-spacing: 1mm; color: var(--ink); }
+  .row strong { font-weight: 800; color: var(--burgundy); letter-spacing: 0.3mm; }
+  .arrow { flex: 1; display: flex; align-items: center; justify-content: center; }
+  .arrow svg { width: 332mm; height: 46mm; display: block; }
 
-  /* ---------- B안 : 버건디 베이스 ---------- */
+  /* ---------- A안 : 화이트 베이스 + 버건디 띠 ---------- */
+  .A { background: #fff; color: var(--burgundy); }
+  .A .band { background: var(--burgundy); color: #fff; height: 92mm; display: flex; align-items: center; justify-content: center; }
+  .A .rows { padding: 8mm 34mm 0; }
+  .A .row { height: 50mm; }
+  .A .row span { font-size: 25mm; }
+  .A .row strong { font-size: 33mm; }
+  .A .arrow { padding-bottom: 6mm; }
+
+  /* ---------- B안 : 버건디 베이스 + 흰 카드 ---------- */
   .B { background: var(--burgundy); color: #fff; padding: 0 28mm; }
-  .B .head { height: 120mm; display: flex; align-items: center; justify-content: center; position: relative; }
-  .B .head img { width: 268mm; }
-  .B .rule { height: 0.6mm; background: rgba(255,255,255,.4); }
-  .B .title { height: 92mm; display: flex; align-items: center; justify-content: center; gap: 12mm; position: relative; }
-  .B .title .p { width: 54mm; height: 54mm; border-radius: 10mm; background: #fff; color: var(--burgundy); font-weight: 800; font-size: 44mm; line-height: 54mm; text-align: center; }
-  .B .title .t { display: flex; flex-direction: column; }
-  .B .title .t small { font-size: 20mm; font-weight: 700; letter-spacing: 0.6mm; line-height: 1; margin-bottom: 6mm; }
-  .B .title .t b { font-size: 44mm; font-weight: 800; letter-spacing: 2mm; line-height: 1; }
-  .B .card { background: #fff; color: var(--ink); border-radius: 7mm; padding: 4mm 22mm; position: relative; }
-  .B .row { display: flex; justify-content: space-between; align-items: center; height: 44mm; }
-  .B .row + .row { border-top: 0.8mm solid var(--rose-line); }
-  .B .row span { font-size: 22mm; font-weight: 500; letter-spacing: 0.5mm; }
-  .B .row strong { font-size: 31mm; font-weight: 800; color: var(--burgundy); letter-spacing: 0.3mm; }
-  .B .arrow { flex: 1; display: flex; align-items: center; padding: 0 2mm 6mm; position: relative; }
-  .B .arrow svg { width: 100%; height: 66mm; display: block; }
+  .B .head { height: 152mm; }
+  .B .rule { height: 0.6mm; background: rgba(255,255,255,.45); }
+  .B .tbox { height: 84mm; display: flex; align-items: center; justify-content: center; }
+  .B .card { background: #fff; border-radius: 7mm; padding: 4mm 22mm; }
+  .B .row { height: 46mm; }
+  .B .row span { font-size: 23mm; }
+  .B .row strong { font-size: 31mm; }
+  .B .arrow { padding-bottom: 4mm; }
 </style>
 </head>
 <body>
 <script>
-  const v = (new URLSearchParams(location.search).get('v') || 'A').toUpperCase();
-  const dir = (new URLSearchParams(location.search).get('dir') || 'right');
-  // 화살표: viewBox 340x66 (mm 비율), 오른쪽 방향
-  const arrow = (fill) => `<svg viewBox="0 0 340 66" preserveAspectRatio="none" ${dir==='left'?'style="transform:scaleX(-1)"':''}>
-      <path d="M0 21 H272 V0 L340 33 L272 66 V45 H0 Z" fill="${fill}" stroke="${fill}" stroke-width="2.5" stroke-linejoin="round"/></svg>`;
+  const q = new URLSearchParams(location.search);
+  const v = (q.get('v') || 'A').toUpperCase();
+  const dir = q.get('dir') || 'right';
+  // 얇은 화살표: 332 x 46 mm, 몸통 두께 11mm, 머리 길이 42mm
+  const arrow = (fill) => `<svg viewBox="0 0 332 46" ${dir === 'left' ? 'style="transform:scaleX(-1)"' : ''}>
+      <path d="M1.5 17.5 H289 V2 L330 23 L289 44 V28.5 H1.5 Z" fill="${fill}" stroke="${fill}" stroke-width="2" stroke-linejoin="round"/></svg>`;
+  const head = `<div class="head"><div class="en">PIEOBOM CLINIC</div><div class="name">피어봄의원</div><div class="branch">청담점</div></div>`;
+  const rows = `<div class="row"><span>주차 비용</span><strong>무료</strong></div>
+                <div class="row"><span>발렛 비용</span><strong>5,000원</strong></div>`;
   const html = {
-    A: `<div class="sign A">
-          <div class="head"><img src="logo_burgundy.svg" alt="피어봄 청담 로고"></div>
-          <div class="band"><div class="p">P</div><div class="t"><small>피어봄의원 청담점</small><b>주차 안내</b></div></div>
-          <div class="rows">
-            <div class="row"><span>주차 비용</span><strong>무료</strong></div>
-            <div class="row"><span>발렛 비용</span><strong>5,000원</strong></div>
-          </div>
+    A: `<div class="sign A">${head}
+          <div class="band"><div class="title">주차 안내</div></div>
+          <div class="rows">${rows}</div>
           <div class="arrow">${arrow('#762128')}</div>
         </div>`,
-    B: `<div class="sign B">
-          <div class="head"><img src="logo_white.svg" alt="피어봄 청담 로고"></div>
+    B: `<div class="sign B">${head}
           <div class="rule"></div>
-          <div class="title"><div class="p">P</div><div class="t"><small>피어봄의원 청담점</small><b>주차 안내</b></div></div>
-          <div class="card">
-            <div class="row"><span>주차 비용</span><strong>무료</strong></div>
-            <div class="row"><span>발렛 비용</span><strong>5,000원</strong></div>
-          </div>
+          <div class="tbox"><div class="title">주차 안내</div></div>
+          <div class="card">${rows}</div>
           <div class="arrow">${arrow('#FFFFFF')}</div>
         </div>`
   };

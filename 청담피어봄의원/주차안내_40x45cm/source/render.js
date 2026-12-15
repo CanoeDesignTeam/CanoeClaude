@@ -1,6 +1,6 @@
 // 청담피어봄의원 주차안내 40x45cm 렌더 스크립트
 // 사용: node render.js [A|B ...] [--dir=left] [--draft]
-// 결과: ../2026-12-15_청담피어봄_주차안내_40x45cm_{안}.png (300dpi, 4724x5315) / .pdf (400x450mm 벡터)
+// 결과: ../2026-12-15_청담피어봄_주차안내_40x45cm_{안}_v2.png (300dpi, 4724x5315) / .pdf (400x450mm 벡터)
 const { chromium } = require('playwright');
 const path = require('path');
 const { execFileSync } = require('child_process');
@@ -11,6 +11,7 @@ const dirArg = (args.find(a => a.startsWith('--dir=')) || '--dir=right').slice(6
 const variants = args.filter(a => !a.startsWith('--'));
 const list = variants.length ? variants : ['A', 'B'];
 const DATE = '2026-12-15';
+const VER = 'v2';
 const OUT = path.resolve(__dirname, '..');
 
 (async () => {
@@ -22,7 +23,7 @@ const OUT = path.resolve(__dirname, '..');
     await page.goto(url);
     await page.evaluate(() => document.fonts.ready);
     await page.waitForTimeout(300);
-    const suffix = dirArg === 'left' ? `${v}_왼쪽화살표` : v;
+    const suffix = (dirArg === 'left' ? `${v}_왼쪽화살표` : v) + `_${VER}`;
     const base = path.join(OUT, draft ? `_draft_${suffix}` : `${DATE}_청담피어봄_주차안내_40x45cm_${suffix}`);
     await page.locator('.sign').screenshot({ path: base + '.png' });
     if (!draft) {
