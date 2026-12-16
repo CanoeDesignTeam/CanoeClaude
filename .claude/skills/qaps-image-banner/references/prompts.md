@@ -19,6 +19,9 @@
    - 가운데 표지: `face horizontally centred in the upper two-thirds … shoulders fill the lower third (the lower third will later be covered by a colour gradient and headline)`
    - 옆 배치 표지: `positioned in the right half … the whole upper-left area is clean empty backdrop reserved for headline copy … kept away from the right edge`
    - 필 카드: `standing in the left third, in side profile facing right … the right half of the frame is nothing but clean empty backdrop reserved for text`
+   - 여백을 너무 넉넉히 받으면 표지가 휑해 보인다(2026-12-16 피드백). 원본 구도와 상관없이 합성할 때 모델을
+     1.25~1.35배로 키워 얼굴 폭을 캔버스의 40~45%로 맞춘다. 새로 생성할 때는 `tight head-and-shoulders close-up,
+     the face fills about 45% of the frame width`처럼 처음부터 크게 받으면 확대로 인한 화질 손실이 없다.
 5. **금지** — `No text, no letters, no logo, no watermark, no graphic elements.`
 
 ## 2026-12-16 작업에서 쓴 프롬프트 (그대로 고쳐 쓰면 된다)
