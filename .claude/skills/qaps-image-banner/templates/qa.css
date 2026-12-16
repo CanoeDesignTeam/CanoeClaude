@@ -1,0 +1,140 @@
+/* 큐에이성형외과 SNS 이미지배너 공통 스타일
+   - 캔버스: 1080 x 1080 (정방형). body.size-45 를 주면 1080 x 1350(4:5)
+   - 글자·로고는 반드시 안전영역(가운데 800px, x 140~940) 안에 둔다.
+     → 정방형을 4:5(좌우 108px 잘림), 3:4(좌우 135px 잘림)로 올려도 글자가 안 잘린다. */
+
+@import url("qa-brand.css");
+
+@font-face { font-family: "Pretendard"; src: url("../assets/fonts/PretendardVariable.woff2") format("woff2"); font-weight: 45 920; font-display: block; }
+@font-face { font-family: "MaruBuri"; src: url("../assets/fonts/MaruBuri-Regular.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "MaruBuri"; src: url("../assets/fonts/MaruBuri-SemiBold.woff2") format("woff2"); font-weight: 600; font-display: block; }
+@font-face { font-family: "MaruBuri"; src: url("../assets/fonts/MaruBuri-Bold.woff2") format("woff2"); font-weight: 700; font-display: block; }
+@font-face { font-family: "Cormorant"; src: url("../assets/fonts/cormorant-garamond-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Cormorant"; src: url("../assets/fonts/cormorant-garamond-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-display: block; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --w: 1080px; --h: 1080px;
+  --safe: 140px;                 /* 좌우 안전 여백 */
+  /* 세트별 키컬러는 body 의 테마 클래스에서 덮어쓴다 */
+  --key: #5e3a7e; --deep: #4a2c66; --soft: #a08dc2;
+  --tint: #eee9f3; --tint2: #ddd3e8; --ink: #3b3340;
+}
+
+/* ── 세트별 테마(키컬러) ───────────────────────────── */
+.t-bronze { --key: #86633d; --deep: #644626; --soft: #b89b78; --tint: #f6f0e7; --tint2: #e9decd; --ink: #4a3b2c; }
+.t-purple { --key: #5e3a7e; --deep: #482a64; --soft: #a08dc2; --tint: #efeaf3; --tint2: #ddd4e8; --ink: #3b3340; }
+.t-green  { --key: #3d6052; --deep: #2b473c; --soft: #8fae9f; --tint: #eef2ee; --tint2: #d9e2db; --ink: #2f3a35; }
+.t-wine   { --key: #7b3447; --deep: #5b2233; --soft: #c095a0; --tint: #f7eeeb; --tint2: #ecdad6; --ink: #40302f; }
+/* 예시 이미지에서 쓰인 기존 컬러 */
+.t-navy   { --key: #44528f; --deep: #36427a; --soft: #8e99c6; --tint: #eceef5; --tint2: #d5d9e8; --ink: #2e3350; }
+.t-brown  { --key: #4e2f21; --deep: #3c2217; --soft: #a58a7c; --tint: #f1e9e6; --tint2: #cfc7c4; --ink: #3a2a22; }
+.t-teal   { --key: #2f5b6b; --deep: #234856; --soft: #86a5af; --tint: #ecf0f2; --tint2: #cfd8dc; --ink: #2a3940; }
+
+html, body { width: var(--w); height: var(--h); }
+body {
+  position: relative; overflow: hidden;
+  font-family: "Pretendard", "Apple SD Gothic Neo", sans-serif;
+  color: var(--ink); background: var(--tint);
+  word-break: keep-all; -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision;
+}
+body.size-45 { --h: 1350px; }
+
+.abs { position: absolute; }
+.center { text-align: center; }
+.safe-box { position: absolute; left: var(--safe); right: var(--safe); }
+
+/* ── 배경 ─────────────────────────────────────────── */
+.bg-tint { position: absolute; inset: 0; background: linear-gradient(155deg, var(--tint) 0%, var(--tint) 35%, var(--tint2) 100%); }
+.bg-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+/* 표지 하단: 사진 → 키컬러로 자연스럽게.
+   --g0(시작)·--g2(거의 불투명) 두 값만 페이지에서 조절한다. 띠가 보이지 않게 단계를 부드럽게 나눴다. */
+.grad-bottom {
+  --gs: var(--g0, 54%); --ge: var(--g2, 85%); --gd: calc(var(--ge) - var(--gs));
+  position: absolute; inset: 0;
+  background: linear-gradient(to bottom,
+    color-mix(in srgb, var(--key) 0%, transparent) var(--gs),
+    color-mix(in srgb, var(--key) 7%, transparent) calc(var(--gs) + var(--gd) * .15),
+    color-mix(in srgb, var(--key) 22%, transparent) calc(var(--gs) + var(--gd) * .32),
+    color-mix(in srgb, var(--key) 46%, transparent) calc(var(--gs) + var(--gd) * .5),
+    color-mix(in srgb, var(--key) 72%, transparent) calc(var(--gs) + var(--gd) * .68),
+    color-mix(in srgb, var(--key) 90%, transparent) calc(var(--gs) + var(--gd) * .85),
+    color-mix(in srgb, var(--key) 97%, transparent) var(--ge),
+    var(--deep) 100%);
+}
+
+/* ── 브랜드 요소 ──────────────────────────────────── */
+/* 로고(단색). color 로 색을 바꾼다 */
+.logo {
+  position: absolute; width: 290px; aspect-ratio: 1024 / 243; background: currentColor;
+  -webkit-mask: var(--qa-logo-mask) center / contain no-repeat;
+          mask: var(--qa-logo-mask) center / contain no-repeat;
+}
+/* 엠블럼 워터마크(옆모습 라인) */
+.emblem {
+  position: absolute; width: 720px; aspect-ratio: 1; background: currentColor; color: #fff; opacity: .5;
+  -webkit-mask: var(--qa-emblem-mask) center / contain no-repeat;
+          mask: var(--qa-emblem-mask) center / contain no-repeat;
+}
+/* 자간 넓은 영문 세리프 "QA PLASTIC SURGERY" */
+.brandline {
+  font-family: "Cormorant", serif; font-weight: 400; text-transform: uppercase;
+  letter-spacing: .42em; font-size: 27px; white-space: nowrap; line-height: 1;
+}
+
+/* ── 타이포 ───────────────────────────────────────── */
+.cover-title { font-weight: 700; font-size: 104px; line-height: 1.12; letter-spacing: -.02em; color: #fff; white-space: nowrap; }
+.cover-sub   { font-weight: 500; font-size: 38px; line-height: 1.45; letter-spacing: -.01em; color: #fff; }
+.cover-copy  { font-family: "MaruBuri", serif; font-weight: 600; font-size: 40px; line-height: 1.5; letter-spacing: -.02em; color: var(--deep); }
+.title { font-weight: 700; font-size: 60px; line-height: 1.25; letter-spacing: -.02em; color: var(--key); }
+.title .lt { font-weight: 500; }
+/* 제목 키워드 밑줄 하이라이트 */
+.hl { background: linear-gradient(to bottom, transparent 60%, color-mix(in srgb, var(--soft) 55%, transparent) 60%, color-mix(in srgb, var(--soft) 55%, transparent) 94%, transparent 94%); padding: 0 6px; margin: 0 -6px; }
+.body { font-weight: 400; font-size: 30px; line-height: 1.62; letter-spacing: -.015em; color: var(--ink); }
+.body b, .em { font-weight: 700; color: var(--key); }
+.shadow-soft { text-shadow: 0 2px 18px color-mix(in srgb, var(--deep) 55%, transparent); }
+
+/* ── 컴포넌트 ─────────────────────────────────────── */
+.pill {
+  display: flex; align-items: center; justify-content: center;
+  height: 88px; border-radius: 999px; background: var(--key); color: #fff;
+  font-weight: 500; font-size: 30px; letter-spacing: -.015em; white-space: nowrap;
+}
+.pill.soft { background: var(--soft); }
+.badge {
+  display: inline-flex; align-items: center; justify-content: center; height: 44px; padding: 0 22px;
+  border-radius: 999px; background: var(--key); color: #fff; font-weight: 800; font-size: 22px; letter-spacing: .01em;
+}
+.card { background: #fff; border-radius: 40px; }
+.photo-round { border-radius: 36px; overflow: hidden; }
+
+/* 체크 표시 */
+.check {
+  display: inline-block; width: 1.05em; height: 1.05em; vertical-align: -.16em; margin-right: .32em; border-radius: 50%;
+  background: var(--key) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.5 12.6l3.6 3.6 7.4-8' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 100% no-repeat;
+}
+
+/* 콜아웃 라벨(도해 위 설명) */
+.callout {
+  position: absolute; display: flex; align-items: center; height: 54px; padding: 0 22px 0 18px;
+  border-radius: 999px; background: #fff; color: var(--key); font-weight: 700; font-size: 26px; letter-spacing: -.02em;
+  white-space: nowrap; box-shadow: 0 6px 20px color-mix(in srgb, var(--deep) 16%, transparent);
+}
+
+/* 전후사진 */
+.ba { position: relative; overflow: hidden; border-radius: 22px; }
+.ba img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ba .tag {
+  position: absolute; top: 12px; height: 30px; padding: 0 12px; display: flex; align-items: center;
+  border-radius: 999px; background: color-mix(in srgb, var(--deep) 78%, transparent); color: #fff;
+  font-weight: 700; font-size: 15px; letter-spacing: .08em;
+}
+
+/* ── 검수용 가이드(렌더 시 --guides) ─────────────── */
+body.guides::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 999;
+  background:
+    linear-gradient(to right, rgba(255,0,80,.28) 0, rgba(255,0,80,.28) 108px, transparent 108px, transparent calc(100% - 108px), rgba(255,0,80,.28) calc(100% - 108px)),
+    linear-gradient(to right, rgba(0,120,255,.22) 0, rgba(0,120,255,.22) 135px, transparent 135px, transparent calc(100% - 135px), rgba(0,120,255,.22) calc(100% - 135px));
+}
