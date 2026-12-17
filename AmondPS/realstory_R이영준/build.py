@@ -50,8 +50,8 @@ b.h{color:var(--pt);font-weight:800}
 .cal__star{width:150px;height:150px;z-index:6}
 .cal__photo{position:absolute;background:#fff;padding:7px;box-shadow:2px 6px 14px rgba(0,0,0,.25);z-index:5}
 .cal__photo i{display:block;width:100%;height:100%;background-size:cover;background-position:center}
-.cal__cut{left:372px;top:150px;width:540px;z-index:4;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 90px);mask-image:linear-gradient(90deg,transparent 0,#000 90px);filter:drop-shadow(-6px 10px 14px rgba(0,0,0,.22))}
-.cal__copy{left:394px;top:430px;z-index:8;font-family:'Inter',sans-serif;font-weight:600;font-size:15px;line-height:1.05;color:#1C3AA9;text-align:center}
+.cal__cut{left:372px;top:210px;width:540px;z-index:4;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 90px);mask-image:linear-gradient(90deg,transparent 0,#000 90px);filter:drop-shadow(-6px 10px 14px rgba(0,0,0,.22))}
+.cal__copy{left:378px;top:430px;z-index:8;font-family:'Inter',sans-serif;font-weight:600;font-size:15px;line-height:1.05;color:#1C3AA9;text-align:center}
 
 /* RBS */
 .rbs{background:#fff;padding:150px 0 110px;text-align:center}
@@ -143,7 +143,7 @@ hero=f'''<section class="hero cal">
 <div class="abs cal__en" style="left:18px;top:418px;font-size:26px">07</div>
 <div class="abs cal__en" style="left:18px;top:762px;font-size:26px">30</div>
 <svg class="abs cal__star" style="left:250px;top:356px" viewBox="0 0 100 100"><polygon points="50,2 61.8,35.5 97.6,35.5 68.9,57.4 79.4,92 50,71 20.6,92 31.1,57.4 2.4,35.5 38.2,35.5" fill="#1C3AA9"/><text x="50" y="62" text-anchor="middle" font-family="Inter" font-weight="500" font-size="19" fill="#fff">60</text></svg>
-<img class="abs cal__cut" src="img/hero_cut.png">
+<img class="abs cal__cut" src="img/hero_big.png">
 <div class="abs cal__copy">&copy;<br>amond<br>real story</div>
 <div class="cal__photo" style="left:46px;top:462px;width:250px;height:322px;transform:rotate(-2.5deg)"><i style="background-image:url(img/hc_before.jpg)"></i></div>
 <div class="cal__photo" style="left:172px;top:662px;width:258px;height:322px;transform:rotate(3deg)"><i style="background-image:url(img/hc_after.jpg)"></i></div>
@@ -151,10 +151,10 @@ hero=f'''<section class="hero cal">
 <span class="lab" style="left:46px;top:818px;font-size:40px">after</span>
 <span class="lab" style="left:150px;top:884px;font-size:26px">&#9829;</span>
 <span class="lab ko" style="left:34px;top:968px;font-size:21px">티 나지 않게 자연스럽게, 짝눈은 균형 있게!</span>
-<span class="lab" style="left:600px;top:722px;font-size:26px">&#9829;</span>
-<span class="lab ko" style="left:648px;top:752px;font-size:38px">남자 짝눈</span>
-<span class="lab ko" style="left:584px;top:816px;font-size:38px">호감형 인상</span>
-<span class="lab ko" style="left:690px;top:880px;font-size:38px">완성!</span>
+<span class="lab" style="left:600px;top:744px;font-size:26px">&#9829;</span>
+<span class="lab ko" style="left:648px;top:772px;font-size:38px">남자 짝눈</span>
+<span class="lab ko" style="left:584px;top:834px;font-size:38px">호감형 인상</span>
+<span class="lab ko" style="left:690px;top:896px;font-size:38px">완성!</span>
 <span class="lab ko" style="left:520px;top:968px;font-size:21px">#자연유착 #눈매교정 #눈지방제거</span>
 </section>'''
 
