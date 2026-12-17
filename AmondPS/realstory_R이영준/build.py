@@ -18,15 +18,23 @@ section{position:relative}
 .clip{position:absolute;z-index:5;filter:drop-shadow(2px 6px 5px rgba(20,30,70,.28))}
 b.h{color:var(--pt);font-weight:800}
 
-/* HERO */
-.hero{height:1130px;background:linear-gradient(#F4F8FE 0%,#E3ECF9 60%,#D3E1F6 100%);overflow:hidden}
-.hero .scr{top:56px;font-size:40px;color:#1d2433}
-.hero__l1{top:112px;font-size:25px;font-weight:600;color:var(--body)}
-.hero__h{top:150px;font-size:56px;font-weight:900;letter-spacing:-.035em;color:var(--pt)}
-.hero__h em{font-style:italic}
-.hero__tag{top:240px}
-.hero__tag span{display:inline-block;background:var(--pt);color:#fff;font-size:26px;font-weight:700;padding:8px 24px;letter-spacing:-.01em}
-.vert{writing-mode:vertical-rl;font-family:'Bodoni Moda',serif;font-size:19px;letter-spacing:.18em;color:var(--pt);opacity:.55}
+/* HERO — 에디토리얼 매거진 포스터형 */
+.hero{height:1330px;background:linear-gradient(180deg,#0F1F96 0%,#13249E 55%,#1B2FA6 100%);overflow:hidden}
+.hero__strip{left:0;top:0;width:224px;height:100%;background:#F2F3F7}
+.hero__big{left:58px;top:0;height:1330px;writing-mode:vertical-rl;transform:rotate(180deg);font-family:'DM Serif Display',serif;font-size:236px;line-height:.82;color:#12239B;text-align:center;letter-spacing:-.01em}
+.hero__small{left:16px;top:0;height:1330px;writing-mode:vertical-rl;transform:rotate(180deg);display:flex;justify-content:space-between;padding:70px 0 70px;font-family:'DM Serif Display',serif;font-size:30px;color:#12239B;line-height:1}
+.hero__real{left:254px;top:42px;font-family:'DM Serif Display',serif;color:#fff;line-height:.86;font-size:104px;letter-spacing:-.02em;z-index:3}
+.hero__real span{display:block;margin-left:44px;font-size:80px}
+.hero__en{left:612px;top:52px;width:218px;font-family:Pretendard,sans-serif;font-size:14.5px;line-height:1.4;font-weight:600;color:#fff;text-shadow:3px 4px 6px rgba(0,0,30,.55);z-index:3}
+.hero__cut{left:224px;top:40px;width:700px;z-index:2;filter:drop-shadow(-18px 20px 24px rgba(0,0,40,.55))}
+.hero__eye{left:448px;top:452px;width:200px;height:200px;z-index:4;transform:rotate(14deg);border:3px solid #fff;box-shadow:-14px 22px 28px rgba(0,0,30,.6);background-size:cover;background-position:center}
+.hero__sig{left:706px;top:772px;z-index:4;font-size:38px;color:#fff;transform:rotate(-8deg);text-shadow:2px 3px 5px rgba(0,0,30,.5)}
+.hero__fade{left:224px;right:0;bottom:0;height:470px;z-index:3;background:linear-gradient(180deg,rgba(19,36,158,0) 0%,rgba(19,36,158,.8) 36%,#13249E 70%,#2D40B3 100%)}
+.hero__txt{left:256px;top:982px;z-index:5;color:#fff}
+.hero__l1{font-size:24px;font-weight:600;opacity:.92;letter-spacing:-.01em}
+.hero__h{margin-top:12px;font-size:60px;font-weight:900;line-height:1.14;letter-spacing:-.04em}
+.hero__tag{display:inline-block;margin-top:24px;background:#fff;color:#12239B;font-size:23px;font-weight:800;padding:9px 22px;letter-spacing:-.01em}
+.hero__note{right:34px;top:1118px;width:200px;z-index:5;font-size:14px;line-height:1.45;font-weight:600;color:rgba(255,255,255,.9);text-shadow:2px 3px 5px rgba(0,0,30,.5)}
 
 /* RBS */
 .rbs{background:#fff;padding:150px 0 110px;text-align:center}
@@ -81,18 +89,20 @@ def zoom(img,l,t,s,r):
     return f'<div class="zoom" style="left:{l}px;top:{t}px;width:{s}px;height:{s}px;transform:rotate({r}deg)"><i style="background-image:url(img/{img}.jpg)"></i></div>'
 
 hero=f'''<section class="hero">
-<div class="abs c scr">Amond Real Story</div>
-<p class="abs c hero__l1">티 나지 않게 자연스럽게, 짝눈은 균형 있게!</p>
-<h1 class="abs c hero__h">남자 짝눈 · 호감형 인상 완성<em>!</em></h1>
-<div class="abs c hero__tag"><span>#자연유착 #눈매교정 #눈지방제거</span></div>
-<div class="abs vert" style="right:22px;top:380px">NATURAL · LINE · REAL STORY</div>
-{pol('hero_main',46,350,470,580,-2,'50% 30%')}
-<img class="clip" src="img/binder.png" style="left:22px;top:300px;width:120px;transform:rotate(-12deg)">
-{zoom('hero_eye',452,372,200,6)}
-<span class="cap" style="left:470px;top:590px;transform:rotate(6deg)">Natural Line</span>
-{pol('hero_sub',500,640,300,370,4,'42% 46%|175%')}
-{heart.format('left:720px;top:470px;width:96px;transform:rotate(12deg)')}
-{star.format('left:28px;top:960px;width:84px;transform:rotate(-10deg)')}
+<div class="abs hero__strip"></div>
+<div class="abs hero__small"><span>Amond</span><span>Real</span><span>Story</span><span>Nonhyeon</span></div>
+<div class="abs hero__big">NATURAL</div>
+<div class="abs hero__real">Real<span>&#8217;Story</span></div>
+<p class="abs hero__en">A natural double eyelid line that balances uneven eyes — subtle enough for everyday life, clear enough to brighten a man&#8217;s first impression.</p>
+<img class="abs hero__cut" src="img/hero_cut.png">
+<div class="abs hero__eye" style="background-image:url(img/hero_eye_bw.jpg)"></div>
+<div class="abs scr hero__sig">@amond</div>
+<div class="abs hero__fade"></div>
+<div class="abs hero__txt">
+ <p class="hero__l1">티 나지 않게 자연스럽게, 짝눈은 균형 있게!</p>
+ <h1 class="hero__h">남자 짝눈 ·<br>호감형 인상 완성!</h1>
+ <span class="hero__tag">#자연유착 #눈매교정 #눈지방제거</span>
+</div>
 </section>'''
 
 rbs=f'''<section class="rbs">
@@ -143,7 +153,7 @@ tl=f'''<section class="tl"><div class="tl__head"><span class="tl__sel">SELFIE</s
 {"".join(sg)}</section>'''
 
 cl=f'''<section class="cl">
-<div class="abs bod bgword">NATURAL</div>
+<div class="abs bod bgword">BALANCE</div>
 <p class="cl__hook">짝짝이 눈, 두툼하고 졸려 보이던 눈매까지<br>부담스럽지 않은 자연스러운 라인으로 호감형 인상 완성</p>
 <div class="cl__name">아몬드성형외과 논현</div>
 <span class="cl__pill">자연유착 · 눈매교정 · 눈지방제거</span>
@@ -160,6 +170,6 @@ cl=f'''<section class="cl">
 
 html=f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>아몬드 논현 REAL STORY - R이영준님</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yellowtail&family=Bodoni+Moda:ital,wght@0,500;1,500&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yellowtail&family=DM+Serif+Display&family=Bodoni+Moda:ital,wght@0,500;1,500&display=block">
 <style>{CSS}</style></head><body>{hero}{rbs}{tl}{cl}</body></html>'''
 open(OUT,'w').write(html)

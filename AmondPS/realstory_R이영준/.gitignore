@@ -3,3 +3,4 @@ img/*.jpg
 *.png
 !img/*.png
 !elements/*.png
+img/hero_cut.png
