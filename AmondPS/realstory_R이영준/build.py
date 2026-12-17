@@ -36,6 +36,23 @@ b.h{color:var(--pt);font-weight:800}
 .hero__tag{display:inline-block;margin-top:24px;background:#fff;color:#12239B;font-size:23px;font-weight:800;padding:9px 22px;letter-spacing:-.01em}
 .hero__note{right:34px;top:1118px;width:200px;z-index:5;font-size:14px;line-height:1.45;font-weight:600;color:rgba(255,255,255,.9);text-shadow:2px 3px 5px rgba(0,0,30,.5)}
 
+
+/* HERO v3 — 달력(캘린더) 매거진형 */
+.cal{height:1090px;background:#F3F3F1;overflow:hidden}
+.cal__band{left:0;top:0;width:860px;height:96px;background:linear-gradient(#17309E,#1C3AA9);box-shadow:0 4px 8px rgba(0,0,0,.18);z-index:1}
+.cal__wire{left:0;top:0;width:860px;height:170px;z-index:7}
+.cal__line{background:#1d1d1d;z-index:1}
+.cal__en{font-family:'Inter',sans-serif;color:#111;z-index:1}
+.cal__h{left:52px;top:176px;font-family:'Inter',sans-serif;font-weight:600;font-size:104px;letter-spacing:-.055em;line-height:1;color:#111;z-index:1}
+.cal__yr{left:604px;top:184px;font-family:'Inter',sans-serif;font-weight:300;font-size:78px;letter-spacing:-.05em;line-height:1;color:#111;z-index:1}
+.lab{position:absolute;z-index:8;background:#fff;color:#111;border:1.5px solid #3a3a3a;font-family:'Inter',Pretendard,sans-serif;font-weight:500;line-height:1;padding:5px 8px 6px;white-space:nowrap;box-shadow:1px 2px 3px rgba(0,0,0,.12);letter-spacing:-.02em}
+.lab.ko{font-family:Pretendard,sans-serif;font-weight:700;letter-spacing:-.04em}
+.cal__star{width:150px;height:150px;z-index:6}
+.cal__photo{position:absolute;background:#fff;padding:7px;box-shadow:2px 6px 14px rgba(0,0,0,.25);z-index:5}
+.cal__photo i{display:block;width:100%;height:100%;background-size:cover;background-position:center}
+.cal__cut{left:372px;top:150px;width:540px;z-index:4;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 90px);mask-image:linear-gradient(90deg,transparent 0,#000 90px);filter:drop-shadow(-6px 10px 14px rgba(0,0,0,.22))}
+.cal__copy{left:394px;top:430px;z-index:8;font-family:'Inter',sans-serif;font-weight:600;font-size:15px;line-height:1.05;color:#1C3AA9;text-align:center}
+
 /* RBS */
 .rbs{background:#fff;padding:150px 0 110px;text-align:center}
 .rings{position:absolute;left:0;top:-64px;width:860px;z-index:6}
@@ -105,6 +122,42 @@ hero=f'''<section class="hero">
 </div>
 </section>'''
 
+# ↓ v3 달력형 히어로 (위의 포스터형 hero를 덮어씀)
+hero=f'''<section class="hero cal">
+<div class="abs cal__band"></div>
+<svg class="abs cal__wire" viewBox="0 0 860 170"><defs><linearGradient id="wire" x1="0" x2="1"><stop offset="0" stop-color="#6d6f75"/><stop offset=".35" stop-color="#fafafa"/><stop offset=".6" stop-color="#c9cbd0"/><stop offset="1" stop-color="#55575c"/></linearGradient><linearGradient id="hole" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0d0d"/><stop offset="1" stop-color="#3a3a3a"/></linearGradient></defs><rect x="7" y="118" width="34" height="30" rx="5" fill="url(#hole)"/><rect x="13" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M13 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="25" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M25 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="65" y="118" width="34" height="30" rx="5" fill="url(#hole)"/><rect x="71" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M71 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="83" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M83 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="123" y="118" width="34" height="30" rx="5" fill="url(#hole)"/><rect x="129" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M129 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="141" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M141 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="181" y="118" width="34" height="30" rx="5" fill="url(#hole)"/><rect x="187" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M187 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="199" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M199 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="239" y="118" width="34" height="30" rx="5" fill="url(#hole)"/><rect x="245" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M245 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="257" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M257 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="297" y="118" width="34" height="30" rx="5" fill="url(#hole)"/><rect x="303" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M303 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="315" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M315 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="355" y="118" width="34" height="30" rx="5" fill="url(#hole)"/><rect x="361" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M361 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="373" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M373 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="413" y="118" width="34" height="30" rx="5" fill="url(#hole)"/><rect x="419" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M419 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="431" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M431 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="471" y="118" width="34" height="30" rx="5" fill="url(#hole)"/><rect x="477" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M477 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="489" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M489 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="529" y="118" width="34" height="30" rx="5" fill="url(#hole)"/><rect x="535" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M535 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="547" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M547 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="587" y="118" width="34" height="30" rx="5" fill="url(#hole)"/><rect x="593" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M593 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="605" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M605 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="645" y="118" width="34" height="30" rx="5" fill="url(#hole)"/><rect x="651" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M651 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="663" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M663 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="703" y="118" width="34" height="30" rx="5" fill="url(#hole)"/><rect x="709" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M709 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="721" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M721 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="761" y="118" width="34" height="30" rx="5" fill="url(#hole)"/><rect x="767" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M767 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="779" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M779 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="819" y="118" width="34" height="30" rx="5" fill="url(#hole)"/><rect x="825" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M825 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/><rect x="837" y="40" width="10" height="104" rx="5" fill="none" stroke="url(#wire)" stroke-width="4"/><path d="M837 128 v12 a5 5 0 0 0 10 0 v-12" fill="none" stroke="#3b3b3b" stroke-width="4" opacity=".55"/></svg>
+<div class="abs cal__h">Natural</div>
+<span class="lab" style="left:40px;top:262px;font-size:22px">its</span>
+<span class="lab" style="left:186px;top:154px;font-size:26px">amond&#8217;s</span>
+<span class="lab" style="left:300px;top:240px;font-size:26px">line!</span>
+<div class="abs cal__yr">D+(60)</div>
+<span class="lab" style="left:640px;top:166px;font-size:22px">D-day</span>
+<span class="lab" style="left:730px;top:252px;font-size:22px">nice guy</span>
+<div class="abs cal__line" style="left:0;top:390px;width:860px;height:2px"></div>
+<div class="abs cal__line" style="left:0;top:742px;width:860px;height:2px"></div>
+<div class="abs cal__line" style="left:288px;top:318px;width:2px;height:800px"></div>
+<div class="abs cal__line" style="left:584px;top:318px;width:2px;height:800px"></div>
+<div class="abs cal__en" style="left:62px;top:335px;font-size:36px">before</div>
+<div class="abs cal__en" style="left:316px;top:335px;font-size:36px">d-day</div>
+<div class="abs cal__en" style="left:640px;top:335px;font-size:36px">2month</div>
+<div class="abs cal__en" style="left:18px;top:418px;font-size:26px">07</div>
+<div class="abs cal__en" style="left:18px;top:762px;font-size:26px">30</div>
+<svg class="abs cal__star" style="left:250px;top:356px" viewBox="0 0 100 100"><polygon points="50,2 61.8,35.5 97.6,35.5 68.9,57.4 79.4,92 50,71 20.6,92 31.1,57.4 2.4,35.5 38.2,35.5" fill="#1C3AA9"/><text x="50" y="62" text-anchor="middle" font-family="Inter" font-weight="500" font-size="19" fill="#fff">60</text></svg>
+<img class="abs cal__cut" src="img/hero_cut.png">
+<div class="abs cal__copy">&copy;<br>amond<br>real story</div>
+<div class="cal__photo" style="left:46px;top:462px;width:250px;height:322px;transform:rotate(-2.5deg)"><i style="background-image:url(img/hc_before.jpg)"></i></div>
+<div class="cal__photo" style="left:172px;top:662px;width:258px;height:322px;transform:rotate(3deg)"><i style="background-image:url(img/hc_after.jpg)"></i></div>
+<span class="lab" style="left:240px;top:582px;font-size:40px">before</span>
+<span class="lab" style="left:46px;top:818px;font-size:40px">after</span>
+<span class="lab" style="left:150px;top:884px;font-size:26px">&#9829;</span>
+<span class="lab ko" style="left:34px;top:968px;font-size:21px">티 나지 않게 자연스럽게, 짝눈은 균형 있게!</span>
+<span class="lab" style="left:600px;top:722px;font-size:26px">&#9829;</span>
+<span class="lab ko" style="left:648px;top:752px;font-size:38px">남자 짝눈</span>
+<span class="lab ko" style="left:584px;top:816px;font-size:38px">호감형 인상</span>
+<span class="lab ko" style="left:690px;top:880px;font-size:38px">완성!</span>
+<span class="lab ko" style="left:520px;top:968px;font-size:21px">#자연유착 #눈매교정 #눈지방제거</span>
+</section>'''
+
 rbs=f'''<section class="rbs">
 <img class="rings" src="img/rings_gray.png">
 <div class="scr">Real</div><div class="bod">Before Selfie</div>
@@ -170,6 +223,6 @@ cl=f'''<section class="cl">
 
 html=f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>아몬드 논현 REAL STORY - R이영준님</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yellowtail&family=DM+Serif+Display&family=Bodoni+Moda:ital,wght@0,500;1,500&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yellowtail&family=DM+Serif+Display&family=Inter:wght@300;500;600&family=Bodoni+Moda:ital,wght@0,500;1,500&display=block">
 <style>{CSS}</style></head><body>{hero}{rbs}{tl}{cl}</body></html>'''
 open(OUT,'w').write(html)
