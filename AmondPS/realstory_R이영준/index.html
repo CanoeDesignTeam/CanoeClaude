@@ -1,0 +1,115 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>아몬드 논현 REAL STORY - R이영준님</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yellowtail&family=Bodoni+Moda:ital,wght@0,500;1,500&display=block">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:860px;font-family:Pretendard,sans-serif;color:#1d2433;word-break:keep-all;-webkit-font-smoothing:antialiased}
+:root{--pt:#1C3AA9;--dk:#142C86;--soft:#EAF1FB;--pill:#DCE7F8;--body:#424a5c}
+section{position:relative}
+.abs{position:absolute}
+.c{left:0;right:0;text-align:center}
+.scr{font-family:'Yellowtail',cursive;font-weight:400;line-height:1}
+.bod{font-family:'Bodoni Moda',serif;font-weight:500;line-height:1;letter-spacing:-.01em}
+.pol{position:absolute;background:#fff;padding:13px;box-shadow:0 12px 26px rgba(20,44,134,.18)}
+.pol i{display:block;width:100%;height:100%;background-size:cover;background-position:50% 35%}
+.zoom{position:absolute;background:#fff;padding:8px;box-shadow:0 16px 30px rgba(10,25,90,.35);z-index:4}
+.zoom i{display:block;width:100%;height:100%;background-size:cover;background-position:center}
+.st{position:absolute;z-index:5;filter:drop-shadow(0 8px 10px rgba(20,44,134,.22))}
+.clip{position:absolute;z-index:5;filter:drop-shadow(2px 6px 5px rgba(20,30,70,.28))}
+b.h{color:var(--pt);font-weight:800}
+
+/* HERO */
+.hero{height:1130px;background:linear-gradient(#F4F8FE 0%,#E3ECF9 60%,#D3E1F6 100%);overflow:hidden}
+.hero .scr{top:56px;font-size:40px;color:#1d2433}
+.hero__l1{top:112px;font-size:25px;font-weight:600;color:var(--body)}
+.hero__h{top:150px;font-size:56px;font-weight:900;letter-spacing:-.035em;color:var(--pt)}
+.hero__h em{font-style:italic}
+.hero__tag{top:240px}
+.hero__tag span{display:inline-block;background:var(--pt);color:#fff;font-size:26px;font-weight:700;padding:8px 24px;letter-spacing:-.01em}
+.vert{writing-mode:vertical-rl;font-family:'Bodoni Moda',serif;font-size:19px;letter-spacing:.18em;color:var(--pt);opacity:.55}
+
+/* RBS */
+.rbs{background:#fff;padding:150px 0 110px;text-align:center}
+.rings{position:absolute;left:0;top:-64px;width:860px;z-index:6}
+.rbs .scr{font-size:110px;color:#1d2433;margin-left:-120px}
+.rbs .bod{font-size:80px;color:var(--pt);margin-top:-18px}
+.rbs__q{display:inline-block;margin-top:40px;font-size:22px;line-height:1.7;color:var(--body);position:relative}
+.rbs__q::before,.rbs__q::after{content:"";position:absolute;top:18px;width:34px;height:1.5px;background:#9fb0d6}
+.rbs__q::before{left:-54px}.rbs__q::after{right:-54px}
+.rbs__stage{position:relative;height:1030px;margin-top:50px}
+.rbs__face{left:130px;top:0;width:600px;height:720px}
+.rbs__eye{left:130px;top:760px;width:600px;height:240px}
+.lb{position:absolute;z-index:4;background:var(--pill);color:#1d2433;font-size:18px;font-weight:700;padding:9px 20px;border-radius:999px;white-space:nowrap;box-shadow:0 4px 10px rgba(20,44,134,.12)}
+.rbs__out{margin-top:30px;font-size:26px;line-height:1.55;color:var(--body)}
+.rbs__out .x{display:block;font-family:'Bodoni Moda',serif;font-size:30px;color:var(--pt)}
+.rbs__out strong{display:block;font-size:30px;font-weight:800;color:#1d2433}
+
+/* TIME LINE */
+.tl{padding:110px 0 80px;background:
+ radial-gradient(closest-side,rgba(200,218,246,.55),transparent) 0 600px/700px 700px no-repeat,
+ linear-gradient(#E3EBF7 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,#E3EBF7 1px,transparent 1px) 0 0/32px 32px,#F6F9FE}
+.tl__head{text-align:center}
+.tl__sel{display:inline-block;background:var(--pt);color:#fff;font-family:'Bodoni Moda',serif;font-style:italic;font-size:22px;letter-spacing:.06em;padding:6px 20px}
+.tl__ko{margin-top:22px;font-size:50px;font-weight:900;letter-spacing:-.035em}
+.tl__en{font-size:100px;color:var(--pt);margin-top:2px}
+.tl__pill{display:inline-block;margin-top:26px;background:#fff;border-radius:999px;padding:14px 40px;font-size:25px;font-weight:800;box-shadow:0 8px 20px rgba(20,44,134,.12)}
+.sg{position:relative;height:900px;margin-top:60px}
+.sg__lb{position:absolute;top:0}
+.sg.l .sg__lb{left:70px}.sg.r .sg__lb{right:70px;text-align:right}
+.sg__en{font-size:56px;color:var(--pt)}
+.sg__ko{margin-top:6px;font-size:20px;font-weight:800}
+.sg__txt{position:absolute;top:650px;font-size:20px;line-height:1.85;color:var(--body)}
+.sg.l .sg__txt{left:80px}.sg.r .sg__txt{right:80px;text-align:right}
+.cap{position:absolute;z-index:5;font-family:'Bodoni Moda',serif;font-style:italic;font-size:18px;color:#fff;background:var(--pt);padding:4px 14px;letter-spacing:.04em}
+
+/* CLOSING */
+.cl{height:1290px;background:var(--pt);color:#fff;overflow:hidden;text-align:center;padding-top:100px}
+.cl__hook{font-size:25px;font-weight:500;line-height:1.6;opacity:.95}
+.cl__name{margin-top:14px;font-size:62px;font-weight:900;letter-spacing:-.035em}
+.cl__pill{display:inline-block;margin-top:22px;background:#fff;color:var(--pt);border-radius:999px;padding:14px 56px;font-size:27px;font-weight:800}
+.cl .bgword{left:-30px;top:420px;writing-mode:vertical-rl;transform:rotate(180deg);font-size:190px;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.22);letter-spacing:.02em}
+.cl .scr{font-size:72px;color:#fff;position:absolute;z-index:6}
+.disc{padding:26px 40px;background:var(--dk);color:rgba(255,255,255,.75);font-size:16px;line-height:1.6;text-align:center}
+</style></head><body><section class="hero">
+<div class="abs c scr">Amond Real Story</div>
+<p class="abs c hero__l1">티 나지 않게 자연스럽게, 짝눈은 균형 있게!</p>
+<h1 class="abs c hero__h">남자 짝눈 · 호감형 인상 완성<em>!</em></h1>
+<div class="abs c hero__tag"><span>#자연유착 #눈매교정 #눈지방제거</span></div>
+<div class="abs vert" style="right:22px;top:380px">NATURAL · LINE · REAL STORY</div>
+<div class="pol" style="left:46px;top:350px;width:470px;height:580px;transform:rotate(-2deg)"><i style="background-image:url(img/hero_main.jpg);background-position:50% 30%"></i></div>
+<img class="clip" src="img/binder.png" style="left:22px;top:300px;width:120px;transform:rotate(-12deg)">
+<div class="zoom" style="left:452px;top:372px;width:200px;height:200px;transform:rotate(6deg)"><i style="background-image:url(img/hero_eye.jpg)"></i></div>
+<span class="cap" style="left:470px;top:590px;transform:rotate(6deg)">Natural Line</span>
+<div class="pol" style="left:500px;top:640px;width:300px;height:370px;transform:rotate(4deg)"><i style="background-image:url(img/hero_sub.jpg);background-position:42% 46%;background-size:175%"></i></div>
+<img class="st" src="img/st_heart.png" style="left:720px;top:470px;width:96px;transform:rotate(12deg)">
+<img class="st" src="img/st_star.png" style="left:28px;top:960px;width:84px;transform:rotate(-10deg)">
+</section><section class="rbs">
+<img class="rings" src="img/rings_gray.png">
+<div class="scr">Real</div><div class="bod">Before Selfie</div>
+<p class="rbs__q">양쪽 눈 크기가 달라서 사진 찍을 때마다 신경 쓰였고<br>눈두덩이 두툼해서 졸리고 피곤해 보인다는 말을 자주 들었어요.<br>그렇다고 티 나는 쌍꺼풀은 부담스러웠어요.</p>
+<div class="rbs__stage">
+ <div class="pol" style="left:130px;top:0px;width:600px;height:720px;transform:rotate(0deg)"><i style="background-image:url(img/rbs_face.jpg);background-position:50% 38%"></i></div>
+ <span class="lb" style="left:52px;top:300px">크기가 다른 짝눈</span>
+ <span class="lb" style="right:40px;top:230px">두툼한 눈두덩</span>
+ <span class="lb" style="right:58px;top:370px">졸려 보이는 눈매</span>
+ <div class="pol" style="left:130px;top:760px;width:600px;height:240px;transform:rotate(0deg)"><i style="background-image:url(img/rbs_eye.jpg);background-position:50% 50%"></i></div>
+</div>
+<div class="rbs__out">아몬드 논현 남자 눈성형<span class="x">×</span><strong>자연유착 &amp; 눈매교정 &amp; 눈지방제거</strong></div>
+</section><section class="tl"><div class="tl__head"><span class="tl__sel">SELFIE</span>
+<div class="tl__ko">아몬드 논현</div><div class="tl__en bod">Time Line</div>
+<span class="tl__pill">자연유착 &amp; 눈매교정 &amp; 눈지방제거</span></div>
+<div class="sg l"><img class="st" src="img/st_heart.png" style="right:90px;top:8px;width:78px;transform:rotate(10deg)"><div class="sg__lb"><div class="sg__en bod">Before</div><div class="sg__ko">수술 전</div></div><div class="pol" style="left:70px;top:120px;width:340px;height:420px;transform:rotate(-3deg)"><i style="background-image:url(img/b1.jpg);background-position:40% 35%"></i></div><div class="pol" style="left:450px;top:180px;width:340px;height:420px;transform:rotate(3deg)"><i style="background-image:url(img/b2.jpg);background-position:50% 30%"></i></div><img class="clip" src="img/paperclip.png" style="left:330px;top:92px;width:70px;transform:rotate(18deg)"><p class="sg__txt">양쪽 눈 크기가 달라서 <b class="h">짝눈이 늘 신경 쓰였어요.</b><br>눈두덩도 두툼해서 피곤해 보인다는 말을 자주 들었고요.<br>남자라 <b class="h">티 나는 쌍꺼풀은 부담스러웠는데,</b><br>상담 때 자연스러운 라인을 제안해 주셔서<br><b class="h">아몬드성형외과 논현점</b>으로 결정했어요!</p></div><div class="sg r"><img class="st" src="img/st_star.png" style="left:90px;top:10px;width:70px;transform:rotate(-8deg)"><div class="sg__lb"><div class="sg__en bod">D-day</div><div class="sg__ko">수술 당일</div></div><div class="pol" style="left:420px;top:110px;width:380px;height:480px;transform:rotate(2.5deg)"><i style="background-image:url(img/d1.jpg);background-position:50% 32%"></i></div><div class="zoom" style="left:250px;top:330px;width:220px;height:220px;transform:rotate(-6deg)"><i style="background-image:url(img/d_eye.jpg)"></i></div><span class="cap" style="left:268px;top:560px;transform:rotate(-6deg)">Eye Zoom</span><img class="clip" src="img/binder.png" style="left:404px;top:72px;width:100px;transform:rotate(-12deg)"><p class="sg__txt">생각보다 수술이 금방 끝나서 놀랐어요!<br>아직 붓기는 있지만 <b class="h">눈 뜨는 게 한결 가벼워진 느낌</b>이에요.<br><b class="h">양쪽 눈 크기도 비슷해진 것 같아서</b> 기대돼요 😊</p></div><div class="sg l"><img class="st" src="img/st_heart.png" style="right:90px;top:8px;width:78px;transform:rotate(10deg)"><div class="sg__lb"><div class="sg__en bod">7Day</div><div class="sg__ko">수술 7일차</div></div><div class="pol" style="left:70px;top:120px;width:340px;height:420px;transform:rotate(-3deg)"><i style="background-image:url(img/w1.jpg);background-position:50% 30%"></i></div><div class="pol" style="left:450px;top:180px;width:340px;height:420px;transform:rotate(3deg)"><i style="background-image:url(img/w2.jpg);background-position:50% 35%"></i></div><img class="clip" src="img/paperclip.png" style="left:330px;top:92px;width:70px;transform:rotate(18deg)"><p class="sg__txt">일주일 지나니까 붓기가 많이 빠졌어요.<br><b class="h">라인이 얇고 자연스러워서 회사에서도 티가 거의 안 나요.</b><br>일상생활도 무리 없이 하고 있어요 👍</p></div><div class="sg r"><img class="st" src="img/st_star.png" style="left:90px;top:10px;width:70px;transform:rotate(-8deg)"><div class="sg__lb"><div class="sg__en bod">1Month</div><div class="sg__ko">수술 한달차</div></div><div class="pol" style="left:70px;top:120px;width:340px;height:420px;transform:rotate(-3deg)"><i style="background-image:url(img/m1.jpg);background-position:50% 30%"></i></div><div class="pol" style="left:450px;top:180px;width:340px;height:420px;transform:rotate(3deg)"><i style="background-image:url(img/m2.jpg);background-position:50% 32%"></i></div><img class="clip" src="img/binder.png" style="left:60px;top:84px;width:96px;transform:rotate(-10deg)"><p class="sg__txt">한 달 지나니까 <b class="h">짝눈이었던 게 거의 느껴지지 않아요.</b><br>눈두덩이 가벼워져서 인상이 훨씬 또렷해졌고<br>주변에서 <b class="h">“요즘 인상 좋아 보인다”</b>는 말을 많이 들어요 😄</p></div><div class="sg l"><img class="st" src="img/st_heart.png" style="right:90px;top:8px;width:78px;transform:rotate(10deg)"><div class="sg__lb"><div class="sg__en bod">2Month</div><div class="sg__ko">수술 두달차</div></div><div class="pol" style="left:70px;top:110px;width:380px;height:480px;transform:rotate(-2.5deg)"><i style="background-image:url(img/mm1.jpg);background-position:42% 46%;background-size:175%"></i></div><div class="zoom" style="left:390px;top:330px;width:220px;height:220px;transform:rotate(6deg)"><i style="background-image:url(img/mm_eye.jpg)"></i></div><span class="cap" style="left:430px;top:560px;transform:rotate(6deg)">Eye Zoom</span><img class="clip" src="img/paperclip.png" style="left:370px;top:82px;width:70px;transform:rotate(18deg)"><p class="sg__txt">두 달째, 이제 완전히 원래 제 눈 같아요!<br><b class="h">부담스럽지 않은 자연스러운 라인에 호감형 인상까지</b><br>남자 눈성형 고민하시는 분들께 추천드려요 😍</p></div></section><section class="cl">
+<div class="abs bod bgword">NATURAL</div>
+<p class="cl__hook">짝짝이 눈, 두툼하고 졸려 보이던 눈매까지<br>부담스럽지 않은 자연스러운 라인으로 호감형 인상 완성</p>
+<div class="cl__name">아몬드성형외과 논현</div>
+<span class="cl__pill">자연유착 · 눈매교정 · 눈지방제거</span>
+<div class="pol" style="left:330px;top:440px;width:460px;height:600px;transform:rotate(2deg)"><i style="background-image:url(img/cl_after.jpg);background-position:50% 30%"></i></div>
+<img class="clip" src="img/binder.png" style="left:700px;top:392px;width:110px;transform:rotate(14deg)">
+<div class="scr" style="left:640px;top:960px">After</div>
+<div class="scr" style="left:70px;top:700px">Before</div>
+<div class="pol" style="left:50px;top:800px;width:290px;height:360px;transform:rotate(-5deg)"><i style="background-image:url(img/cl_before.jpg);background-position:50% 38%"></i></div>
+<svg class="abs" viewBox="0 0 140 110" style="left:300px;top:640px;width:110px;z-index:6"><path d="M10 100 C 30 40, 80 14, 128 18" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M114 8 L130 18 L116 31" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<img class="st" src="img/st_heart.png" style="left:40px;top:560px;width:100px;transform:rotate(-12deg)">
+<img class="st" src="img/st_star.png" style="left:730px;top:1110px;width:80px;transform:rotate(10deg)">
+</section>
+<div class="disc">※ 본 후기는 실제 환자분의 동의를 받아 게재하였으며,<br>개인에 따라 붓기·멍·비대칭 등 부작용이 발생할 수 있습니다.</div></body></html>
