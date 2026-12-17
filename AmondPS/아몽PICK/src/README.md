@@ -3,6 +3,7 @@
 - 시안 A `a_ticket.html` 픽 티켓 — **가로형 전후사진(위아래 배치, 사진칸 872×280 ≈ 3:1)**
 - 시안 B `b_report.html` 관찰 리포트 — 세로형 전후사진(좌우 배치)
 - 시안 C `c_award.html` 어워드 — **가로형 전후사진(위아래 배치, 사진칸 900×260 ≈ 3.5:1)**
+  - 퍼플 배경 버전: `c_award_purple.html` (c_award.html + 하단 오버라이드 스타일)
 
 폰트: Pretendard만 사용 (Medium~Black)
 
