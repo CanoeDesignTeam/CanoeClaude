@@ -5,7 +5,6 @@
 @font-face{font-family:'Pretendard';src:url('fonts/Pretendard-Bold.woff2') format('woff2');font-weight:700;}
 @font-face{font-family:'Pretendard';src:url('fonts/Pretendard-ExtraBold.woff2') format('woff2');font-weight:800;}
 @font-face{font-family:'Pretendard';src:url('fonts/Pretendard-Black.woff2') format('woff2');font-weight:900;}
-@font-face{font-family:'Jua';src:url('fonts/Jua.ttf') format('truetype');}
 
 :root{
   --purple:#914099;     /* 로고 다이아몬드 */
@@ -22,7 +21,6 @@ html,body{width:1080px;height:1350px;}
 body{font-family:'Pretendard',sans-serif;color:var(--ink);word-break:keep-all;-webkit-font-smoothing:antialiased;overflow:hidden;}
 .canvas{position:relative;width:1080px;height:1350px;overflow:hidden;}
 .abs{position:absolute;}
-.jua{font-family:'Jua',sans-serif;font-weight:400;}
 
 /* 사진 자리 (템플릿용 플레이스홀더) — 실제 사진은 <img class="ph-img"> 로 교체 */
 .ph{position:relative;background:var(--lilac-2);overflow:hidden;display:flex;align-items:center;justify-content:center;}

@@ -13,33 +13,34 @@
 .month{top:56px;right:64px;width:118px;height:118px;border-radius:50%;background:var(--white);color:var(--purple);
   display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(10deg);
   box-shadow:0 0 0 6px rgba(255,255,255,.25);}
-.month b{font:400 50px/1 'Jua';}
+.month b{font:900 46px/1 'Pretendard';letter-spacing:-.04em;}
 .month span{font:800 17px/1 'Pretendard';letter-spacing:.12em;margin-top:4px;color:var(--orchid);}
 .title{top:150px;left:66px;color:var(--white);}
-.title .pre{font:400 64px/1 'Jua';letter-spacing:-.01em;color:var(--lilac);}
-.title .main{font:400 150px/1 'Jua';letter-spacing:-.03em;margin-top:2px;
+.title .pre{font:800 58px/1 'Pretendard';letter-spacing:-.04em;color:var(--lilac);}
+.title .main{font:900 146px/1 'Pretendard';letter-spacing:-.06em;margin-top:8px;
   text-shadow:0 8px 0 var(--plum);}
 .title .main em{font-style:normal;color:var(--lilac);}
-.sub{top:404px;left:72px;font:600 32px/1 'Pretendard';color:var(--lilac);letter-spacing:-.01em;}
+.sub{top:394px;left:72px;font:600 32px/1 'Pretendard';color:var(--lilac);letter-spacing:-.01em;}
 .sub b{font-weight:800;color:var(--white);}
 
 /* 티켓 */
-.ticket{left:60px;right:60px;top:500px;height:790px;background:var(--white);border-radius:44px;}
-.ticket::before,.ticket::after{content:'';position:absolute;top:548px;width:64px;height:64px;border-radius:50%;background:var(--purple);}
+.ticket{left:60px;right:60px;top:470px;height:820px;background:var(--white);border-radius:44px;}
+.ticket::before,.ticket::after{content:'';position:absolute;top:618px;width:64px;height:64px;border-radius:50%;background:var(--purple);}
 .ticket::before{left:-32px;} .ticket::after{right:-32px;}
-.perf{position:absolute;left:48px;right:48px;top:579px;border-top:4px dashed var(--lilac-2);}
-.among{width:390px;top:218px;right:50px;z-index:3;}
-.photos{position:absolute;left:44px;right:44px;top:56px;display:flex;gap:24px;}
+.perf{position:absolute;left:48px;right:48px;top:648px;border-top:4px dashed var(--lilac-2);}
+.among{width:380px;top:194px;right:50px;z-index:3;}
+.photos{position:absolute;left:44px;right:44px;top:40px;display:flex;flex-direction:column;gap:24px;}
 .photo{flex:1;position:relative;}
-.photo .ph{height:430px;border-radius:30px;}
-.tag{position:absolute;left:50%;transform:translateX(-50%);bottom:-24px;height:52px;padding:0 30px;font-size:25px;white-space:nowrap;}
+.photo .ph{height:280px;border-radius:30px;}
+.photo.after .ph{box-shadow:inset 0 0 0 5px var(--purple);}
+.tag{position:absolute;left:20px;top:20px;height:50px;padding:0 26px;font-size:24px;white-space:nowrap;z-index:1;}
 .tag.before{background:var(--white);color:var(--purple);border:3px solid var(--purple);}
 .tag.after{background:var(--purple);color:var(--white);border:3px solid var(--purple);}
-.arrow{position:absolute;left:50%;top:271px;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;
+.arrow{position:absolute;left:50%;top:332px;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;
   background:var(--plum);color:var(--white);display:flex;align-items:center;justify-content:center;z-index:2;
   box-shadow:0 0 0 8px var(--white);}
 .arrow svg{width:34px;}
-.bottom{position:absolute;left:56px;right:56px;top:612px;bottom:30px;display:flex;align-items:center;gap:30px;}
+.bottom{position:absolute;left:56px;right:56px;top:680px;bottom:30px;display:flex;align-items:center;gap:30px;}
 .op{flex:none;width:250px;height:110px;border-radius:26px;background:var(--lilac);color:var(--purple);
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;}
 .op small{font:700 18px/1 'Pretendard';color:var(--orchid);letter-spacing:.14em;}
@@ -60,9 +61,9 @@
   <div class="abs ticket">
     <div class="photos">
       <div class="photo"><div class="ph" data-label="BEFORE PHOTO"></div><span class="chip tag before">수술 전</span></div>
-      <div class="photo"><div class="ph" data-label="AFTER PHOTO"></div><span class="chip tag after">수술 후</span></div>
+      <div class="photo after"><div class="ph" data-label="AFTER PHOTO"></div><span class="chip tag after">수술 후</span></div>
     </div>
-    <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></div>
+    <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v13M6 13l6 6 6-6"/></svg></div>
     <div class="perf"></div>
     <div class="bottom">
       <div class="op"><small>PICK 수술</small><b>자연유착<br>+ 라이너트임</b></div>
