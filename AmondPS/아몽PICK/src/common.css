@@ -1,5 +1,5 @@
 /* 이달의 아몽PICK — 공통 스타일 (1080×1350 SNS 피드)
-   브랜드 컬러만 사용: 로고 퍼플·로고 핑크퍼플·플럼·라일락·화이트 */
+   컬러: #5F4A8B · #B597DF · #F6F0E0 · #FFFFFF · #000000 만 사용 */
 @font-face{font-family:'Pretendard';src:url('fonts/Pretendard-Medium.woff2') format('woff2');font-weight:500;}
 @font-face{font-family:'Pretendard';src:url('fonts/Pretendard-SemiBold.woff2') format('woff2');font-weight:600;}
 @font-face{font-family:'Pretendard';src:url('fonts/Pretendard-Bold.woff2') format('woff2');font-weight:700;}
@@ -7,14 +7,15 @@
 @font-face{font-family:'Pretendard';src:url('fonts/Pretendard-Black.woff2') format('woff2');font-weight:900;}
 
 :root{
-  --purple:#914099;     /* 로고 다이아몬드 */
-  --orchid:#BA68AB;     /* 로고 O · C */
-  --plum:#531450;       /* 진한 포인트 */
-  --lilac:#F1E6F0;      /* 연한 배경 */
-  --lilac-2:#E9D8E7;    /* 라인·플레이스홀더 */
-  --surface:#FAF6F9;
+  /* 아몬드 브랜드 지정 컬러 5색만 사용 */
+  --purple:#5F4A8B;     /* 메인 퍼플 */
+  --plum:#5F4A8B;       /* (메인 퍼플과 동일) */
+  --orchid:#B597DF;     /* 라벤더 */
+  --lilac:#F6F0E0;      /* 크림 */
+  --lilac-2:#F6F0E0;    /* 크림 — 라인·사진 자리 */
+  --surface:#FFFFFF;
   --white:#FFFFFF;
-  --ink:#2D1F2B;
+  --ink:#000000;
 }
 *{box-sizing:border-box;margin:0;padding:0;}
 html,body{width:1080px;height:1350px;}

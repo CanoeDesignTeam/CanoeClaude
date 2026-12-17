@@ -4,9 +4,7 @@
 <style>
 .canvas{background:var(--lilac);}
 .burst{width:1300px;height:1300px;left:50%;top:-760px;transform:translateX(-50%);border-radius:50%;
-  background:repeating-conic-gradient(from 0deg,rgba(255,255,255,.55) 0deg 7deg,transparent 7deg 15deg);}
-.glow{width:900px;height:620px;left:50%;top:-120px;transform:translateX(-50%);border-radius:50%;
-  background:radial-gradient(closest-side,var(--white),rgba(255,255,255,0));}
+  background:repeating-conic-gradient(from 0deg,var(--white) 0deg 5deg,transparent 5deg 15deg);}
 .conf{color:var(--orchid);}
 .conf.p{color:var(--purple);}
 .logo{top:46px;left:50%;transform:translateX(-50%);width:104px;}
@@ -15,8 +13,8 @@
   clip-path:polygon(0 0,100% 0,calc(100% - 22px) 50%,100% 100%,0 100%,22px 50%);}
 .ribbon b{font-weight:900;color:var(--lilac-2);}
 .title{top:186px;left:0;right:0;text-align:center;}
-.title .pre{font:800 56px/1 'Pretendard';letter-spacing:-.04em;color:var(--plum);}
-.title .main{font:900 150px/1 'Pretendard';color:var(--purple);letter-spacing:-.06em;margin-top:6px;
+.title .pre{font:800 56px/1 'Pretendard';letter-spacing:-.02em;color:var(--plum);}
+.title .main{font:900 150px/1 'Pretendard';color:var(--purple);letter-spacing:-.03em;margin-top:6px;
   -webkit-text-stroke:11px var(--white);paint-order:stroke fill;
   filter:drop-shadow(0 8px 0 var(--orchid));}
 
@@ -31,7 +29,7 @@
 .cell.after .lab{background:var(--purple);color:var(--white);}
 .cell.after .lab span{color:var(--lilac-2);}
 .mid{position:absolute;left:50%;top:300px;transform:translate(-50%,-50%) rotate(45deg);width:70px;height:70px;border-radius:16px;
-  background:var(--purple);border:6px solid var(--plum);display:flex;align-items:center;justify-content:center;z-index:2;}
+  background:var(--orchid);border:6px solid var(--plum);display:flex;align-items:center;justify-content:center;z-index:2;}
 .mid svg{width:30px;transform:rotate(-45deg);}
 
 /* 하단: 아몽이 + 말풍선 */
@@ -46,15 +44,14 @@
 </style></head>
 <body><div class="canvas">
   <div class="abs burst"></div>
-  <div class="abs glow"></div>
-  <!-- 다이아몬드 컨페티 -->
+    <!-- 다이아몬드 컨페티 -->
   <i class="abs diamond conf" style="font-size:34px;left:118px;top:252px"></i>
   <i class="abs diamond conf p" style="font-size:22px;left:190px;top:350px"></i>
   <i class="abs diamond conf" style="font-size:26px;right:150px;top:240px"></i>
   <i class="abs diamond conf p" style="font-size:40px;right:96px;top:330px"></i>
   <i class="abs diamond conf" style="font-size:18px;right:150px;top:400px"></i>
 
-  <img class="abs logo" src="img/sym_color.png" alt="">
+  <img class="abs logo" src="img/sym_main.png" alt="">
   <div class="abs ribbon">아몬드성형외과 <b>1월 베스트 케이스</b></div>
   <div class="abs title"><div class="pre">이달의</div><div class="main">아몽PICK!</div></div>
 
