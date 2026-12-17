@@ -2,11 +2,12 @@
 <html lang="ko"><head><meta charset="utf-8"><title>아몽PICK 시안C — 아몽이 어워드</title>
 <link rel="stylesheet" href="common.css">
 <style>
-.canvas{background:var(--lilac);}
-.burst{width:1300px;height:1300px;left:50%;top:-760px;transform:translateX(-50%);border-radius:50%;
-  background:repeating-conic-gradient(from 0deg,var(--white) 0deg 5deg,transparent 5deg 15deg);}
-.conf{color:var(--orchid);}
+.canvas{background:var(--orchid);}
+.burst{width:1120px;height:1120px;left:50%;top:-640px;transform:translateX(-50%);border-radius:50%;background:var(--lilac);
+  box-shadow:0 0 0 26px var(--white);}
+.conf{color:var(--white);}
 .conf.p{color:var(--purple);}
+.conf.w{color:var(--white);}
 .logo{top:46px;left:50%;transform:translateX(-50%);width:104px;}
 .ribbon{top:112px;left:50%;transform:translateX(-50%);height:58px;padding:0 54px;background:var(--plum);color:var(--white);
   font:700 26px/58px 'Pretendard';letter-spacing:-.01em;white-space:nowrap;
@@ -16,7 +17,7 @@
 .title .pre{font:800 56px/1 'Pretendard';letter-spacing:-.02em;color:var(--plum);}
 .title .main{font:900 150px/1 'Pretendard';color:var(--purple);letter-spacing:-.03em;margin-top:6px;
   -webkit-text-stroke:11px var(--white);paint-order:stroke fill;
-  filter:drop-shadow(0 8px 0 var(--orchid));}
+  filter:drop-shadow(0 8px 0 var(--plum));}
 
 /* 사진 패널 — 가로형(눈 전후) 위아래 배치 */
 .panel{left:60px;right:60px;top:424px;height:600px;background:var(--plum);border-radius:48px;padding:30px;display:flex;flex-direction:column;gap:20px;}
@@ -43,15 +44,14 @@
 .bubble p .arw{color:var(--orchid);font-weight:800;margin-right:8px;}
 </style></head>
 <body><div class="canvas">
-  <div class="abs burst"></div>
-    <!-- 다이아몬드 컨페티 -->
+      <!-- 다이아몬드 컨페티 -->
   <i class="abs diamond conf" style="font-size:34px;left:118px;top:252px"></i>
-  <i class="abs diamond conf p" style="font-size:22px;left:190px;top:350px"></i>
+  <i class="abs diamond conf w" style="font-size:24px;left:110px;top:400px"></i>
   <i class="abs diamond conf" style="font-size:26px;right:150px;top:240px"></i>
   <i class="abs diamond conf p" style="font-size:40px;right:96px;top:330px"></i>
-  <i class="abs diamond conf" style="font-size:18px;right:150px;top:400px"></i>
+  <i class="abs diamond conf w" style="font-size:20px;right:150px;top:392px"></i>
 
-  <img class="abs logo" src="img/sym_main.png" alt="">
+  <img class="abs logo" src="img/sym_white.png" alt="">
   <div class="abs ribbon">아몬드성형외과 <b>1월 베스트 케이스</b></div>
   <div class="abs title"><div class="pre">이달의</div><div class="main">아몽PICK!</div></div>
 
