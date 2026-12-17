@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>아몽PICK 시안A — 픽 티켓</title>
+<link rel="stylesheet" href="common.css">
+<style>
+.canvas{background:var(--purple);}
+/* 배경 다이아몬드 패턴 */
+.pattern{inset:0;background-image:
+  linear-gradient(45deg,rgba(186,104,171,.35) 25%,transparent 25%,transparent 75%,rgba(186,104,171,.35) 75%),
+  linear-gradient(45deg,rgba(186,104,171,.35) 25%,transparent 25%,transparent 75%,rgba(186,104,171,.35) 75%);
+  background-size:90px 90px;background-position:0 0,45px 45px;opacity:.22;
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 55%);mask-image:linear-gradient(180deg,#000 0%,transparent 55%);}
+.logo{top:66px;left:72px;width:112px;}
+.month{top:56px;right:64px;width:118px;height:118px;border-radius:50%;background:var(--white);color:var(--purple);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(10deg);
+  box-shadow:0 0 0 6px rgba(255,255,255,.25);}
+.month b{font:400 50px/1 'Jua';}
+.month span{font:800 17px/1 'Pretendard';letter-spacing:.12em;margin-top:4px;color:var(--orchid);}
+.title{top:150px;left:66px;color:var(--white);}
+.title .pre{font:400 64px/1 'Jua';letter-spacing:-.01em;color:var(--lilac);}
+.title .main{font:400 150px/1 'Jua';letter-spacing:-.03em;margin-top:2px;
+  text-shadow:0 8px 0 var(--plum);}
+.title .main em{font-style:normal;color:var(--lilac);}
+.sub{top:404px;left:72px;font:600 32px/1 'Pretendard';color:var(--lilac);letter-spacing:-.01em;}
+.sub b{font-weight:800;color:var(--white);}
+
+/* 티켓 */
+.ticket{left:60px;right:60px;top:500px;height:790px;background:var(--white);border-radius:44px;}
+.ticket::before,.ticket::after{content:'';position:absolute;top:548px;width:64px;height:64px;border-radius:50%;background:var(--purple);}
+.ticket::before{left:-32px;} .ticket::after{right:-32px;}
+.perf{position:absolute;left:48px;right:48px;top:579px;border-top:4px dashed var(--lilac-2);}
+.among{width:390px;top:218px;right:50px;z-index:3;}
+.photos{position:absolute;left:44px;right:44px;top:56px;display:flex;gap:24px;}
+.photo{flex:1;position:relative;}
+.photo .ph{height:430px;border-radius:30px;}
+.tag{position:absolute;left:50%;transform:translateX(-50%);bottom:-24px;height:52px;padding:0 30px;font-size:25px;white-space:nowrap;}
+.tag.before{background:var(--white);color:var(--purple);border:3px solid var(--purple);}
+.tag.after{background:var(--purple);color:var(--white);border:3px solid var(--purple);}
+.arrow{position:absolute;left:50%;top:271px;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;
+  background:var(--plum);color:var(--white);display:flex;align-items:center;justify-content:center;z-index:2;
+  box-shadow:0 0 0 8px var(--white);}
+.arrow svg{width:34px;}
+.bottom{position:absolute;left:56px;right:56px;top:612px;bottom:30px;display:flex;align-items:center;gap:30px;}
+.op{flex:none;width:250px;height:110px;border-radius:26px;background:var(--lilac);color:var(--purple);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;}
+.op small{font:700 18px/1 'Pretendard';color:var(--orchid);letter-spacing:.14em;}
+.op b{font:800 27px/1.15 'Pretendard';text-align:center;letter-spacing:-.02em;}
+.points{flex:1;display:flex;flex-direction:column;gap:14px;}
+.points p{font:600 30px/1.25 'Pretendard';color:var(--ink);letter-spacing:-.02em;display:flex;align-items:center;gap:14px;}
+.points p .diamond{color:var(--orchid);font-size:30px;flex:none;}
+.points p.hl{font-weight:800;color:var(--purple);}
+.points p.hl .diamond{color:var(--purple);}
+</style></head>
+<body><div class="canvas">
+  <div class="abs pattern"></div>
+  <img class="abs logo" src="img/sym_white.png" alt="">
+  <div class="abs month"><b>1월</b><span>BEST</span></div>
+  <div class="abs title"><div class="pre">이달의</div><div class="main">아몽<em>PICK!</em></div></div>
+  <div class="abs sub">아몬드성형외과 <b>1월 베스트 케이스</b></div>
+
+  <div class="abs ticket">
+    <div class="photos">
+      <div class="photo"><div class="ph" data-label="BEFORE PHOTO"></div><span class="chip tag before">수술 전</span></div>
+      <div class="photo"><div class="ph" data-label="AFTER PHOTO"></div><span class="chip tag after">수술 후</span></div>
+    </div>
+    <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></div>
+    <div class="perf"></div>
+    <div class="bottom">
+      <div class="op"><small>PICK 수술</small><b>자연유착<br>+ 라이너트임</b></div>
+      <div class="points">
+        <p><i class="diamond"></i>묻혀 보이던 쌍꺼풀 라인</p>
+        <p class="hl"><i class="diamond"></i>자연스러운 라인, 시원한 눈매</p>
+      </div>
+    </div>
+  </div>
+  <img class="abs among" src="img/among_peek.png" alt="">
+</div></body></html>
