@@ -55,20 +55,20 @@ b.h{color:var(--pt);font-weight:800}
 
 
 /* HERO v4 — 크럼플 페이퍼 프로필 포스터형 */
-.pf{height:1330px;background:url(img/paper_crumple.jpg) center top/860px auto #F2F2F0;overflow:hidden;text-align:center}
+.pf{height:1290px;background:url(img/paper_crumple.jpg) center top/860px auto #F2F2F0;overflow:hidden;text-align:center}
 .pf__icon{left:0;right:0;top:34px;margin:auto;width:130px;height:86px}
 .pf__scr{top:122px;font-family:'Yellowtail',cursive;font-size:54px;line-height:1;color:#8FB0EE;-webkit-text-stroke:1.3px #1C3AA9;letter-spacing:.01em}
 .pf__title{top:186px;font-family:'Abril Fatface',serif;font-size:112px;line-height:1;color:#1C3AA9;letter-spacing:.005em}
-.pf__l1{top:326px;font-size:23px;font-weight:600;color:#3a3f4c;letter-spacing:-.02em}
-.pf__h{top:360px;font-size:40px;font-weight:900;color:#1d2433;letter-spacing:-.045em}
+.pf__l1{top:344px;font-size:23px;font-weight:600;color:#3a3f4c;letter-spacing:-.02em}
+.pf__h{top:378px;font-size:40px;font-weight:900;color:#1d2433;letter-spacing:-.045em}
 .pf__h b{color:#1C3AA9}
 .pill{position:absolute;height:40px;width:190px;border:1.6px solid #2a2a2a;border-radius:999px;background:rgba(255,255,255,.35);font-size:17px;font-weight:700;line-height:37px;color:#1d1d1d;letter-spacing:-.02em;text-align:center}
-.pf__panel{left:52px;top:584px;width:756px;height:594px;border:2.5px solid #1b1b1b;border-radius:30px;background:#3A62C8}
+.pf__panel{left:52px;top:630px;width:756px;height:548px;border:2.5px solid #1b1b1b;border-radius:30px;background:#3A62C8}
 .pf__clip{left:0;top:0;width:860px;height:1177px;overflow:hidden}
-.pf__cut{left:170px;top:410px;width:520px;filter:drop-shadow(0 6px 14px rgba(10,20,70,.28))}
+.pf__cut{left:80px;top:548px;width:699px;filter:drop-shadow(0 6px 14px rgba(10,20,70,.28))}
 
 /* RBS */
-.rbs{background:#fff;padding:150px 0 110px;text-align:center}
+.rbs{background:#fff;padding:110px 0 110px;text-align:center}
 .rings{position:absolute;left:0;top:-64px;width:860px;z-index:6}
 .rbs .scr{font-size:110px;color:#1d2433;margin-left:-120px}
 .rbs .bod{font-size:80px;color:var(--pt);margin-top:-18px}
@@ -179,13 +179,12 @@ hero=f'''<section class="hero pf">
 <div class="abs c pf__title">REAL STORY</div>
 <p class="abs c pf__l1">티 나지 않게 자연스럽게, 짝눈은 균형 있게!</p>
 <h1 class="abs c pf__h">남자 짝눈 · <b>호감형 인상 완성!</b></h1>
-<span class="pill" style="left:72px;top:452px">남자 짝눈</span><span class="pill" style="left:96px;top:502px">자연스러운 라인</span><span class="pill" style="right:72px;top:452px">호감형 인상</span><span class="pill" style="right:96px;top:502px">AMOND 논현</span><span class="pill" style="left:52px;top:1206px;width:176px">자연유착</span><span class="pill" style="left:245px;top:1206px;width:176px">눈매교정</span><span class="pill" style="left:438px;top:1206px;width:176px">눈지방제거</span><span class="pill" style="left:631px;top:1206px;width:176px">남자 눈성형</span>
+<span class="pill" style="left:72px;top:496px">남자 짝눈</span><span class="pill" style="left:96px;top:548px">자연스러운 라인</span><span class="pill" style="right:72px;top:496px">호감형 인상</span><span class="pill" style="right:96px;top:548px">AMOND 논현</span><span class="pill" style="left:52px;top:1206px;width:176px">자연유착</span><span class="pill" style="left:245px;top:1206px;width:176px">눈매교정</span><span class="pill" style="left:438px;top:1206px;width:176px">눈지방제거</span><span class="pill" style="left:631px;top:1206px;width:176px">남자 눈성형</span>
 <div class="abs pf__panel"></div>
 <div class="abs pf__clip"><img class="abs pf__cut" src="img/hero_sticker.png"></div>
 </section>'''
 
 rbs=f'''<section class="rbs">
-<img class="rings" src="img/rings_gray.png">
 <div class="scr">Real</div><div class="bod">Before Selfie</div>
 <p class="rbs__q">양쪽 눈 크기가 달라서 사진 찍을 때마다 신경 쓰였고<br>눈두덩이 두툼해서 졸리고 피곤해 보인다는 말을 자주 들었어요.<br>그렇다고 티 나는 쌍꺼풀은 부담스러웠어요.</p>
 <div class="rbs__stage">
