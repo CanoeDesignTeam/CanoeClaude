@@ -3,58 +3,48 @@
 <link rel="stylesheet" href="common.css">
 <style>
 .canvas{background:var(--purple);}
-/* 배경 다이아몬드 패턴 */
-.pattern{inset:0;background-image:
-  linear-gradient(45deg,rgba(186,104,171,.35) 25%,transparent 25%,transparent 75%,rgba(186,104,171,.35) 75%),
-  linear-gradient(45deg,rgba(186,104,171,.35) 25%,transparent 25%,transparent 75%,rgba(186,104,171,.35) 75%);
-  background-size:90px 90px;background-position:0 0,45px 45px;opacity:.22;
-  -webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 55%);mask-image:linear-gradient(180deg,#000 0%,transparent 55%);}
-.logo{top:66px;left:72px;width:112px;}
-.month{top:56px;right:64px;width:118px;height:118px;border-radius:50%;background:var(--white);color:var(--purple);
+.logo{top:58px;left:64px;width:92px;}
+.month{top:44px;right:60px;width:100px;height:100px;border-radius:50%;background:var(--white);color:var(--purple);
   display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(10deg);
-  box-shadow:0 0 0 6px var(--orchid);}
-.month b{font:900 46px/1 'Pretendard';letter-spacing:-.04em;}
-.month span{font:800 17px/1 'Pretendard';letter-spacing:.12em;margin-top:4px;color:var(--orchid);}
-.title{top:150px;left:66px;color:var(--white);}
-.title .pre{font:800 58px/1 'Pretendard';letter-spacing:-.02em;color:var(--lilac);}
-.title .main{font:900 146px/1 'Pretendard';letter-spacing:-.03em;margin-top:8px;
-  text-shadow:0 8px 0 var(--orchid);}
+  box-shadow:0 0 0 5px var(--orchid);}
+.month b{font:900 38px/1 'Pretendard';letter-spacing:-.03em;}
+.month span{font:800 14px/1 'Pretendard';letter-spacing:.12em;margin-top:4px;color:var(--orchid);}
+.title{top:112px;left:60px;color:var(--white);}
+.title .pre{font:800 36px/1 'Pretendard';letter-spacing:-.02em;color:var(--lilac);}
+.title .main{font:900 94px/1 'Pretendard';letter-spacing:-.03em;margin-top:6px;text-shadow:0 5px 0 var(--orchid);}
 .title .main em{font-style:normal;color:var(--lilac);}
-.sub{top:394px;left:72px;font:600 32px/1 'Pretendard';color:var(--lilac);letter-spacing:-.01em;}
+.sub{top:268px;left:64px;font:600 25px/1 'Pretendard';color:var(--lilac);letter-spacing:-.01em;}
 .sub b{font-weight:800;color:var(--white);}
+.among{width:210px;top:170px;right:82px;z-index:3;}
 
 /* 티켓 */
-.ticket{left:60px;right:60px;top:470px;height:820px;background:var(--white);border-radius:44px;}
-.ticket::before,.ticket::after{content:'';position:absolute;top:618px;width:64px;height:64px;border-radius:50%;background:var(--purple);}
-.ticket::before{left:-32px;} .ticket::after{right:-32px;}
-.perf{position:absolute;left:48px;right:48px;top:648px;border-top:4px dashed var(--lilac-2);}
-.among{width:380px;top:194px;right:50px;z-index:3;}
-.photos{position:absolute;left:44px;right:44px;top:40px;display:flex;flex-direction:column;gap:24px;}
-.photo{flex:1;position:relative;}
-.photo .ph{height:280px;border-radius:30px;}
+.ticket{left:60px;right:60px;top:318px;height:990px;background:var(--white);border-radius:40px;}
+.ticket::before,.ticket::after{content:'';position:absolute;top:786px;width:56px;height:56px;border-radius:50%;background:var(--purple);}
+.ticket::before{left:-28px;} .ticket::after{right:-28px;}
+.perf{position:absolute;left:44px;right:44px;top:812px;border-top:4px dashed var(--lilac-2);}
+.photos{position:absolute;left:28px;right:28px;top:28px;display:flex;flex-direction:column;gap:20px;}
+.photo{position:relative;}
+.photo .ph{height:372px;border-radius:26px;}
 .photo.after .ph{box-shadow:inset 0 0 0 5px var(--purple);}
-.tag{position:absolute;left:20px;top:20px;height:50px;padding:0 26px;font-size:24px;white-space:nowrap;z-index:1;}
+.tag{position:absolute;left:18px;top:18px;height:46px;padding:0 22px;font-size:22px;white-space:nowrap;z-index:1;}
 .tag.before{background:var(--white);color:var(--purple);border:3px solid var(--purple);}
 .tag.after{background:var(--purple);color:var(--white);border:3px solid var(--purple);}
-.arrow{position:absolute;left:50%;top:332px;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;
-  background:var(--plum);color:var(--white);display:flex;align-items:center;justify-content:center;z-index:2;
-  box-shadow:0 0 0 8px var(--white);}
-.arrow svg{width:34px;}
-.bottom{position:absolute;left:56px;right:56px;top:680px;bottom:30px;display:flex;align-items:center;gap:30px;}
-.op{flex:none;width:250px;height:110px;border-radius:26px;background:var(--lilac);color:var(--purple);
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;}
-.op small{font:700 18px/1 'Pretendard';color:var(--orchid);letter-spacing:.14em;}
-.op b{font:800 27px/1.15 'Pretendard';text-align:center;letter-spacing:-.02em;}
-.points{flex:1;display:flex;flex-direction:column;gap:14px;}
-.points p{font:600 30px/1.25 'Pretendard';color:var(--ink);letter-spacing:-.02em;display:flex;align-items:center;gap:14px;}
-.points p .diamond{color:var(--orchid);font-size:30px;flex:none;}
+.arrow{position:absolute;left:50%;top:410px;transform:translate(-50%,-50%);width:62px;height:62px;border-radius:50%;
+  background:var(--purple);display:flex;align-items:center;justify-content:center;z-index:2;box-shadow:0 0 0 7px var(--white);}
+.arrow svg{width:28px;}
+.bottom{position:absolute;left:44px;right:44px;top:838px;bottom:24px;display:flex;align-items:center;gap:34px;}
+.op{flex:none;display:flex;flex-direction:column;gap:10px;padding-right:34px;border-right:3px solid var(--lilac-2);}
+.op small{font:800 18px/1 'Pretendard';color:var(--orchid);letter-spacing:.14em;}
+.op b{font:900 38px/1.1 'Pretendard';color:var(--purple);letter-spacing:-.03em;white-space:nowrap;}
+.points{flex:1;display:flex;flex-direction:column;gap:12px;}
+.points p{font:600 25px/1.25 'Pretendard';color:var(--ink);letter-spacing:-.02em;display:flex;align-items:center;gap:12px;}
+.points p .diamond{color:var(--orchid);font-size:24px;flex:none;}
 .points p.hl{font-weight:800;color:var(--purple);}
 .points p.hl .diamond{color:var(--purple);}
 </style></head>
 <body><div class="canvas">
-  <i class="abs diamond" style="color:var(--orchid);font-size:30px;left:600px;top:170px"></i>
-  <i class="abs diamond" style="color:var(--orchid);font-size:18px;left:640px;top:120px"></i>
-  <i class="abs diamond" style="color:var(--orchid);font-size:22px;left:44px;top:440px"></i>
+  <i class="abs diamond" style="color:var(--orchid);font-size:22px;right:320px;top:214px"></i>
+  <i class="abs diamond" style="color:var(--orchid);font-size:14px;right:296px;top:182px"></i>
   <img class="abs logo" src="img/sym_white.png" alt="">
   <div class="abs month"><b>1월</b><span>BEST</span></div>
   <div class="abs title"><div class="pre">이달의</div><div class="main">아몽<em>PICK!</em></div></div>
@@ -68,7 +58,7 @@
     <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v13M6 13l6 6 6-6"/></svg></div>
     <div class="perf"></div>
     <div class="bottom">
-      <div class="op"><small>PICK 수술</small><b>자연유착<br>+ 라이너트임</b></div>
+      <div class="op"><small>PICK 수술</small><b>자연유착 + 라이너트임</b></div>
       <div class="points">
         <p><i class="diamond"></i>묻혀 보이던 쌍꺼풀 라인</p>
         <p class="hl"><i class="diamond"></i>자연스러운 라인, 시원한 눈매</p>

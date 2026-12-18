@@ -25,7 +25,7 @@ body{font-family:'Pretendard',sans-serif;color:var(--ink);word-break:keep-all;-w
 
 /* 사진 자리 (템플릿용 플레이스홀더) — 실제 사진은 <img class="ph-img"> 로 교체 */
 .ph{position:relative;background:var(--lilac-2);overflow:hidden;display:flex;align-items:center;justify-content:center;}
-.ph::after{content:attr(data-label);font:600 26px/1 'Pretendard';color:var(--orchid);letter-spacing:.08em;}
+.ph::after{content:attr(data-label);font:600 24px/1 'Pretendard';color:var(--orchid);letter-spacing:.08em;}
 .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
 
 .chip{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;font-weight:800;}

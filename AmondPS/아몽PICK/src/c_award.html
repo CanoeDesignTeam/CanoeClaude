@@ -3,53 +3,47 @@
 <link rel="stylesheet" href="common.css">
 <style>
 .canvas{background:var(--orchid);}
-.burst{width:1120px;height:1120px;left:50%;top:-640px;transform:translateX(-50%);border-radius:50%;background:var(--lilac);
-  box-shadow:0 0 0 26px var(--white);}
 .conf{color:var(--white);}
 .conf.p{color:var(--purple);}
-.conf.w{color:var(--white);}
-.logo{top:46px;left:50%;transform:translateX(-50%);width:104px;}
-.ribbon{top:112px;left:50%;transform:translateX(-50%);height:58px;padding:0 54px;background:var(--plum);color:var(--white);
-  font:700 26px/58px 'Pretendard';letter-spacing:-.01em;white-space:nowrap;
-  clip-path:polygon(0 0,100% 0,calc(100% - 22px) 50%,100% 100%,0 100%,22px 50%);}
+.logo{top:40px;left:50%;transform:translateX(-50%);width:84px;}
+.ribbon{top:90px;left:50%;transform:translateX(-50%);height:46px;padding:0 44px;background:var(--plum);color:var(--white);
+  font:700 21px/46px 'Pretendard';letter-spacing:-.01em;white-space:nowrap;
+  clip-path:polygon(0 0,100% 0,calc(100% - 18px) 50%,100% 100%,0 100%,18px 50%);}
 .ribbon b{font-weight:900;color:var(--lilac-2);}
-.title{top:186px;left:0;right:0;text-align:center;}
-.title .pre{font:800 56px/1 'Pretendard';letter-spacing:-.02em;color:var(--plum);}
-.title .main{font:900 150px/1 'Pretendard';color:var(--purple);letter-spacing:-.03em;margin-top:6px;
-  -webkit-text-stroke:11px var(--white);paint-order:stroke fill;
-  filter:drop-shadow(0 8px 0 var(--plum));}
+.title{top:152px;left:0;right:0;text-align:center;}
+.title .pre{font:800 34px/1 'Pretendard';letter-spacing:-.02em;color:var(--plum);}
+.title .main{font:900 88px/1 'Pretendard';color:var(--purple);letter-spacing:-.03em;margin-top:6px;
+  -webkit-text-stroke:8px var(--white);paint-order:stroke fill;filter:drop-shadow(0 5px 0 var(--plum));}
 
-/* 사진 패널 — 가로형(눈 전후) 위아래 배치 */
-.panel{left:60px;right:60px;top:424px;height:600px;background:var(--plum);border-radius:48px;padding:30px;display:flex;flex-direction:column;gap:20px;}
+/* 사진 패널 — 양쪽 눈 가로형, 위아래 배치 */
+.panel{left:60px;right:60px;top:300px;height:816px;background:var(--plum);border-radius:40px;padding:24px;display:flex;flex-direction:column;gap:16px;}
 .cell{position:relative;flex:1;}
-.cell .ph{height:100%;border-radius:30px;}
-.cell.after .ph{box-shadow:inset 0 0 0 6px var(--orchid);}
-.cell .lab{position:absolute;left:22px;top:22px;z-index:1;height:48px;padding:0 22px;border-radius:999px;display:flex;align-items:center;gap:8px;
-  font:800 22px/1 'Pretendard';letter-spacing:.1em;background:var(--white);color:var(--plum);}
+.cell .ph{height:100%;border-radius:26px;}
+.cell.after .ph{box-shadow:inset 0 0 0 5px var(--orchid);}
+.cell .lab{position:absolute;left:18px;top:18px;z-index:1;height:44px;padding:0 20px;border-radius:999px;display:flex;align-items:center;gap:8px;
+  font:800 20px/1 'Pretendard';letter-spacing:.1em;background:var(--white);color:var(--plum);}
 .cell .lab span{font-weight:700;letter-spacing:0;color:var(--orchid);}
 .cell.after .lab{background:var(--purple);color:var(--white);}
 .cell.after .lab span{color:var(--lilac-2);}
-.mid{position:absolute;left:50%;top:300px;transform:translate(-50%,-50%) rotate(45deg);width:70px;height:70px;border-radius:16px;
-  background:var(--orchid);border:6px solid var(--plum);display:flex;align-items:center;justify-content:center;z-index:2;}
-.mid svg{width:30px;transform:rotate(-45deg);}
+.mid{position:absolute;left:50%;top:408px;transform:translate(-50%,-50%) rotate(45deg);width:58px;height:58px;border-radius:14px;
+  background:var(--orchid);border:5px solid var(--plum);display:flex;align-items:center;justify-content:center;z-index:2;}
+.mid svg{width:26px;transform:rotate(-45deg);}
 
 /* 하단: 아몽이 + 말풍선 */
-.among{width:262px;left:66px;top:990px;z-index:3;}
-.bubble{left:368px;right:60px;top:1056px;height:244px;background:var(--white);border-radius:40px;padding:32px 40px;}
-.bubble::before{content:'';position:absolute;left:-34px;top:80px;border:20px solid transparent;border-right:36px solid var(--white);border-left:0;}
-.bubble .op{height:50px;padding:0 24px;background:var(--purple);color:var(--white);font-size:24px;}
-.bubble p{font:600 29px/1.2 'Pretendard';letter-spacing:-.02em;margin-top:20px;color:var(--ink);}
-.bubble p + p{margin-top:12px;}
-.bubble p.hl{font:800 38px/1.15 'Pretendard';letter-spacing:-.03em;color:var(--purple);}
+.among{width:166px;left:72px;top:1098px;z-index:3;}
+.bubble{left:268px;right:60px;top:1140px;height:176px;background:var(--white);border-radius:32px;padding:24px 34px;}
+.bubble::before{content:'';position:absolute;left:-28px;top:52px;border:16px solid transparent;border-right:30px solid var(--white);border-left:0;}
+.bubble .op{height:48px;padding:0 24px;background:var(--purple);color:var(--white);font-size:28px;font-weight:900;letter-spacing:-.02em;}
+.bubble p{font:600 24px/1.2 'Pretendard';letter-spacing:-.02em;margin-top:14px;color:var(--ink);}
+.bubble p + p{margin-top:8px;}
+.bubble p.hl{font:800 30px/1.15 'Pretendard';letter-spacing:-.03em;color:var(--purple);}
 .bubble p .arw{color:var(--orchid);font-weight:800;margin-right:8px;}
 </style></head>
 <body><div class="canvas">
-      <!-- 다이아몬드 컨페티 -->
-  <i class="abs diamond conf" style="font-size:34px;left:118px;top:252px"></i>
-  <i class="abs diamond conf w" style="font-size:24px;left:110px;top:400px"></i>
-  <i class="abs diamond conf" style="font-size:26px;right:150px;top:240px"></i>
-  <i class="abs diamond conf p" style="font-size:40px;right:96px;top:330px"></i>
-  <i class="abs diamond conf w" style="font-size:20px;right:150px;top:392px"></i>
+  <i class="abs diamond conf" style="font-size:26px;left:170px;top:190px"></i>
+  <i class="abs diamond conf p" style="font-size:16px;left:226px;top:248px"></i>
+  <i class="abs diamond conf" style="font-size:18px;right:200px;top:176px"></i>
+  <i class="abs diamond conf p" style="font-size:28px;right:164px;top:236px"></i>
 
   <img class="abs logo" src="img/sym_white.png" alt="">
   <div class="abs ribbon">아몬드성형외과 <b>1월 베스트 케이스</b></div>
