@@ -53,6 +53,20 @@ b.h{color:var(--pt);font-weight:800}
 .cal__cut{left:372px;top:210px;width:540px;z-index:4;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 90px);mask-image:linear-gradient(90deg,transparent 0,#000 90px);filter:drop-shadow(-6px 10px 14px rgba(0,0,0,.22))}
 .cal__copy{left:378px;top:430px;z-index:8;font-family:'Inter',sans-serif;font-weight:600;font-size:15px;line-height:1.05;color:#1C3AA9;text-align:center}
 
+
+/* HERO v4 — 크럼플 페이퍼 프로필 포스터형 */
+.pf{height:1330px;background:url(img/paper_crumple.jpg) center top/860px auto #F2F2F0;overflow:hidden;text-align:center}
+.pf__icon{left:0;right:0;top:34px;margin:auto;width:130px;height:86px}
+.pf__scr{top:122px;font-family:'Yellowtail',cursive;font-size:54px;line-height:1;color:#8FB0EE;-webkit-text-stroke:1.3px #1C3AA9;letter-spacing:.01em}
+.pf__title{top:186px;font-family:'Abril Fatface',serif;font-size:112px;line-height:1;color:#1C3AA9;letter-spacing:.005em}
+.pf__l1{top:326px;font-size:23px;font-weight:600;color:#3a3f4c;letter-spacing:-.02em}
+.pf__h{top:360px;font-size:40px;font-weight:900;color:#1d2433;letter-spacing:-.045em}
+.pf__h b{color:#1C3AA9}
+.pill{position:absolute;height:40px;width:190px;border:1.6px solid #2a2a2a;border-radius:999px;background:rgba(255,255,255,.35);font-size:17px;font-weight:700;line-height:37px;color:#1d1d1d;letter-spacing:-.02em;text-align:center}
+.pf__panel{left:52px;top:584px;width:756px;height:594px;border:2.5px solid #1b1b1b;border-radius:30px;background:#3A62C8}
+.pf__clip{left:0;top:0;width:860px;height:1177px;overflow:hidden}
+.pf__cut{left:170px;top:410px;width:520px;filter:drop-shadow(0 6px 14px rgba(10,20,70,.28))}
+
 /* RBS */
 .rbs{background:#fff;padding:150px 0 110px;text-align:center}
 .rings{position:absolute;left:0;top:-64px;width:860px;z-index:6}
@@ -158,6 +172,18 @@ hero=f'''<section class="hero cal">
 <span class="lab ko" style="left:520px;top:968px;font-size:21px">#자연유착 #눈매교정 #눈지방제거</span>
 </section>'''
 
+# ↓ v4 크럼플 페이퍼 프로필 포스터형 히어로 (위의 hero들을 덮어씀)
+hero=f'''<section class="hero pf">
+<svg class="abs pf__icon" viewBox="0 0 130 86" fill="none" stroke="#1C3AA9" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 50 C 38 18, 92 18, 116 50" fill="#fff"/><path d="M14 50 C 38 76, 92 76, 116 50" fill="#fff"/><path d="M20 40 C 44 10, 88 10, 112 38" stroke-width="2.4"/><circle cx="65" cy="50" r="17" fill="#1C3AA9"/><circle cx="71" cy="44" r="5" fill="#fff" stroke="none"/><path d="M30 30 l-8 -9 M48 22 l-4 -11 M65 19 v-12 M82 22 l4 -11 M100 30 l8 -9" stroke-width="2.6"/><path d="M8 66 q4 -4 8 0 M114 66 q4 -4 8 0" stroke="#8FB0EE" stroke-width="2.4"/></svg>
+<div class="abs c pf__scr">Natural &amp; Balance</div>
+<div class="abs c pf__title">REAL STORY</div>
+<p class="abs c pf__l1">티 나지 않게 자연스럽게, 짝눈은 균형 있게!</p>
+<h1 class="abs c pf__h">남자 짝눈 · <b>호감형 인상 완성!</b></h1>
+<span class="pill" style="left:72px;top:452px">남자 짝눈</span><span class="pill" style="left:96px;top:502px">자연스러운 라인</span><span class="pill" style="right:72px;top:452px">호감형 인상</span><span class="pill" style="right:96px;top:502px">AMOND 논현</span><span class="pill" style="left:52px;top:1206px;width:176px">자연유착</span><span class="pill" style="left:245px;top:1206px;width:176px">눈매교정</span><span class="pill" style="left:438px;top:1206px;width:176px">눈지방제거</span><span class="pill" style="left:631px;top:1206px;width:176px">남자 눈성형</span>
+<div class="abs pf__panel"></div>
+<div class="abs pf__clip"><img class="abs pf__cut" src="img/hero_sticker.png"></div>
+</section>'''
+
 rbs=f'''<section class="rbs">
 <img class="rings" src="img/rings_gray.png">
 <div class="scr">Real</div><div class="bod">Before Selfie</div>
@@ -223,6 +249,6 @@ cl=f'''<section class="cl">
 
 html=f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>아몬드 논현 REAL STORY - R이영준님</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yellowtail&family=DM+Serif+Display&family=Inter:wght@300;500;600&family=Bodoni+Moda:ital,wght@0,500;1,500&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yellowtail&family=DM+Serif+Display&family=Inter:wght@300;500;600&family=Abril+Fatface&family=Bodoni+Moda:ital,wght@0,500;1,500&display=block">
 <style>{CSS}</style></head><body>{hero}{rbs}{tl}{cl}</body></html>'''
 open(OUT,'w').write(html)
