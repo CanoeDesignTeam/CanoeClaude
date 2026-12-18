@@ -2,7 +2,7 @@
 
 - 시안 A `a_ticket.html` 픽 티켓 — 사진칸 904×372 (약 2.4:1, 양쪽 눈 가로형)
 - 시안 B `b_report.html` 관찰 리포트 — 사진칸 940×360 (약 2.6:1, 양쪽 눈 가로형)
-- 시안 C `c_award.html` 어워드(라벤더 배경) — 사진칸 912×384 (약 2.4:1, 양쪽 눈 가로형)
+- 시안 C `c_award.html` 어워드(라벤더 배경) — 사진칸 912×376 (약 2.4:1, 양쪽 눈 가로형)
   - 퍼플 배경 버전: `c_award_purple.html` (c_award.html + 하단 오버라이드 스타일)
 
 폰트: Pretendard만 사용 (Medium~Black)
