@@ -1,0 +1,10 @@
+R이영준 리얼스토리 PSD — 사용 폰트 (텍스트 수정 시 참고)
+
+※ PSD 안의 글자는 요소별 개별 레이어지만 래스터(이미지)라 바로 편집되지 않습니다.
+   글자를 바꾸려면 아래 폰트로 새 텍스트 레이어를 만들어 교체해 주세요. 원고는 원고.md 참고.
+
+- 국문 전체: Pretendard (본문 400~600 / 강조 700~900)
+- REAL STORY 큰 제목: Abril Fatface
+- Natural & Balance, Real, Before/After 스크립트: Yellowtail
+- Before Selfie, Time Line, 단계명(Before·D-day·7Day…), BALANCE: Bodoni Moda 500
+- 포인트 컬러: #1C3AA9 / 진한 블루 #142C86 / 연한 배경 #EAF1FB / 말풍선 #DCE7F8
