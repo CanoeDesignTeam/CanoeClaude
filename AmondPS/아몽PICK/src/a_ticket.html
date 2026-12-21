@@ -7,14 +7,15 @@
 .month{top:34px;right:50px;width:142px;height:142px;border-radius:50%;background:var(--white);color:var(--purple);
   display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(10deg);
   box-shadow:0 0 0 7px var(--orchid);}
-.month b{font:900 54px/1 'Pretendard';letter-spacing:-.03em;}
-.month span{font:800 20px/1 'Pretendard';letter-spacing:.12em;margin-top:6px;color:var(--orchid);}
-.title{top:128px;left:60px;color:var(--white);white-space:nowrap;}
-.title .pre{color:var(--white);margin-right:.22em;}
-.title .main{font:900 84px/1 'Pretendard';letter-spacing:-.03em;text-shadow:0 5px 0 var(--orchid);}
-.title .main em{font-style:normal;color:var(--lilac);}
-.sub{top:246px;left:64px;font:600 25px/1 'Pretendard';color:var(--lilac);letter-spacing:-.01em;}
+.month b{font:900 46px/1 'Pretendard';letter-spacing:-.03em;}
+.month span{font:900 24px/1 'Pretendard';letter-spacing:.04em;margin-top:6px;color:var(--orchid);}
+.sub{top:108px;left:64px;font:600 26px/1 'Pretendard';color:var(--lilac);letter-spacing:-.01em;}
 .sub b{font-weight:800;color:var(--white);}
+.title{top:146px;left:60px;color:var(--white);white-space:nowrap;}
+.title .main{font:900 76px/1 'Pretendard';letter-spacing:-.03em;text-shadow:0 5px 0 var(--orchid);}
+.title .main em{font-style:normal;color:var(--lilac);}
+.case{top:248px;left:62px;height:50px;padding:0 24px;background:var(--white);color:var(--purple);font-size:28px;font-weight:900;letter-spacing:-.02em;gap:10px;}
+.case .diamond{font-size:16px;color:var(--orchid);}
 .among{width:262px;top:131px;right:150px;z-index:3;}
 
 /* 티켓 */
@@ -33,11 +34,9 @@
   background:var(--purple);display:flex;align-items:center;justify-content:center;z-index:2;box-shadow:0 0 0 7px var(--white);}
 .arrow svg{width:28px;}
 .bottom{position:absolute;left:40px;right:36px;top:838px;bottom:24px;display:flex;align-items:center;gap:26px;}
-.op{flex:none;display:flex;flex-direction:column;gap:10px;padding-right:28px;border-right:3px solid var(--lilac-2);}
-.op small{font:800 21px/1 'Pretendard';color:var(--orchid);letter-spacing:.14em;}
-.op b{font:900 40px/1.1 'Pretendard';color:var(--purple);letter-spacing:-.03em;white-space:nowrap;}
+.op{flex:none;padding-right:26px;border-right:3px solid var(--lilac-2);font:900 30px/1.25 'Pretendard';color:var(--purple);letter-spacing:-.03em;}
 .points{flex:1;display:flex;flex-direction:column;gap:12px;}
-.points p{font:600 29px/1.25 'Pretendard';color:var(--ink);letter-spacing:-.02em;display:flex;align-items:center;gap:12px;}
+.points p{font:600 27px/1.25 'Pretendard';color:var(--ink);letter-spacing:-.02em;display:flex;align-items:center;gap:12px;}
 .points p .diamond{color:var(--orchid);font-size:24px;flex:none;}
 .points p{gap:10px;white-space:nowrap;}
 .points p.hl{font-weight:800;color:var(--purple);}
@@ -45,9 +44,10 @@
 </style></head>
 <body><div class="canvas">
   <img class="abs logo" src="img/sym_white.png" alt="">
-  <div class="abs month"><b>1월</b><span>BEST</span></div>
-  <div class="abs title"><div class="main"><span class="pre">이달의</span>아몽<em>PICK!</em></div></div>
-  <div class="abs sub">아몬드성형외과 <b>1월 베스트 케이스</b></div>
+  <div class="abs month"><b>아몽</b><span>PICK!</span></div>
+  <div class="abs sub">아몬드성형외과 <b>이달의 아몽PICK!</b></div>
+  <div class="abs title"><div class="main">1월 <em>베스트 케이스</em></div></div>
+  <span class="abs chip case"><i class="diamond"></i>자연유착 + 라이너트임</span>
 
   <div class="abs ticket">
     <div class="photos">
@@ -57,10 +57,10 @@
     <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v13M6 13l6 6 6-6"/></svg></div>
     <div class="perf"></div>
     <div class="bottom">
-      <div class="op"><small>PICK 수술</small><b>자연유착 + 라이너트임</b></div>
+      <div class="op">아몽이의<br>케이스 분석</div>
       <div class="points">
-        <p><i class="diamond"></i>묻혀 보이던 쌍꺼풀 라인</p>
-        <p class="hl"><i class="diamond"></i>자연스러운 라인, 시원한 눈매</p>
+        <p><i class="diamond"></i>무쌍처럼 보이는 말려들어간 속쌍꺼풀 눈매</p>
+        <p><i class="diamond"></i>여러겹으로 생기는 눈꺼풀 주름으로 피곤해 보이는 눈매</p>
       </div>
     </div>
   </div>

@@ -7,12 +7,12 @@
   background-size:54px 54px;background-position:-2px -2px;}
 .blob{width:620px;height:620px;border-radius:50%;background:var(--lilac);right:-230px;top:-260px;}
 .logo{top:58px;left:64px;width:92px;}
-.label{top:50px;left:178px;height:46px;padding:0 22px;background:var(--plum);color:var(--white);font-size:20px;letter-spacing:.06em;gap:9px;}
+.label{top:50px;left:178px;height:46px;padding:0 22px;background:var(--plum);color:var(--white);font-size:21px;letter-spacing:-.01em;gap:9px;}
 .label .diamond{font-size:18px;color:var(--orchid);}
 .title{top:128px;left:60px;white-space:nowrap;}
 .title .pre{margin-right:.22em;}
 .title .pre .bar{display:inline-block;width:48px;height:6px;border-radius:3px;background:var(--orchid);}
-.title .main{font:900 82px/1 'Pretendard';color:var(--purple);letter-spacing:-.03em;text-shadow:4px 4px 0 var(--lilac-2);}
+.title .main{font:900 78px/1 'Pretendard';color:var(--purple);letter-spacing:-.03em;text-shadow:4px 4px 0 var(--lilac-2);}
 .title .main em{font-style:normal;color:var(--ink);}
 .case{top:244px;left:62px;height:48px;padding:0 24px;background:var(--white);border:3px solid var(--purple);color:var(--purple);font-size:30px;font-weight:900;letter-spacing:-.02em;gap:10px;}
 .case .diamond{font-size:18px;color:var(--orchid);}
@@ -32,22 +32,19 @@
 
 /* 체크 노트 */
 .note{left:60px;right:60px;top:1138px;height:160px;background:var(--white);border-radius:30px;border:3px solid var(--lilac-2);
-  padding:0 40px;display:flex;align-items:center;gap:34px;}
-.note h3{flex:none;font:800 32px/1.25 'Pretendard';letter-spacing:-.03em;color:var(--plum);padding-right:34px;border-right:3px solid var(--lilac-2);}
+  padding:0 36px;display:flex;align-items:center;gap:28px;}
+.note h3{flex:none;font:800 30px/1.25 'Pretendard';letter-spacing:-.03em;color:var(--plum);padding-right:34px;border-right:3px solid var(--lilac-2);}
 .note ul{list-style:none;display:flex;flex-direction:column;gap:14px;}
-.note li{display:flex;align-items:center;gap:14px;font:600 31px/1.2 'Pretendard';letter-spacing:-.02em;}
-.note li .ck{flex:none;width:34px;height:34px;border-radius:10px;background:var(--lilac-2);display:flex;align-items:center;justify-content:center;}
-.note li.hl{font-weight:800;color:var(--purple);}
-.note li.hl .ck{background:var(--purple);}
-.note li .ck svg{width:20px;}
+.note li{display:flex;align-items:center;gap:12px;font:600 28px/1.2 'Pretendard';white-space:nowrap;letter-spacing:-.02em;}
+.note li .diamond{flex:none;font-size:20px;color:var(--orchid);}
 </style></head>
 <body><div class="canvas">
   <div class="abs grid"></div>
   <div class="abs blob"></div>
   <img class="abs logo" src="img/sym_main.png" alt="">
-  <span class="abs chip label"><i class="diamond"></i>1월 BEST CASE</span>
+  <span class="abs chip label"><i class="diamond"></i>이달의 아몽PICK!</span>
 
-  <div class="abs title"><div class="main"><span class="pre">이달의</span>아몽<em>PICK!</em></div></div>
+  <div class="abs title"><div class="main">1월 <em>베스트 케이스</em></div></div>
   <span class="abs chip case"><i class="diamond"></i>자연유착 + 라이너트임</span>
   <img class="abs among" src="img/among_magnifier.png" alt="">
 
@@ -59,10 +56,10 @@
   </div>
 
   <div class="abs note">
-    <h3>아몽이가<br>찜한 포인트</h3>
+    <h3>아몽이의<br>케이스 분석</h3>
     <ul>
-      <li><i class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#5F4A8B" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>묻혀 보이던 쌍꺼풀 라인</li>
-      <li class="hl"><i class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>자연스러운 라인, 시원한 눈매</li>
+      <li><i class="diamond"></i>무쌍처럼 보이는 말려들어간 속쌍꺼풀 눈매</li>
+      <li><i class="diamond"></i>여러겹으로 생기는 눈꺼풀 주름으로 피곤해 보이는 눈매</li>
     </ul>
   </div>
 </div></body></html>
