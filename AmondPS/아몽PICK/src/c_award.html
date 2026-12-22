@@ -17,7 +17,7 @@
   -webkit-text-stroke:6px var(--white);paint-order:stroke fill;filter:drop-shadow(0 4px 0 var(--plum));}
 
 /* 사진 패널 — 양쪽 눈 가로형, 위아래 배치 */
-.panel{left:60px;right:60px;top:300px;height:816px;background:var(--plum);border-radius:40px;padding:24px;display:flex;flex-direction:column;gap:16px;}
+.panel{left:40px;right:40px;top:290px;height:870px;background:var(--plum);border-radius:40px;padding:20px;display:flex;flex-direction:column;gap:16px;}
 .cell{position:relative;flex:1;}
 .cell .ph{height:100%;border-radius:26px;}
 .cell.after .ph{box-shadow:inset 0 0 0 5px var(--orchid);}
@@ -26,13 +26,13 @@
 .cell .lab span{font-weight:700;letter-spacing:0;color:var(--orchid);}
 .cell.after .lab{background:var(--purple);color:var(--white);}
 .cell.after .lab span{color:var(--lilac-2);}
-.mid{position:absolute;left:50%;top:408px;transform:translate(-50%,-50%) rotate(45deg);width:58px;height:58px;border-radius:14px;
+.mid{position:absolute;left:50%;top:435px;transform:translate(-50%,-50%) rotate(45deg);width:58px;height:58px;border-radius:14px;
   background:var(--orchid);border:5px solid var(--plum);display:flex;align-items:center;justify-content:center;z-index:2;}
 .mid svg{width:26px;transform:rotate(-45deg);}
 
 /* 하단: 아몽이 + 말풍선 */
-.among{width:204px;left:50px;top:1072px;z-index:3;}
-.bubble{left:262px;right:60px;top:1146px;height:158px;background:var(--white);border-radius:32px;padding:20px 28px;}
+.among{width:196px;left:40px;top:1110px;z-index:3;}
+.bubble{left:250px;right:40px;top:1180px;height:146px;background:var(--white);border-radius:32px;padding:14px 28px;}
 .bubble::before{content:'';position:absolute;left:-28px;top:40px;border:16px solid transparent;border-right:30px solid var(--white);border-left:0;}
 .case{top:206px;left:50%;transform:translateX(-50%);height:50px;padding:0 26px;background:var(--purple);color:var(--white);font-size:28px;font-weight:900;letter-spacing:-.02em;white-space:nowrap;}
 .bubble h4{font:900 29px/1.2 'Pretendard';letter-spacing:-.03em;color:var(--purple);}
