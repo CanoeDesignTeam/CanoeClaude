@@ -12,12 +12,12 @@ html,body{width:800px;height:600px;}
 .logo{top:38px;left:46px;width:74px;z-index:3;}
 .kicker{top:96px;left:46px;z-index:3;color:var(--purple);font:700 22px/1 'Pretendard';font-style:italic;letter-spacing:-.01em;white-space:nowrap;}
 .kicker b{font-weight:900;}
-.big{top:124px;left:44px;z-index:3;color:var(--orchid);font:900 italic 52px/1 'Pretendard';letter-spacing:-.05em;white-space:nowrap;}
-.head{top:192px;left:46px;z-index:3;color:var(--ink);font:900 66px/1.16 'Pretendard';letter-spacing:-.04em;white-space:nowrap;}
+.big{top:120px;left:44px;z-index:3;color:var(--orchid);font:900 italic 52px/1 'Pretendard';letter-spacing:-.05em;white-space:nowrap;}
+.head{top:190px;left:46px;z-index:3;color:var(--ink);font:900 66px/1.16 'Pretendard';letter-spacing:-.04em;white-space:nowrap;}
 .head em{font-style:normal;color:var(--purple);}
 .head .emoji{font-size:50px;margin-left:8px;vertical-align:6px;}
-.rule{top:368px;left:48px;width:46px;height:4px;border-radius:2px;background:var(--orchid);z-index:3;}
-.desc{top:386px;left:46px;z-index:3;color:rgba(0,0,0,.72);font:500 20px/1.5 'Pretendard';letter-spacing:-.03em;white-space:nowrap;}
+.rule{top:374px;left:48px;width:46px;height:4px;border-radius:2px;background:var(--orchid);z-index:3;}
+.desc{top:390px;left:46px;z-index:3;color:rgba(0,0,0,.72);font:500 20px/1.5 'Pretendard';letter-spacing:-.03em;white-space:nowrap;}
 .desc b{font-weight:800;color:var(--purple);}
 
 .wave{left:0;bottom:-18px;width:800px;height:150px;z-index:4;}
@@ -29,6 +29,13 @@ html,body{width:800px;height:600px;}
 .spk{z-index:3;height:auto;}
 .twinkle{z-index:3;filter:drop-shadow(0 0 6px rgba(255,255,255,.95)) drop-shadow(0 0 10px rgba(181,151,223,.9));}
 .twinkle svg{width:100%;height:100%;display:block;}
+@font-face{font-family:'BHS';src:url('fonts/BlackHanSans-Regular.ttf') format('truetype');}
+.big{font-family:'BHS' !important;font-style:normal !important;font-weight:400 !important;font-size:58px !important;letter-spacing:-.01em !important;
+  color:var(--orchid);-webkit-text-stroke:2px var(--purple);paint-order:stroke fill;text-shadow:3px 4px 0 var(--purple);}
+.head{font-family:'BHS' !important;font-weight:400 !important;font-size:76px !important;line-height:1.08 !important;letter-spacing:-.01em !important;
+  -webkit-text-stroke:6px var(--white);paint-order:stroke fill;filter:drop-shadow(0 6px 0 rgba(95,74,139,.28));}
+.head em{color:var(--purple);}
+.head .emoji{-webkit-text-stroke:0;font-size:54px !important;}
 </style></head>
 <body><div class="canvas">
   <div class="abs halo"></div>
