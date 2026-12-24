@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>아몽PICK 시안B — 아몽이의 관찰 리포트</title>
+<link rel="stylesheet" href="common.css">
+<style>
+.canvas{background:var(--surface);}
+.grid{inset:0;background-image:linear-gradient(var(--lilac-2) 2px,transparent 2px),linear-gradient(90deg,var(--lilac-2) 2px,transparent 2px);
+  background-size:54px 54px;background-position:-2px -2px;}
+.blob{width:620px;height:620px;border-radius:50%;background:var(--lilac);right:-230px;top:-260px;}
+.logo{top:58px;left:64px;width:92px;}
+.label{top:50px;left:178px;height:46px;padding:0 22px;background:var(--plum);color:var(--white);font-size:21px;letter-spacing:-.01em;gap:9px;}
+.label .diamond{font-size:18px;color:var(--orchid);}
+.title{top:128px;left:60px;white-space:nowrap;}
+.title .pre{margin-right:.22em;}
+.title .pre .bar{display:inline-block;width:48px;height:6px;border-radius:3px;background:var(--orchid);}
+.title .main{font:900 78px/1 'Pretendard';color:var(--purple);letter-spacing:-.03em;text-shadow:4px 4px 0 var(--lilac-2);}
+.title .main em{font-style:normal;letter-spacing:0;color:var(--ink);}
+.case{top:244px;left:62px;height:48px;padding:0 24px;background:var(--white);border:3px solid var(--purple);color:var(--purple);font-size:30px;font-weight:900;letter-spacing:-.02em;gap:10px;}
+.case .diamond{font-size:18px;color:var(--orchid);}
+.among{width:214px;top:26px;right:84px;z-index:4;}
+
+/* 사진 — 양쪽 눈 가로형, 위아래 배치 */
+.photos{left:44px;right:44px;top:322px;display:flex;flex-direction:column;gap:22px;}
+.frame{position:relative;height:404px;background:var(--white);border-radius:30px;padding:10px;box-shadow:0 10px 0 var(--lilac-2);}
+.frame .ph{height:100%;border-radius:22px;}
+.frame.after{border:4px solid var(--purple);padding:6px;}
+.frame .tag{position:absolute;top:24px;left:24px;height:44px;padding:0 20px;font-size:21px;z-index:2;}
+.frame.before .tag{background:var(--white);color:var(--plum);}
+.frame.after .tag{background:var(--purple);color:var(--white);}
+.magnify{position:absolute;right:-18px;bottom:-22px;width:84px;height:84px;border-radius:50%;background:var(--plum);
+  display:flex;align-items:center;justify-content:center;z-index:3;border:5px solid var(--surface);}
+.magnify svg{width:40px;}
+
+/* 체크 노트 */
+.note{left:44px;right:44px;top:1180px;height:134px;background:var(--white);border-radius:30px;border:3px solid var(--lilac-2);
+  padding:0 36px;display:flex;align-items:center;gap:28px;}
+.note h3{flex:none;font:800 30px/1.25 'Pretendard';letter-spacing:-.03em;color:var(--plum);padding-right:34px;border-right:3px solid var(--lilac-2);}
+.note ul{list-style:none;display:flex;flex-direction:column;gap:14px;}
+.note li{display:flex;align-items:center;gap:12px;font:600 28px/1.2 'Pretendard';white-space:nowrap;letter-spacing:-.02em;}
+.note li .diamond{flex:none;font-size:20px;color:var(--orchid);}
+
+/* 수술 후 크게 + 수술 전 작은 블러 인셋 버전 */
+.frame.big{position:absolute;left:44px;right:44px;top:458px;height:570px;}
+.frame.big .ph img{transform:scale(1.18);transform-origin:50% 48%;}
+.frame.mini{position:absolute;left:28px;top:350px;width:440px;height:252px;padding:8px;z-index:5;box-shadow:0 0 0 4px var(--purple),0 14px 30px rgba(95,74,139,.25);}
+.frame.mini .ph{border-radius:22px;}
+.frame.mini .tag{top:18px;left:18px;height:38px;padding:0 16px;font-size:18px;box-shadow:0 0 0 2px var(--purple);}
+.arrow{left:470px;top:368px;width:110px;z-index:6;}
+.note{top:1132px;height:150px;}
+.among{top:162px;}
+.frame.big .tag{left:auto;right:24px;top:24px;}
+</style></head>
+<body><div class="canvas">
+  <div class="abs grid"></div>
+  <div class="abs blob"></div>
+  <img class="abs logo" src="img/sym_main.png" alt="">
+  <span class="abs chip label"><i class="diamond"></i>이달의 아몽PICK!</span>
+
+  <div class="abs title"><div class="main"><em>BEST CASE</em></div></div>
+  <span class="abs chip case"><i class="diamond"></i>자연유착 + 윗트임</span>
+  <img class="abs among" src="img/among_magnifier.png" alt="">
+
+  <div class="abs frame after big"><span class="chip tag">AFTER · 수술 후</span><div class="ph"><img src="img/d_after.jpg" alt="수술 후"></div>
+    <div class="magnify"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></div>
+  </div>
+  <div class="abs frame before mini"><span class="chip tag">BEFORE · 수술 전</span><div class="ph"><img src="img/d_before.jpg" alt="수술 전"></div></div>
+  <svg class="abs arrow" viewBox="0 0 110 110" fill="none"><path d="M10 14 C 58 12, 94 40, 96 92" stroke="#5F4A8B" stroke-width="6" stroke-linecap="round"/><path d="M78 76 L96 96 L110 72" stroke="#5F4A8B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+
+  <div class="abs note">
+    <h3>아몽이의<br>케이스 분석</h3>
+    <ul>
+      <li><i class="diamond"></i>눈꺼풀이 처져 쌍꺼풀을 덮어보이는 경우</li>
+      <li><i class="diamond"></i>눈 앞머리가 답답해 보이는 경우</li>
+    </ul>
+  </div>
+</div></body></html>
