@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css">
+<title>아몽PICK 시안 D — 소프트 곡선</title>
+<style>
+/* 시안 D: 밝고 화사한 라벤더 그라데이션 + 부드러운 곡선 (브랜드 5색과 그 투명도만 사용) */
+.canvas{background:linear-gradient(170deg,#FFFFFF 0%,rgba(181,151,223,.16) 38%,rgba(181,151,223,.34) 100%);}
+.waves{inset:0;width:1080px;height:1350px;z-index:0;}
+.spk{z-index:1;height:auto;}
+
+.logo{top:52px;left:50%;transform:translateX(-50%);width:96px;z-index:2;}
+
+/* 헤더 — 가운데 정렬 */
+.sub{top:110px;left:0;right:0;text-align:center;font:600 31px/1 'Pretendard';letter-spacing:-.02em;color:var(--ink);z-index:2;}
+.sub b{font-weight:900;font-style:italic;color:var(--purple);letter-spacing:-.01em;}
+.title{top:150px;left:0;right:0;text-align:center;z-index:2;white-space:nowrap;}
+.title .main{font:900 126px/1 'Pretendard';font-style:italic;letter-spacing:-.02em;color:var(--purple);padding-right:14px;}
+.swoosh{top:262px;left:50%;transform:translateX(-50%);width:640px;z-index:1;}
+.case{top:300px;left:50%;transform:translateX(-50%);height:56px;padding:0 32px;background:var(--purple);color:var(--white);font-size:30px;font-weight:800;letter-spacing:-.02em;z-index:2;white-space:nowrap;
+  box-shadow:0 8px 18px rgba(95,74,139,.22);}
+
+/* 수술 후 메인 사진 — 아치형 큰 곡선 카드 */
+.after{left:44px;right:44px;top:386px;height:566px;border-radius:120px 120px 48px 48px;padding:12px;background:var(--white);z-index:3;
+  box-shadow:0 22px 50px rgba(95,74,139,.20);}
+.after .ph{height:100%;border-radius:110px 110px 38px 38px;}
+.tag{position:absolute;z-index:4;height:50px;padding:0 24px;border-radius:999px;font:800 25px/50px 'Pretendard';letter-spacing:-.02em;white-space:nowrap;}
+.after .tag{left:62px;top:40px;background:var(--purple);color:var(--white);}
+
+/* 수술 전 원형 인셋 */
+.before{left:60px;top:840px;width:390px;height:246px;border-radius:124px;padding:9px;background:var(--white);z-index:5;
+  box-shadow:0 0 0 4px var(--orchid),0 16px 32px rgba(95,74,139,.22);}
+.before .ph{height:100%;border-radius:116px;}
+.before .tag{left:44px;top:-22px;height:44px;line-height:44px;font-size:22px;padding:0 20px;background:var(--white);color:var(--purple);box-shadow:0 0 0 3px var(--purple);}
+.arrow{left:452px;top:906px;width:130px;z-index:6;}
+
+/* 케이스 분석 */
+.note{left:44px;right:44px;top:1112px;height:196px;border-radius:52px;background:rgba(255,255,255,.88);z-index:2;
+  box-shadow:0 14px 34px rgba(95,74,139,.14);padding:0 46px;display:flex;align-items:center;gap:30px;}
+.note h3{flex:none;font:900 33px/1.25 'Pretendard';color:var(--purple);letter-spacing:-.03em;padding-right:30px;border-right:3px solid rgba(181,151,223,.55);}
+.note ul{list-style:none;display:flex;flex-direction:column;gap:16px;}
+.note li{display:flex;align-items:center;gap:14px;font:600 29px/1.2 'Pretendard';letter-spacing:-.03em;white-space:nowrap;color:var(--ink);}
+.note li svg{flex:none;width:30px;}
+.among2{width:196px;right:30px;top:842px;z-index:6;filter:drop-shadow(0 12px 18px rgba(95,74,139,.22));}
+</style></head>
+<body><div class="canvas">
+  <!-- 부드러운 곡선 배경 -->
+  <svg class="abs waves" viewBox="0 0 1080 1350" fill="none">
+    <path d="M-40 250 C 220 150, 420 330, 700 210 S 1040 60, 1140 120 L 1140 -40 L -40 -40Z" fill="#FFFFFF" opacity=".7"/>
+    <path d="M760 -40 C 860 90, 1000 120, 1140 90 L 1140 -40Z" fill="#B597DF" opacity=".18"/>
+    <path d="M-40 1040 C 200 960, 420 1110, 680 1040 S 1000 930, 1140 980 L 1140 1400 L -40 1400Z" fill="#B597DF" opacity=".22"/>
+    <path d="M-40 1180 C 260 1110, 520 1270, 800 1190 S 1060 1120, 1140 1150 L 1140 1400 L -40 1400Z" fill="#B597DF" opacity=".22"/>
+    <path d="M-60 560 C 120 470, 220 640, 60 760" stroke="#FFFFFF" stroke-width="3" opacity=".8"/>
+    <path d="M1150 470 C 980 560, 1080 700, 1000 820" stroke="#FFFFFF" stroke-width="3" opacity=".8"/>
+  </svg>
+
+  <svg class="abs spk" style="left:110px;top:150px;width:34px" viewBox="0 0 24 24"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z" fill="#B597DF"/></svg>
+  <svg class="abs spk" style="left:70px;top:226px;width:18px" viewBox="0 0 24 24"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z" fill="#FFFFFF"/></svg>
+  <svg class="abs spk" style="left:160px;top:290px;width:16px" viewBox="0 0 24 24"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z" fill="#B597DF"/></svg>
+  <svg class="abs spk" style="right:104px;top:132px;width:30px" viewBox="0 0 24 24"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z" fill="#FFFFFF"/></svg>
+  <svg class="abs spk" style="right:80px;top:236px;width:20px" viewBox="0 0 24 24"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z" fill="#B597DF"/></svg>
+  <svg class="abs spk" style="right:170px;top:72px;width:16px" viewBox="0 0 24 24"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z" fill="#B597DF"/></svg>
+  <svg class="abs spk" style="left:30px;top:1000px;width:20px" viewBox="0 0 24 24"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z" fill="#FFFFFF"/></svg>
+  <img class="abs logo" src="img/sym_main.png" alt="아몬드성형외과">
+  <div class="abs sub">아몬드성형외과 이달의 <b>아몽PICK!</b></div>
+  <div class="abs title"><div class="main">BEST CASE</div></div>
+  <svg class="abs swoosh" viewBox="0 0 600 40" fill="none"><path d="M8 30 C 160 6, 380 4, 592 18" stroke="#B597DF" stroke-width="7" stroke-linecap="round"/></svg>
+  <span class="abs chip case">자연유착 + 윗트임</span>
+
+
+  <div class="abs after"><span class="tag">수술 후</span><div class="ph"><img src="img/d_after.jpg" alt="수술 후"></div></div>
+  <div class="abs before"><span class="tag">수술 전</span><div class="ph"><img src="img/d_before_blur.jpg" alt="수술 전"></div></div>
+  <svg class="abs arrow" viewBox="0 0 130 90" fill="none"><path d="M8 78 C 50 80, 92 58, 112 18" stroke="#5F4A8B" stroke-width="6" stroke-linecap="round"/><path d="M92 22 L114 12 L120 36" stroke="#5F4A8B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+
+  <div class="abs note">
+    <h3>아몽이의<br>케이스 분석</h3>
+    <ul>
+      <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="#5F4A8B" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>눈꺼풀이 처져 쌍꺼풀을 덮어보이는 경우</li>
+      <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="#5F4A8B" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>눈 앞머리가 답답해 보이는 경우</li>
+    </ul>
+  </div>
+  <img class="abs among2" src="img/among_magnifier.png" alt="아몽이">
+</div></body></html>
