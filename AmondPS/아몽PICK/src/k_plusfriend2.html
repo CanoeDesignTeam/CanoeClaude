@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css">
+<title>아몽PICK 카카오플친 메시지 광고 v2 (800×600)</title>
+<style>
+html,body{width:800px;height:600px;}
+.canvas{width:800px;height:600px;background:linear-gradient(180deg,#FFFFFF 0%,#F6F0E0 100%);overflow:hidden;}
+.emoji{font-family:'Noto Color Emoji';font-style:normal;}
+.halo{right:-40px;top:40px;width:470px;height:470px;border-radius:50%;background:radial-gradient(circle,rgba(181,151,223,.55) 0%,rgba(181,151,223,.18) 55%,rgba(181,151,223,0) 72%);z-index:0;}
+.person{right:-34px;bottom:0;height:540px;z-index:2;}
+
+.logo{top:38px;left:46px;width:74px;z-index:3;}
+.kicker{top:96px;left:46px;z-index:3;color:var(--purple);font:700 22px/1 'Pretendard';font-style:italic;letter-spacing:-.01em;white-space:nowrap;}
+.kicker b{font-weight:900;}
+.big{top:130px;left:40px;z-index:3;color:var(--purple);font:900 italic 100px/1 'Pretendard';letter-spacing:-.05em;white-space:nowrap;}
+.head{top:246px;left:46px;z-index:3;color:var(--ink);font:900 42px/1.22 'Pretendard';letter-spacing:-.04em;white-space:nowrap;}
+.head em{font-style:normal;color:var(--purple);}
+.head .emoji{font-size:34px;margin-left:4px;vertical-align:4px;}
+.rule{top:370px;left:48px;width:46px;height:4px;border-radius:2px;background:var(--orchid);z-index:3;}
+.desc{top:388px;left:46px;z-index:3;color:rgba(0,0,0,.72);font:500 20px/1.5 'Pretendard';letter-spacing:-.03em;white-space:nowrap;}
+.desc b{font-weight:800;color:var(--purple);}
+
+.wave{left:0;bottom:0;width:800px;height:150px;z-index:4;}
+.among{left:300px;top:392px;width:132px;z-index:5;filter:drop-shadow(0 10px 12px rgba(95,74,139,.3));transform:rotate(-8deg);}
+.stamp{right:30px;top:58px;width:118px;height:118px;border-radius:50%;background:var(--purple);color:var(--white);z-index:5;transform:rotate(10deg);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;font:900 15px/1.15 'Pretendard';letter-spacing:.02em;text-align:center;
+  box-shadow:0 0 0 5px var(--white),0 10px 22px rgba(95,74,139,.35);}
+.stamp b{font-size:26px;font-style:italic;letter-spacing:-.02em;color:var(--lilac);}
+.spk{z-index:3;height:auto;}
+</style></head>
+<body><div class="canvas">
+  <div class="abs halo"></div>
+  <img class="abs person" src="img/k_after_cut.png" alt="수술 후">
+
+  <img class="abs logo" src="img/sym_main.png" alt="아몬드성형외과">
+  <div class="abs kicker">이달의 <b>BESTCASE!</b></div>
+  <div class="abs big">아몽PICK!</div>
+  <div class="abs head">이 눈,<br><em>자랑 좀 할게요</em><span class="emoji">👀💗</span></div>
+  <div class="abs rule"></div>
+  <div class="abs desc">매월 공개하는 <b>아몬드의 예쁜눈</b><br>이달의 주인공을 만나보세요</div>
+
+  <svg class="abs spk" style="left:30px;top:228px;width:20px" viewBox="0 0 24 24"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z" fill="#B597DF"/></svg>
+  <svg class="abs spk" style="left:398px;top:196px;width:14px" viewBox="0 0 24 24"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z" fill="#5F4A8B"/></svg>
+
+  <svg class="abs wave" viewBox="0 0 800 150" preserveAspectRatio="none">
+    <defs><linearGradient id="w1" x1="0" x2="1"><stop offset="0" stop-color="#5F4A8B"/><stop offset="1" stop-color="#7E64B3"/></linearGradient></defs>
+    <path d="M0 58 C 150 20, 300 92, 470 60 S 720 18, 800 44 L800 150 L0 150Z" fill="#B597DF" opacity=".6"/>
+    <path d="M0 84 C 170 46, 330 118, 500 84 S 720 52, 800 70 L800 150 L0 150Z" fill="url(#w1)"/>
+    <path d="M0 96 C 170 60, 330 130, 500 96 S 720 64, 800 82" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="2" fill="none"/>
+  </svg>
+  <img class="abs among" src="img/among_jump.png" alt="아몽이">
+</div></body></html>
