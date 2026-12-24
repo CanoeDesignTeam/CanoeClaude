@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css">
+<title>아몽PICK 카카오플친 메시지 광고 (800×600)</title>
+<style>
+/* 카카오플친 메시지 광고 — SNS보다 채도 높고 튀게 (브랜드 5색 + 투명도) */
+html,body{width:800px;height:600px;}
+.canvas{width:800px;height:600px;background:linear-gradient(135deg,#5F4A8B 0%,#7E64B3 45%,#B597DF 100%);}
+.emoji{font-family:'Noto Color Emoji';font-style:normal;}
+.burst{left:300px;top:-260px;width:760px;height:760px;z-index:0;opacity:.16;}
+.ring{border-radius:50%;z-index:0;}
+.spk{z-index:2;height:auto;}
+
+.logo{top:44px;left:44px;width:78px;z-index:3;}
+.pill{top:104px;left:42px;height:44px;padding:0 20px;background:var(--lilac);color:var(--purple);font:900 21px/44px 'Pretendard';letter-spacing:-.02em;border-radius:999px;z-index:3;white-space:nowrap;
+  box-shadow:0 6px 0 rgba(0,0,0,.18);}
+.pill i{font-style:italic;}
+.head{top:178px;left:42px;z-index:3;color:var(--white);font:900 62px/1.16 'Pretendard';letter-spacing:-.04em;white-space:nowrap;
+  text-shadow:0 5px 0 rgba(0,0,0,.18);}
+.head em{font-style:normal;color:var(--lilac);}
+.head .hl{position:relative;display:inline-block;}
+.head .emoji{font-size:46px;margin-left:4px;vertical-align:8px;text-shadow:none;}
+.desc{top:384px;left:44px;z-index:3;color:var(--white);font:600 26px/1.5 'Pretendard';letter-spacing:-.03em;white-space:nowrap;}
+.desc b{font-weight:900;color:var(--lilac);}
+.cta{top:430px;left:44px;height:56px;padding:0 26px 0 28px;background:var(--white);color:var(--purple);border-radius:999px;font:900 23px/56px 'Pretendard';letter-spacing:-.03em;z-index:3;
+  display:flex;align-items:center;gap:10px;box-shadow:0 8px 0 rgba(0,0,0,.18);white-space:nowrap;}
+.cta svg{width:20px;}
+
+/* 후사진 */
+.photo{left:452px;top:150px;width:320px;height:236px;border-radius:40px;padding:8px;background:var(--white);z-index:3;transform:rotate(3deg);
+  box-shadow:0 0 0 5px var(--lilac),0 18px 34px rgba(0,0,0,.28);}
+.photo .ph{height:100%;border-radius:32px;}
+.photo .ph img{transform:scale(1.12);transform-origin:50% 48%;}
+.photo .tag{position:absolute;left:20px;top:-18px;z-index:4;height:38px;padding:0 16px;border-radius:999px;background:var(--purple);color:var(--white);font:900 18px/38px 'Pretendard';letter-spacing:.02em;
+  box-shadow:0 0 0 3px var(--white);}
+.among{left:560px;top:330px;width:200px;z-index:5;filter:drop-shadow(0 12px 16px rgba(0,0,0,.25));transform:rotate(-6deg);}
+.bubble{left:420px;top:432px;z-index:6;background:var(--white);color:var(--purple);border-radius:26px;padding:12px 20px;font:900 21px/1.2 'Pretendard';letter-spacing:-.03em;white-space:nowrap;
+  box-shadow:0 6px 0 rgba(0,0,0,.15);}
+.bubble::after{content:'';position:absolute;right:-12px;top:18px;border:10px solid transparent;border-left:16px solid var(--white);border-right:0;}
+.bubble i{font-style:normal;color:var(--orchid);}
+</style></head>
+<body><div class="canvas">
+  <svg class="abs burst" viewBox="0 0 200 200"><g fill="#FFFFFF">
+    <path d="M100 100 L100 0 L114 0Z"/><path d="M100 100 L170.7 29.3 L180.6 39.2Z"/><path d="M100 100 L200 100 L200 114Z"/><path d="M100 100 L170.7 170.7 L160.8 180.6Z"/>
+    <path d="M100 100 L100 200 L86 200Z"/><path d="M100 100 L29.3 170.7 L19.4 160.8Z"/><path d="M100 100 L0 100 L0 86Z"/><path d="M100 100 L29.3 29.3 L39.2 19.4Z"/>
+    <path d="M100 100 L138 7.6 L150.6 13.6Z"/><path d="M100 100 L192.4 62 L197.6 75Z"/><path d="M100 100 L192.4 138 L186.4 150.6Z"/><path d="M100 100 L138 192.4 L125 197.6Z"/>
+    <path d="M100 100 L62 192.4 L49.4 186.4Z"/><path d="M100 100 L7.6 138 L2.4 125Z"/><path d="M100 100 L7.6 62 L13.6 49.4Z"/><path d="M100 100 L62 7.6 L75 2.4Z"/></g></svg>
+  <div class="abs ring" style="left:-120px;top:420px;width:300px;height:300px;border:28px solid rgba(181,151,223,.35);"></div>
+  <div class="abs ring" style="right:-60px;top:-70px;width:180px;height:180px;background:rgba(246,240,224,.18);"></div>
+  <svg class="abs spk" style="left:398px;top:120px;width:26px" viewBox="0 0 24 24"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z" fill="#F6F0E0"/></svg>
+  <svg class="abs spk" style="left:740px;top:110px;width:18px" viewBox="0 0 24 24"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z" fill="#FFFFFF"/></svg>
+  <svg class="abs spk" style="left:372px;top:500px;width:16px" viewBox="0 0 24 24"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z" fill="#FFFFFF"/></svg>
+  <svg class="abs spk" style="left:300px;top:520px;width:22px" viewBox="0 0 24 24"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z" fill="#F6F0E0"/></svg>
+
+  <img class="abs logo" src="img/sym_white.png" alt="아몬드성형외과">
+  <span class="abs pill">이달의 BESTCASE! <i>아몽PICK!</i></span>
+  <div class="abs head">이 눈, <span class="emoji">👀💗</span><br><em>자랑 좀 할게요</em></div>
+  <div class="abs desc">매월 공개하는 <b>아몬드의 예쁜눈</b><br>이달의 주인공을 만나보세요</div>
+
+  <div class="abs photo"><span class="tag">AFTER</span><div class="ph"><img src="img/d_after.jpg" alt="수술 후"></div></div>
+  <img class="abs among" src="img/among_jump.png" alt="아몽이">
+  <div class="abs bubble">예쁜 눈 <i>PICK!</i></div>
+</div></body></html>
