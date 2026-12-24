@@ -49,3 +49,32 @@
 > A set of four minimalist beauty-clinic line icons arranged in a clean 2x2 grid on a pure white background. One consistent style for all four: thin uniform rounded outline strokes in deep wine-burgundy (#6B2D3C) with a few soft pale rose-beige flat fills … Each icon is centred in its own quadrant with generous white space around it and no frame. Top-left icon: … Top-right icon: … Bottom-left icon: … Bottom-right icon: … No text, no letters, no numbers, no labels, no borders, no shadows.
 
 → 선 색은 세트 키컬러로 지정한다. 사분면별로 잘라 `whiten.py`로 배경을 정리한 뒤 흰 카드에 넣는다.
+
+## 2026-12-24 수정 작업에서 쓴 프롬프트 (병원 수정 가이드 반영)
+
+공통: 아이콘·배지·오려 쓸 일러스트는 `"background": "transparent", "output_format": "png"` 로 받는다(2K 0.75크레딧 그대로).
+한 장에 여러 개를 받았으면 `scripts/split_alpha.py` 로 나눈다. 이전 생성물을 고칠 때는 `medias` 의 `value` 에 그 job id 를 넣어도 된다.
+
+**표지 모델 눈가 보정 (기존 모델컷 편집, `use_case: "edit"`)** — "모델 눈밑 사진이 너무 주름이 많아요" 대응.
+"주름을 조금 줄여" 수준으로 쓰면 거의 안 바뀐다. 표정(눈웃음)을 풀고 나이대를 낮추라고 해야 눈밑이 펴진다.
+> Edit the reference photo. Keep the same woman and identity, the same wavy shoulder-length dark brown hair, the same ivory silk blouse, the same framing, the same soft studio lighting and the same plain pale sage-green backdrop, but make her look about ten years younger and beautifully cared for, like an elegant woman in her early 40s after successful upper and lower eyelid surgery. Her expression is calm and relaxed with only a very slight closed-mouth smile, so no smile creases form around the eyes. The under-eye area is completely smooth, firm, plump and bright: no wrinkles, no fine lines, no eye bags, no dark circles. No crow's feet at the outer eye corners. Smooth, lifted upper eyelids with a clean natural double-eyelid crease and bright, clear, open eyes. Smooth forehead and softened smile lines. Healthy luminous skin that still shows real fine pores and natural texture - not plastic, not airbrushed, not blurred. Photorealistic, 85mm lens, shallow depth of field, ultra detailed. No text, no letters, no logo, no watermark, no graphic elements.
+
+→ 받은 뒤 눈가(x 28~72%, y 24~46%)를 확대해 원본과 나란히 비교한다. 남은 잔주름은 `scripts/soften_region.py` 로 눈밑·눈꼬리만 정리한다.
+
+**시술 효과 일러스트 (16:9, 참고 그림 첨부)** — "지방, 근육층 일러는 없애주시고 그냥 피부 위로 화살표"
+> Use the reference image as the guide for composition and style, and recreate it as a clean high-resolution beauty illustration without any text. Soft photo-like semi-realistic rendering of a woman's lower face in side three-quarter view facing left, framed from the tip of the nose down to the upper neck: nose tip, lips, chin, a firm clean jawline, the cheek, the whole ear and dark brown hair pulled back behind the ear. Smooth, healthy, luminous skin only - absolutely no anatomy cutaway, no fat layer, no muscle layer, no SMAS layer shown. On the skin of the cheek, three elegant soft white translucent curved arrows sweep from the jawline and lower cheek upward and backward toward the ear, showing the lifting direction, with a very subtle soft pink glow on the lifted cheek area. A thin, delicate dashed rose-red line follows the front edge of the ear, from the hairline at the temple down along the front of the ear and curving around under the earlobe, marking the facelift incision line. Background: seamless very pale rose-beige, completely plain. Wide composition with the face on the left and centre and the ear right of centre, calm empty space at the lower right. Refined, gentle, premium aesthetic-clinic look. No text, no letters, no labels, no callout boxes, no numbers, no logo, no watermark.
+
+→ 참고 그림이 카드 모양이면 결과도 흰 테두리 카드로 나온다. 테두리 안쪽만 잘라(가로 5~95.5%, 세로 5.5~94.5%) 둥근 프레임에 넣는다.
+
+**원인 설명 일러스트 (1:1, 투명 배경, 참고 그림 첨부)** — 모델 사진 + 원형 인서트를 "일러스트로 수정"
+> Use the reference image as the guide for the idea and recreate it as a refined, high-resolution medical-beauty illustration without any text. Soft semi-realistic digital painting of a woman's lower face and neck in exact side profile facing left, framed from the nose and lips down to the collarbone and the top of the shoulder, dark hair pulled back so the ear and the jawline are fully visible. She has a mild double chin. A soft translucent anatomical overlay on the area under the chin and down the front of the neck shows three clearly distinguishable layers: (1) a soft yellow layer of fat under the chin; (2) slightly loose, sagging skin and tissue along the lower jawline, shown as a soft peach-pink layer; (3) the platysma neck muscle shown as a band of fine pink-red fibres running down the side and front of the neck. Gentle and elegant, not gory, no blood, no surgical tools. Clean soft shading, warm natural skin tones with a faint pale lavender ambience. The subject is placed in the left and centre of the square frame, leaving the right third empty. Isolated subject on a fully transparent background with clean soft edges. No text, no letters, no labels, no leader lines, no callout boxes, no numbers, no logo, no watermark.
+
+→ `.bg-set` 과 `.grad-bottom` 사이에 깔면 어깨가 밴드 속으로 자연스럽게 사라진다. 라벨은 오른쪽에 `.callout.dot` + SVG 선·점으로 붙인다.
+
+**원형 배지 3개 (21:9, 투명 배경, 참고 그림 첨부)**
+> A set of exactly three round icon badges in one horizontal row, evenly spaced with clear gaps between them, in the same style as the reference image. Each badge is a perfect circle filled with a soft deep-purple gradient (from #5e3a7e to #9278b8) with a subtle glossy highlight on the upper left, and contains one clean white line icon with consistent stroke weight: (1) left badge: … (2) centre badge: … (3) right badge: … Minimal, elegant, premium aesthetic-clinic style. Fully transparent background around the three badges. No text, no letters, no numbers, no labels, no dividers, no logo, no watermark.
+
+**선 아이콘 4개 (1:1, 2×2, 투명 배경)**
+> A set of exactly four minimal line icons of a single human eye, arranged in a neat 2 by 2 grid with generous empty space between them. Thin, even, rounded strokes in deep green (#3d6052), flat, no fill, no shading, no background shapes, all four icons the same size and style: (1) top-left: … (2) top-right: … (3) bottom-left: … (4) bottom-right: … Simple, consistent, elegant medical-clinic icon style. Fully transparent background. No text, no letters, no numbers, no labels, no frames, no logo, no watermark.
+
+→ 색은 세트 키컬러 hex 로 지정한다. `split_alpha.py --expect 4` 로 나누면 네 개가 같은 배율로 잘린다.

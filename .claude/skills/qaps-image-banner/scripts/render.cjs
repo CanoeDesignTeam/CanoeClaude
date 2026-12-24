@@ -8,6 +8,7 @@
  *         <출력폴더>/고해상도/<html이름>@2x.jpg (2배, 보관·재활용용)   ← --no-2x 로 생략
  * - --guides : 4:5(빨강)·3:4(파랑) 크롭 시 잘리는 영역을 덧씌운 검수본을 <출력폴더>/_검수/ 에 만든다.
  * - --sheet  : 전체를 한 장에 모은 검수용 시트(_검수/sheet.jpg)를 만든다.
+ * - 글자가 안전영역(x 140~940) 밖으로 나가면 ✗ 로 알려 준다. 일부러 넘기는 요소에는 data-nosafe 속성을 준다.
  */
 const fs = require('fs');
 const path = require('path');
@@ -46,6 +47,20 @@ const { chromium } = require('playwright');
     await page.setViewportSize(size);
     const broken = await page.evaluate(() => [...document.images].filter(i => !i.naturalWidth).map(i => i.getAttribute('src')));
     broken.forEach(s => errors.push('이미지 깨짐: ' + s));
+    // 글자가 안전영역(x 140~940) 밖으로 나갔는지 검사: 4:5·3:4 로 올렸을 때 잘리는 글자를 미리 잡는다
+    const out = await page.evaluate(() => {
+      const bad = [], W = document.body.getBoundingClientRect().width, L = 140, R = W - 140;
+      const tw = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      for (let n = tw.nextNode(); n; n = tw.nextNode()) {
+        if (!n.nodeValue.trim() || n.parentElement.closest('[data-nosafe]')) continue;
+        const r = document.createRange(); r.selectNodeContents(n);
+        for (const b of r.getClientRects()) {
+          if (b.width && (b.left < L - .5 || b.right > R + .5)) { bad.push(`"${n.nodeValue.trim().slice(0, 18)}" x ${Math.round(b.left)}~${Math.round(b.right)}`); break; }
+        }
+      }
+      return bad;
+    });
+    out.forEach(s => errors.push('안전영역 밖 글자: ' + s));
     return { page, size, errors };
   };
 
