@@ -32,21 +32,21 @@ body{{width:1080px;height:1920px;overflow:hidden;font-family:Pretendard,sans-ser
 .mini{{position:absolute;font:600 30px/1 'Cormorant Garamond',serif;letter-spacing:.32em;color:{CO2};white-space:nowrap}}
 </style></head><body><div class="st">
 {img('rings.png',-10,-46,1100,'스프링링',0,5)}
-<div class="scr" data-name="Amond Real Story" style="left:0;right:0;text-align:center;top:150px;font-size:64px;color:{INK}">Amond Real Story</div>
-<div class="t1" data-name="서브 카피" style="top:248px">두툼한 소시지 라인은 얇게, 짝눈은 균형 있게!</div>
-<div class="t2" data-name="메인 카피" style="top:316px">상큼 발랄 이미지로 CHANGE<img src="img/jheart.png" style="width:78px;vertical-align:-6px;margin-left:8px"></div>
-<div class="tagbar" data-name="해시태그 바" style="top:432px">#자연유착 재수술 &nbsp;#비절개눈매교정 &nbsp;#짝눈개선</div>
-{img('peach.png',62,118,96,'복숭아 스티커',-14,6)}
-<div class="scr" data-name="Before 스크립트" style="left:62px;top:560px;font-size:128px;transform:rotate(-6deg)">Before</div>
-<svg class="abs" data-name="점선 화살표" viewBox="0 0 300 240" style="left:400px;top:560px;width:280px;z-index:1"><path d="M10 52 C 120 -10, 250 20, 270 190" fill="none" stroke="{CO2}" stroke-width="5" stroke-dasharray="14 12" stroke-linecap="round"/><path d="M248 172 L272 200 L288 166" fill="none" stroke="{CO2}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-{pola('cl_before.jpg','Before',56,716,400,500,-5,2,'50% 22%')}
-{img('clip.png',318,650,120,'클립',-4,7)}
-{pola('cl_after.jpg','After',410,800,560,700,3.5,3,'50% 18%')}
-{img('binder.png',836,738,150,'집게',14,8)}
-{img('tape.png',-34,1226,180,'마스킹테이프',-40,4)}
-<div class="scr" data-name="After 스크립트" style="left:60px;top:1350px;font-size:140px;color:{CO};transform:rotate(-6deg);z-index:6">After</div>
-{img('jheart.png',240,1530,80,'젤리하트 1',-14,6)}
-{img('jheart.png',940,1460,96,'젤리하트 2',12,6)}
+<div class="scr" data-name="Amond Real Story" style="left:0;right:0;text-align:center;top:128px;font-size:64px;color:{INK}">Amond Real Story</div>
+<div class="t1" data-name="서브 카피" style="top:224px">두툼한 소시지 라인은 얇게, 짝눈은 균형 있게!</div>
+<div class="t2" data-name="메인 카피" style="top:290px">상큼 발랄 이미지로 CHANGE<img src="img/jheart.png" style="width:78px;vertical-align:-6px;margin-left:8px"></div>
+<div class="tagbar" data-name="해시태그 바" style="top:404px">#자연유착 재수술 &nbsp;#비절개눈매교정 &nbsp;#짝눈개선</div>
+{img('peach.png',58,100,96,'복숭아 스티커',-14,6)}
+<div class="scr" data-name="Before 스크립트" style="left:52px;top:520px;font-size:128px;transform:rotate(-6deg)">Before</div>
+<svg class="abs" data-name="점선 화살표" viewBox="0 0 300 240" style="left:390px;top:524px;width:290px;z-index:1"><path d="M10 52 C 120 -10, 250 20, 270 190" fill="none" stroke="{CO2}" stroke-width="5" stroke-dasharray="14 12" stroke-linecap="round"/><path d="M248 172 L272 200 L288 166" fill="none" stroke="{CO2}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+{pola('cl_before.jpg','Before',34,664,440,550,-5,2,'50% 22%')}
+{img('clip.png',344,600,124,'클립',-4,7)}
+{pola('cl_after.jpg','After',396,730,600,750,3.5,3,'50% 18%')}
+{img('binder.png',852,664,154,'집게',14,8)}
+{img('tape.png',-40,1236,190,'마스킹테이프',-40,4)}
+<div class="scr" data-name="After 스크립트" style="right:84px;top:1548px;font-size:124px;color:{CO};transform:rotate(-5deg);z-index:6">After</div>
+{img('jheart.png',96,1370,96,'젤리하트 1',-14,6)}
+{img('jheart.png',236,1470,66,'젤리하트 2',12,6)}
 <div class="mini" data-name="하단 영문" style="left:0;right:0;text-align:center;top:1846px;opacity:.75">AMOND NONHYEON · REAL STORY</div>
 </div></body></html>'''
 open(OUT,'w').write(html)
