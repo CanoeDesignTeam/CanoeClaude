@@ -39,12 +39,12 @@ body{{width:1080px;height:1920px;overflow:hidden;font-family:Pretendard,sans-ser
 {img('peach.png',58,100,96,'복숭아 스티커',-14,6)}
 <div class="scr" data-name="Before 스크립트" style="left:52px;top:520px;font-size:128px;transform:rotate(-6deg)">Before</div>
 <svg class="abs" data-name="점선 화살표" viewBox="0 0 300 240" style="left:390px;top:524px;width:290px;z-index:1"><path d="M10 52 C 120 -10, 250 20, 270 190" fill="none" stroke="{CO2}" stroke-width="5" stroke-dasharray="14 12" stroke-linecap="round"/><path d="M248 172 L272 200 L288 166" fill="none" stroke="{CO2}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-{pola('cl_before.jpg','Before',34,664,440,550,-5,2,'50% 22%')}
+{pola('cl_before.jpg','Before',26,664,440,550,-5,2,'45% 22%')}
 {img('clip.png',344,600,124,'클립',-4,7)}
-{pola('cl_after.jpg','After',396,730,600,750,3.5,3,'50% 18%')}
-{img('binder.png',852,664,154,'집게',14,8)}
+{pola('cl_after.jpg','After',372,724,640,800,2.5,3,'50% 18%')}
+{img('binder.png',872,656,154,'집게',14,8)}
 {img('tape.png',-40,1236,190,'마스킹테이프',-40,4)}
-<div class="scr" data-name="After 스크립트" style="right:84px;top:1548px;font-size:124px;color:{CO};transform:rotate(-5deg);z-index:6">After</div>
+<div class="scr" data-name="After 스크립트" style="right:72px;top:1586px;font-size:124px;color:{CO};transform:rotate(-5deg);z-index:6">After</div>
 {img('jheart.png',96,1370,96,'젤리하트 1',-14,6)}
 {img('jheart.png',236,1470,66,'젤리하트 2',12,6)}
 <div class="mini" data-name="하단 영문" style="left:0;right:0;text-align:center;top:1846px;opacity:.75">AMOND NONHYEON · REAL STORY</div>
