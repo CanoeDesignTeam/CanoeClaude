@@ -7,7 +7,7 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else 'index.html'
 OR, OR2, HL, BG, INK = '#F3872A', '#F7A25A', '#EE9548', '#FDF2E1', '#4A3F38'
 
 # 이미지 원본 비율 (가로/세로) — 창 크기를 이 비율에 맞춰 사진이 잘리지 않게
-AR = {'hero_after': 564/862, 'pre_face': 683/889, 'pre_eye': 574/258,
+AR = {'hero_after': 564/735, 'pre_face': 683/600, 'pre_eye': 574/258,
       'face': 567/738, 'eye': 864/317, 'ba': 508/737}
 
 # ---------- 로고 (영상 로고 실측: 원·마름모·ㄷ 동일 높이) ----------
@@ -49,11 +49,12 @@ def folder(img, l, t, w, op=1, r=0, z=1, blur=0):
     return f'<img class="abs" src="img/{img}.png" style="left:{l}px;top:{t}px;width:{w}px;opacity:{op};transform:rotate({r}deg);z-index:{z}{f}">'
 
 BAR = 26
-def win(img, l, t, w, ar, tab='', z=3, extra=''):
-    h = round(w/ar) + BAR
-    tb = f'<span class="win__tab">{tab}</span>' if tab else ''
-    return (f'<div class="win" style="left:{l}px;top:{t}px;width:{w}px;height:{h}px;z-index:{z};{extra}">'
-            f'<div class="win__bar">{tb}<b class="win__x"></b></div><i style="background-image:url(img/{img}.jpg)"></i></div>'), h
+def win(img, l, t, w, ar, tab='', z=3, extra='', bar=BAR):
+    h = round(w/ar) + bar
+    big = bar > BAR
+    tb = f'<span class="win__tab{" win__tab--lg" if big else ""}">{tab}</span>' if tab else ''
+    return (f'<div class="win{" win--lg" if big else ""}" style="left:{l}px;top:{t}px;width:{w}px;height:{h}px;z-index:{z};{extra}">'
+            f'<div class="win__bar" style="height:{bar}px">{tb}<b class="win__x"></b></div><i style="height:calc(100% - {bar}px);background-image:url(img/{img}.jpg)"></i></div>'), h
 
 def box(kind, items, l, t, w, z=4):
     lis = ''.join(f'<li>{x}</li>' for x in items)
@@ -75,7 +76,10 @@ section{{position:relative;overflow:hidden;background:
 .win__x::before,.win__x::after{{content:"";position:absolute;left:3px;top:6.5px;width:8px;height:1.6px;background:#fff;transform:rotate(45deg)}}
 .win__x::after{{transform:rotate(-45deg)}}
 .win__tab{{position:absolute;left:50%;top:3px;transform:translateX(-50%);background:{OR};color:#fff;border:1.5px solid #fff;border-radius:999px;font:500 14px/1 'Gmarket';padding:4px 16px 3px;letter-spacing:.02em;white-space:nowrap}}
-.win i{{display:block;width:100%;height:calc(100% - {BAR}px);background-size:100% 100%}}
+.win i{{display:block;width:100%;background-size:100% 100%}}
+.win__tab--lg{{top:5px;font-size:24px;padding:7px 26px 5px;border-width:2px}}
+.win--lg .win__x{{top:9px;right:10px;width:22px;height:22px}}
+.win--lg .win__x::before,.win--lg .win__x::after{{left:4px;top:8.5px;width:11px;height:2px}}
 .box{{position:absolute;background:#FFF8EE;border:3px solid #F8B072;border-radius:24px;box-shadow:7px 7px 0 {OR};padding:42px 30px 26px 34px}}
 .box__tab{{position:absolute;left:28px;top:-22px;background:{OR};color:#fff;border-radius:999px;font:500 20px/1 'Gmarket';padding:11px 22px 9px}}
 .box ul{{list-style:none}}
@@ -105,9 +109,9 @@ section{{position:relative;overflow:hidden;background:
 .sec__en{{font:700 72px/1 'Gmarket';letter-spacing:-.03em}}
 .sec__ko{{font:500 26px/1 'Gmarket';color:{INK};letter-spacing:-.04em}}
 .flab{{display:inline-block;background:{OR};color:#fff;font:700 28px/1 'Gmarket';padding:13px 24px 10px;letter-spacing:-.05em;border-radius:4px}}
-.lock{{font:700 32px/1.45 'Gmarket';color:#1c1714;letter-spacing:-.05em}}
-.lock small{{display:block;font:500 24px/1 'Gmarket';color:{INK};margin-bottom:6px}}
-.lock .x{{display:block;font:500 30px/1 'Gmarket';color:{OR};margin:8px 0 4px}}
+.lock{{font:700 46px/1.4 'Gmarket';color:#1c1714;letter-spacing:-.05em}}
+.lock small{{display:block;font:500 34px/1 'Gmarket';color:{INK};margin-bottom:8px}}
+.lock .x{{display:block;font:500 40px/1 'Gmarket';color:{OR};margin:12px 0 8px}}
 .lock b{{color:{OR}}}
 
 /* TIME LINE */
@@ -119,50 +123,52 @@ section{{position:relative;overflow:hidden;background:
 .ttl{{position:absolute;font:700 29px/1 'Gmarket';color:#141414;letter-spacing:-.045em}}
 .stg{{position:absolute;font:700 60px/1 'Gmarket';letter-spacing:-.03em;color:transparent;-webkit-text-stroke:2px #F6B777;z-index:1}}
 
+.selfie{{position:absolute;left:600px;top:-62px;transform:rotate(8deg);background:#fff;border:2.5px solid {OR};color:{OR};border-radius:999px;font:700 26px/1 'Gmarket';padding:11px 22px 8px;letter-spacing:.02em;box-shadow:4px 4px 0 #F8B072;z-index:5}}
 /* 전후 요약 */
 .ba{{height:1420px}}
 .ba__arr{{top:50px;font:700 34px/1 'Gmarket';color:{OR};letter-spacing:-.12em}}
-.ba__q{{top:106px;font:500 27px/1.5 'Gmarket';color:{INK};letter-spacing:-.05em}}
+.ba__q{{top:110px;font:500 34px/1.5 'Gmarket';color:{INK};letter-spacing:-.05em}}
 .ba__q b{{color:{OR};font-weight:700}}
-.ba__nm{{top:208px;font:700 62px/1 'Gmarket';letter-spacing:-.06em}}
-.ba__pill{{top:292px}}
-.ba__pill span{{display:inline-block;background:linear-gradient({OR2},{OR});color:#fff;border-radius:18px;padding:16px 34px 13px;font:700 30px/1 'Gmarket';letter-spacing:-.05em;box-shadow:0 8px 18px rgba(214,110,30,.28)}}
+.ba__nm{{top:250px;font:700 76px/1 'Gmarket';letter-spacing:-.06em}}
+.ba__pill{{top:354px}}
+.ba__pill span{{display:inline-block;background:linear-gradient({OR2},{OR});color:#fff;border-radius:18px;padding:20px 46px 16px;font:700 40px/1 'Gmarket';letter-spacing:-.05em;box-shadow:0 8px 18px rgba(214,110,30,.28)}}
 .cap{{position:absolute;z-index:7;font:700 21px/1.5 'Gmarket';letter-spacing:-.06em;text-align:center}}
 .disc{{padding:28px 40px 34px;background:#F7D3AE;color:#7a5536;font-size:16px;line-height:1.6;text-align:center}}
 '''
 
 # ================= HERO =================
-hw = 470
-hwin, hh = win('hero_after', 195, 540, hw, AR['hero_after'], 'AFTER', z=4)
-hero = f'''<section class="hero">
-{folder('folder_a',-60,560,210,.55,-8,1,1.5)}{folder('folder_c',720,520,170,.55,10,1,1.5)}
-{folder('folder_b',700,1150,190,.5,6,1,2)}{folder('folder_c',-30,1180,160,.45,-6,1,2)}
-<div class="abs" style="left:0;right:0;top:56px">{logo(160, True, 27, 11)}</div>
-<div class="c h__sub">풀림 걱정 없이, <b>내 눈에 찰떡</b>으로!</div>
-<div class="c h__t">내 눈에 가장 어울리는<br><em>인생 쌍꺼풀</em> 찾은 그날</div>
-<div class="c tags"><span>#자연유착재수술</span><span>#풀린쌍꺼풀</span><span>#짝눈개선</span></div>
+hw = 470; HT = 470
+hwin, hh = win('hero_after_c', 195, HT, hw, AR['hero_after'], 'AFTER', z=4)   # 470 x 612+26
+eye_y = HT + 26 + round(330*hw/564)
+hero = f"""<section class="hero" style="height:{HT+hh+130}px">
+{folder('folder_a',-60,HT+30,210,.55,-8,1,1.5)}{folder('folder_c',720,HT-10,170,.55,10,1,1.5)}
+{folder('folder_b',700,HT+hh-90,190,.5,6,1,2)}{folder('folder_c',-30,HT+hh-60,160,.45,-6,1,2)}
+<div class="abs" style="left:0;right:0;top:58px">{logo(176, False)}</div>
+<div class="c h__sub" style="top:150px">풀림 걱정 없이, <b>내 눈에 찰떡</b>으로!</div>
+<div class="c h__t" style="top:198px">내 눈에 가장 어울리는<br><em>인생 쌍꺼풀</em> 찾은 그날</div>
+<div class="c tags" style="top:392px"><span>#자연유착재수술</span><span>#풀린쌍꺼풀</span><span>#짝눈개선</span></div>
 {hwin}
-<div class="kw" style="left:38px;top:790px"><i></i>선명한 인아웃 라인</div>
-<div class="kw" style="right:34px;top:930px"><i></i>짝눈 GOOD BYE</div>
-<div class="kw" style="left:56px;top:1110px"><i></i>풀림 걱정 NO</div>
-{star3d(600,500,120,14,7)}{spark(150,540,34)}{spark(720,760,28,'#FFE2C2')}{spark(100,1000,24)}{spark(700,1260,26)}
-<div class="c h__foot">AMOND NONHYEON · REAL STORY</div>
-</section>'''
+<div class="kw" style="left:38px;top:{eye_y-50}px"><i></i>선명한 인아웃 라인</div>
+<div class="kw" style="right:34px;top:{eye_y+90}px"><i></i>짝눈 GOOD BYE</div>
+<div class="kw" style="left:56px;top:{eye_y+230}px"><i></i>풀림 걱정 NO</div>
+{star3d(600,HT-40,120,14,7)}{spark(150,HT,34)}{spark(720,HT+200,28,'#FFE2C2')}{spark(100,HT+430,24)}{spark(710,HT+hh-40,26)}
+<div class="c h__foot" style="top:{HT+hh+58}px">AMOND NONHYEON · REAL STORY</div>
+</section>"""
 
 # ================= REAL BEFORE SELFIE =================
-fw = 430
-pf, pfh = win('pre_face', (860-fw)//2, 300, fw, AR['pre_face'], '재수술 전', z=3)
-ew = 600; ey = 300 + pfh + 40
-pe, peh = win('pre_eye', (860-ew)//2, ey, ew, AR['pre_eye'], z=3)
-by = ey + peh + 70
-pre = f'''<section class="pre" style="height:{by+520}px">
-{folder('folder_b',-30,250,160,.6,-10)}{folder('folder_c',730,420,150,.6,8)}{folder('folder_a',-50,ey+40,200,.55,-6)}{folder('folder_b',740,ey+peh-60,140,.6,8)}
-<div class="c" style="top:100px"><div class="sec__en grad" style="font-size:62px">REAL BEFORE SELFIE</div><div class="sec__ko" style="margin-top:18px">아몬드 논현 자연유착 재수술</div></div>
+W = 620; X0 = (860-W)//2; PT = 330
+pf, pfh = win('pre_face_c', X0, PT, W, AR['pre_face'], '재수술 전', z=3)
+ey = PT + pfh + 34
+pe, peh = win('pre_eye', X0, ey, W, AR['pre_eye'], z=3)
+by = ey + peh + 76
+pre = f"""<section class="pre" style="height:{by+500}px">
+{folder('folder_b',-40,260,150,.6,-10)}{folder('folder_c',750,440,140,.6,8)}{folder('folder_a',-70,ey+30,170,.55,-6)}{folder('folder_b',760,ey+peh-70,130,.6,8)}
+<div class="c" style="top:90px"><div class="sec__en grad" style="font-size:76px;line-height:1.02">REAL<br>BEFORE SELFIE</div><div class="sec__ko" style="margin-top:20px">아몬드 논현 자연유착 재수술</div></div>
 {pf}{pe}
 {box('CHECK LIST',['눈 뜰때 불편함','수술 후 풀려버린 한쪽 쌍꺼풀','양쪽이 다른 어색하고 낮은 쌍꺼풀 라인'],100,by,660)}
-<div class="c lock" style="top:{by+280}px"><small>아몬드 논현 눈재수술</small><span class="x">X</span><b>자연유착 재수술</b></div>
-{spark(780,230,30)}{spark(60,by-40,24)}{star3d(640,ey-70,80,18,6)}
-</section>'''
+<div class="c lock" style="top:{by+290}px"><small>아몬드 논현 눈성형</small><span class="x">X</span><b>자연유착 재수술</b></div>
+{spark(790,240,30)}{spark(56,by-40,24)}{star3d(X0+W-50,ey-60,80,18,6)}
+</section>"""
 
 # ================= TIME LINE =================
 EN = ['D-DAY', '1 WEEK', '2 WEEKS', '1 MONTH']
@@ -174,41 +180,50 @@ stages = [
 ]
 sgs = []
 for k, (lab, key, pts) in enumerate(stages):
-    fwin, fh = win(f'{key}_face', 44, 74, 390, AR['face'])          # 390 x 508+26
-    ewin, eh = win(f'{key}_eye', 460, 74, 356, AR['eye'])           # 356 x 131+26
+    L = (k % 2 == 0)                      # True: 얼굴 왼쪽 / False: 얼굴 오른쪽
+    fx, ex = (44, 460) if L else (426, 44)
+    fwin, fh = win(f'{key}_face', fx, 74, 390, AR['face'])
+    ewin, eh = win(f'{key}_eye', ex, 74, 356, AR['eye'])
     py = 74 + fh + 64
-    body = (f'<span class="pillw" style="left:44px;top:0">{lab}</span>'
-            f'<div class="ttl" style="left:462px;top:14px">자연유착 재수술</div>'
-            + fwin + ewin
-            + f'<div class="stg" style="left:462px;top:{74+eh+40}px">{EN[k]}</div>'
-            + folder('folder_c', 640, 74+eh+130, 160, .9, 4, 2) + folder('folder_b', 500, 74+eh+180, 110, .7, -8, 2)
-            + spark(780, 74+eh+110, 26)
+    pill = f'<span class="pillw" style="left:44px;top:0">{lab}</span>' if L else f'<span class="pillw" style="right:44px;top:0">{lab}</span>'
+    ttl = f'<div class="ttl" style="left:{ex+2}px;top:14px">자연유착 재수술</div>'
+    fa, fb = (640, 500) if L else (230, 60)
+    body = (pill + ttl + fwin + ewin
+            + f'<div class="stg" style="left:{ex+2}px;top:{74+eh+40}px">{EN[k]}</div>'
+            + folder('folder_c', fa, 74+eh+130, 160, .9, 4 if L else -4, 2) + folder('folder_b', fb, 74+eh+180, 110, .7, -8 if L else 8, 2)
+            + spark(ex+320 if L else ex+300, 74+eh+110, 26)
             + box('POINT', pts, 66, py, 728)
-            + folder('folder_b', 700, py+130, 130, .9, 6, 5))
+            + folder('folder_b', 700 if L else 20, py+130, 130, .9, 6 if L else -6, 5))
     sgs.append(f'<div class="sg" style="height:{py+210}px">{body}</div>')
-tl = f'''<section class="tl">
+tl = f"""<section class="tl">
 {folder('folder_a',-40,40,200,.5,-6,1,1.5)}{folder('folder_b',700,60,170,.5,8,1,1.5)}
-<div class="tl__head"><div class="sec__ko">아몬드 논현</div><div class="sec__en grad" style="margin-top:14px;font-size:84px">TIME LINE</div><span class="tl__tag">자연유착 재수술</span></div>
+<div class="tl__head"><div class="selfie">#SELFIE</div><div class="sec__en grad" style="font-size:70px">아몬드 논현</div><div class="sec__en grad" style="margin-top:6px;font-size:92px">TIME LINE</div><span class="tl__tag">자연유착 재수술</span></div>
 {''.join(sgs)}
-</section>'''
+</section>"""
 
 # ================= 전후 요약 =================
+BB = 44; AT = 500
 aw = 500
-aft, ah = win('ba_after', 316, 400, aw, AR['ba'], 'AFTER', z=4)      # 500 x 725+26
-bw = 270
-bef, bh = win('ba_before', 44, 400+ah-(round(bw/AR['ba'])+BAR)-60, bw, AR['ba'], 'BEFORE', z=5)
-ba = f'''<section class="ba" style="height:{400+ah+90}px">
-{folder('folder_a',-40,420,190,.6,-6,1)}{folder('folder_c',740,1100,150,.6,8,1)}{folder('folder_b',700,60,150,.55,8,1,1)}
+aft, ah = win('ba_after', 316, AT, aw, AR['ba'], 'AFTER', z=4, bar=BB)
+bw = 280
+bh0 = round(bw/AR['ba']) + BB
+bt = AT + ah - bh0 - 50
+bef, bh = win('ba_before', 36, bt, bw, AR['ba'], 'BEFORE', z=5, bar=BB)
+arrow = (f'<svg class="abs" viewBox="0 0 160 150" style="left:110px;top:{bt-200}px;width:180px;height:170px;z-index:6">'
+         f'<path d="M14 140 C 18 80, 60 36, 140 22" fill="none" stroke="{OR}" stroke-width="7" stroke-linecap="round"/>'
+         f'<path d="M112 6 L146 21 L118 46" fill="none" stroke="{OR}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+ba = f"""<section class="ba" style="height:{AT+ah+100}px">
+{folder('folder_a',-50,500,170,.55,-6,1)}{folder('folder_c',740,AT+ah-120,150,.6,8,1)}{folder('folder_b',720,40,150,.5,8,1,1)}
 <div class="c ba__arr">&#9654;&#9654;&#9654;&#9654;</div>
 <div class="c ba__q">얇고 풀린 비대칭 쌍꺼풀은<br><b>높고 선명한 인아웃 라인</b>으로 예쁨 지수 UP 🧡</div>
 <div class="c ba__nm grad">아몬드성형외과 논현</div>
 <div class="c ba__pill"><span>자연유착 재수술</span></div>
-{aft}{bef}
-{star3d(740,340,110,16,7)}{spark(90,420,34)}{spark(250,520,24,'#FFE2C2')}{spark(800,900,26)}
+{aft}{bef}{arrow}
+{star3d(744,AT-60,110,16,7)}{spark(60,AT-20,34)}{spark(800,AT+400,26)}
 </section>
-<div class="disc">※ 본 후기는 실제 환자분의 동의를 받아 게재하였으며,<br>개인에 따라 붓기·멍·비대칭 등 부작용이 발생할 수 있습니다.</div>'''
+<div class="disc">※ 본 후기는 실제 환자분의 동의를 받아 게재하였으며,<br>개인에 따라 붓기·멍·비대칭 등 부작용이 발생할 수 있습니다.</div>"""
 
-html = f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>아몬드 논현 REAL STORY - 자연유착 재수술</title>
+html = f"""<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>아몬드 논현 REAL STORY - 자연유착 재수술</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<style>{CSS}</style></head><body>{hero}{pre}{tl}{ba}</body></html>'''
+<style>{CSS}</style></head><body>{hero}{pre}{tl}{ba}</body></html>"""
 open(OUT, 'w').write(html)
