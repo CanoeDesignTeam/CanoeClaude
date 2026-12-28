@@ -13,7 +13,7 @@ AR = {'hero_after': 424/560, 'pre_face': 683/600, 'pre_eye': 574/258,
 # ---------- 로고 (영상 로고 실측: 원·마름모·ㄷ 동일 높이) ----------
 def logo_mark(w, uid):
     # viewBox 244x82 : 원(0~80) / 마름모(86~166) / ㄷ(172~244)
-    return (f'<svg viewBox="0 0 244 82" width="{w}" height="{w*82/244:.1f}" style="display:block;margin:0 auto">'
+    return (f'<svg data-name="로고 심볼" viewBox="0 0 244 82" width="{w}" height="{w*82/244:.1f}" style="display:block;margin:0 auto">'
             f'<defs><mask id="lm{uid}"><rect width="244" height="82" fill="#fff"/>'
             f'<rect x="197" y="29" width="60" height="24" rx="3" fill="#000"/></mask></defs>'
             f'<circle cx="40" cy="41" r="28" fill="none" stroke="#F3862B" stroke-width="24"/>'
@@ -36,12 +36,12 @@ def star3d(l, t, s, r=0, z=6):
         a = -math.pi/2 + i*math.pi/5; rad = 48 if i % 2 == 0 else 21
         pts.append((cx+rad*math.cos(a), cy+rad*math.sin(a)))
     f = ''.join(f'<polygon points="{cx},{cy} {pts[i][0]:.1f},{pts[i][1]:.1f} {pts[(i+1)%10][0]:.1f},{pts[(i+1)%10][1]:.1f}" fill="url(#{"sl" if i%2==0 else "sd"})"/>' for i in range(10))
-    return (f'<svg class="abs" viewBox="0 0 100 100" style="left:{l}px;top:{t}px;width:{s}px;height:{s}px;transform:rotate({r}deg);z-index:{z};filter:drop-shadow(0 8px 10px rgba(200,110,40,.35))">'
+    return (f'<svg class="abs" data-name="3D 별" viewBox="0 0 100 100" style="left:{l}px;top:{t}px;width:{s}px;height:{s}px;transform:rotate({r}deg);z-index:{z};filter:drop-shadow(0 8px 10px rgba(200,110,40,.35))">'
             '<defs><linearGradient id="sl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE3C4"/><stop offset="1" stop-color="#F5A35B"/></linearGradient>'
             '<linearGradient id="sd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F39A4C"/><stop offset="1" stop-color="#D8681C"/></linearGradient></defs>' + f + '</svg>')
 
 def spark(l, t, s, c='#fff', z=6):
-    return (f'<svg class="abs" viewBox="0 0 40 40" style="left:{l}px;top:{t}px;width:{s}px;height:{s}px;z-index:{z};filter:drop-shadow(0 2px 4px rgba(230,130,50,.4))">'
+    return (f'<svg class="abs" data-name="반짝이" viewBox="0 0 40 40" style="left:{l}px;top:{t}px;width:{s}px;height:{s}px;z-index:{z};filter:drop-shadow(0 2px 4px rgba(230,130,50,.4))">'
             f'<path d="M20 0 C21.5 13 27 18.5 40 20 C27 21.5 21.5 27 20 40 C18.5 27 13 21.5 0 20 C13 18.5 18.5 13 20 0Z" fill="{c}"/></svg>')
 
 def folder(img, l, t, w, op=1, r=0, z=1, blur=0):
@@ -210,7 +210,7 @@ bw = 280
 bh0 = round(bw/AR['ba']) + BB
 bt = AT + ah - bh0 - 50
 bef, bh = win('ba_before', 36, bt, bw, AR['ba'], 'BEFORE', z=5, bar=BB)
-arrow = (f'<svg class="abs" viewBox="0 0 160 150" style="left:110px;top:{bt-200}px;width:180px;height:170px;z-index:6">'
+arrow = (f'<svg class="abs" data-name="화살표" viewBox="0 0 160 150" style="left:110px;top:{bt-200}px;width:180px;height:170px;z-index:6">'
          f'<path d="M14 140 C 18 80, 60 36, 140 22" fill="none" stroke="{OR}" stroke-width="7" stroke-linecap="round"/>'
          f'<path d="M112 6 L146 21 L118 46" fill="none" stroke="{OR}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 ba = f"""<section class="ba" style="height:{AT+ah+100}px">

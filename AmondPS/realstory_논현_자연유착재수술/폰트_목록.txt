@@ -1,0 +1,12 @@
+[아몬드 논현 리얼스토리 - 자연유착 재수술 / 사용 폰트]
+
+1. G마켓 산스 (Gmarket Sans) Bold / Medium
+   - 타이틀, 해시태그, 키워드 라벨, REAL BEFORE SELFIE, TIME LINE, 체크리스트·POINT 문구, BEFORE/AFTER 탭, 전후 문구
+   - 무료 배포: G마켓 산스 공식 배포처 (상업적 이용 가능)
+
+2. 프리텐다드 (Pretendard)
+   - 하단 고지 문구
+   - 무료 배포: github.com/orioncactus/pretendard (SIL OFL)
+
+※ PSD의 텍스트는 이미지(픽셀) 레이어로 들어가 있습니다. 문구를 수정할 때는 위 폰트로 다시 입력해 주세요.
+※ 주요 컬러: 포인트 오렌지 #F3872A / 배경 크림 #FDF2E1 / 로고 #F3862B

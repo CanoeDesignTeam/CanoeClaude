@@ -13,17 +13,18 @@ const {chromium}=require('playwright');const fs=require('fs');const path=require
   const zOf=(el,root)=>{let z=0,pos=0;for(let e=el;e&&e!==root;e=e.parentElement){const cs=getComputedStyle(e);if(cs.position!=='static'&&!pos)pos=1;if(cs.zIndex!=='auto'){z=parseInt(cs.zIndex);pos=1;}}return [z,pos]};
   let id=0;const res=[];
   const nameOf=el=>{const t=el.innerText&&el.innerText.trim().replace(/\s+/g,' ');
+   if(el.dataset&&el.dataset.name)return el.dataset.name;
    if(el.tagName==='IMG')return '이미지 '+el.getAttribute('src').split('/').pop();
    const i=el.querySelector('i[style*="background-image"]');if(i)return '사진 '+i.style.backgroundImage.split('/').pop().replace(/["')]/g,'');
    if(t)return t.slice(0,28);return (el.tagName.toLowerCase()==='svg'?'도형 ':'')+(el.getAttribute('class')||el.tagName.toLowerCase())};
-  const names={hero:'01 히어로',rbs:'02 Real Before Selfie',tl:'03 Time Line',cl:'04 전후 요약',disc:'05 하단 고지'};
+  const names={hero:'01 히어로',rbs:'02 Real Before Selfie',pre:'02 Real Before Selfie',tl:'03 Time Line',cl:'04 전후 요약',ba:'04 전후 요약',disc:'05 하단 고지'};
   [...document.body.children].forEach((sec,si)=>{
    if(sec.tagName==='SCRIPT'||sec.tagName==='STYLE')return;
    const cls=(sec.getAttribute('class')||'').split(' ');const gname=names[cls.find(c=>names[c])]||('섹션 '+(si+1));
    sec.dataset.lid='L'+(id++);const layers=[{lid:sec.dataset.lid,bg:1,name:'배경',z:-1e6,pos:0,dom:-1}];
    if(!ownText(sec)){const out=[];const walk=el=>{for(const c of el.children){if(['STYLE','BR'].includes(c.tagName))continue;
       const atomic=ownText(c)||painted(c)||c.children.length===0;if(atomic)out.push(c);else walk(c);}};walk(sec);
-    out.forEach((el,k)=>{el.dataset.lid='L'+(id++);const [z,pos]=zOf(el,sec);const sg=el.closest('.sg');const sub=sg?(sg.querySelector('.sg__en').innerText.trim()):(el.closest('.tl__head')?'헤더':'');layers.push({lid:el.dataset.lid,bg:0,name:nameOf(el),z,pos,dom:k,sub});});}
+    out.forEach((el,k)=>{el.dataset.lid='L'+(id++);const [z,pos]=zOf(el,sec);const sg=el.closest('.sg');const sgl=sg&&sg.querySelector('.sg__en, .pillw');const sub=sg?(sgl?sgl.innerText.trim():'단계'):(el.closest('.tl__head')?'헤더':'');layers.push({lid:el.dataset.lid,bg:0,name:nameOf(el),z,pos,dom:k,sub});});}
    else layers[0].name='하단 고지';
    layers.sort((a,b)=>a.z-b.z||a.pos-b.pos||a.dom-b.dom);
    const r=sec.getBoundingClientRect();res.push({name:gname,top:r.top+scrollY,height:r.height,layers});
