@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css">
+<title>아몽PICK 카카오플친 메시지 광고 v3 (800×600)</title>
+<style>
+@font-face{font-family:'BHS';src:url('fonts/BlackHanSans-Regular.ttf') format('truetype');}
+html,body{width:800px;height:600px;}
+.canvas{width:800px;height:600px;background:linear-gradient(160deg,#FFFFFF 0%,#F6F0E0 38%,#B597DF 100%);overflow:hidden;}
+.emoji{font-family:'Noto Color Emoji';font-style:normal;}
+.halo{right:-120px;top:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(181,151,223,.8) 0%,rgba(181,151,223,.3) 55%,rgba(181,151,223,0) 72%);z-index:0;}
+
+.logo{top:34px;left:40px;width:70px;z-index:3;}
+.kicker{top:30px;left:126px;height:30px;padding:0 14px;border-radius:999px;background:var(--orchid);color:var(--white);font:800 17px/30px 'Pretendard';font-style:italic;letter-spacing:-.01em;white-space:nowrap;z-index:3;}
+.best{top:78px;left:38px;z-index:3;color:var(--purple);font:400 60px/1 'BHS';letter-spacing:-.02em;word-spacing:-.12em;white-space:nowrap;}
+.head{top:150px;left:40px;z-index:3;color:var(--ink);font:400 50px/1 'BHS';letter-spacing:-.03em;word-spacing:-.14em;white-space:nowrap;}
+.head em{font-style:normal;color:var(--purple);}
+.head .emoji{font-size:38px;margin-left:12px;vertical-align:4px;}
+.desc{top:214px;left:42px;z-index:3;color:rgba(0,0,0,.72);font:500 19px/1.45 'Pretendard';letter-spacing:-.03em;white-space:nowrap;}
+.desc b{font-weight:800;color:var(--purple);}
+
+.among{right:34px;top:40px;width:150px;z-index:5;filter:drop-shadow(0 10px 12px rgba(95,74,139,.3));transform:rotate(-30deg);}
+
+.photo{left:28px;right:28px;top:288px;height:284px;border-radius:30px;padding:7px;background:var(--white);z-index:3;
+  box-shadow:0 16px 32px rgba(95,74,139,.25);}
+.photo .ph{height:100%;border-radius:24px;}
+.photo .ph img{object-position:50% 46%;filter:saturate(1.1);}
+.photo .tag{position:absolute;left:24px;top:22px;z-index:4;height:34px;padding:0 16px;border-radius:999px;background:var(--purple);color:var(--white);font:800 17px/34px 'Pretendard';letter-spacing:.02em;}
+
+.spk{z-index:3;height:auto;}
+.twinkle{z-index:4;filter:drop-shadow(0 0 6px rgba(255,255,255,.95)) drop-shadow(0 0 10px rgba(181,151,223,.9));}
+.twinkle svg{width:100%;height:100%;display:block;}
+</style></head>
+<body><div class="canvas">
+  <div class="abs halo"></div>
+
+  <img class="abs logo" src="img/sym_main.png" alt="아몬드성형외과">
+  <span class="abs kicker">아몽PICK!</span>
+  <div class="abs best">이달의 BEST CASE!</div>
+  <div class="abs head">이 눈, <em>자랑 좀 할게요</em><span class="emoji">👀💗</span></div>
+  <div class="abs desc">매월 공개하는 <b>아몬드의 예쁜눈</b>, 이달의 주인공을 만나보세요</div>
+
+  <img class="abs among" src="img/among_jump.png" alt="아몽이">
+  <svg class="abs spk" style="left:540px;top:60px;width:22px" viewBox="0 0 24 24"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z" fill="#B597DF"/></svg>
+  <svg class="abs spk" style="left:572px;top:30px;width:12px" viewBox="0 0 24 24"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z" fill="#5F4A8B"/></svg>
+
+  <div class="abs photo"><span class="tag">AFTER</span><div class="ph"><img src="img/d_after.jpg" alt="수술 후 눈"></div></div>
+  <div class="abs twinkle" style="left:132px;top:392px;width:28px;height:28px"><svg viewBox="0 0 24 24"><path d="M12 0C12.6 8 16 11.4 24 12 16 12.6 12.6 16 12 24 11.4 16 8 12.6 0 12 8 11.4 11.4 8 12 0Z" fill="#FFFFFF"/></svg></div>
+  <div class="abs twinkle" style="left:126px;top:446px;width:12px;height:12px"><svg viewBox="0 0 24 24"><path d="M12 0C12.6 8 16 11.4 24 12 16 12.6 12.6 16 12 24 11.4 16 8 12.6 0 12 8 11.4 11.4 8 12 0Z" fill="#FFFFFF"/></svg></div>
+  <div class="abs twinkle" style="left:662px;top:380px;width:28px;height:28px"><svg viewBox="0 0 24 24"><path d="M12 0C12.6 8 16 11.4 24 12 16 12.6 12.6 16 12 24 11.4 16 8 12.6 0 12 8 11.4 11.4 8 12 0Z" fill="#FFFFFF"/></svg></div>
+  <div class="abs twinkle" style="left:684px;top:434px;width:12px;height:12px"><svg viewBox="0 0 24 24"><path d="M12 0C12.6 8 16 11.4 24 12 16 12.6 12.6 16 12 24 11.4 16 8 12.6 0 12 8 11.4 11.4 8 12 0Z" fill="#FFFFFF"/></svg></div>
+</div></body></html>
