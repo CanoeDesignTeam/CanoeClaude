@@ -7,7 +7,7 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else 'index.html'
 OR, OR2, HL, BG, INK = '#F3872A', '#F7A25A', '#EE9548', '#FDF2E1', '#4A3F38'
 
 # 이미지 원본 비율 (가로/세로) — 창 크기를 이 비율에 맞춰 사진이 잘리지 않게
-AR = {'hero_after': 564/735, 'pre_face': 683/600, 'pre_eye': 574/258,
+AR = {'hero_after': 424/560, 'pre_face': 683/600, 'pre_eye': 574/258,
       'face': 567/738, 'eye': 864/317, 'ba': 508/737}
 
 # ---------- 로고 (영상 로고 실측: 원·마름모·ㄷ 동일 높이) ----------
@@ -17,7 +17,7 @@ def logo_mark(w, uid):
             f'<defs><mask id="lm{uid}"><rect width="244" height="82" fill="#fff"/>'
             f'<rect x="197" y="29" width="60" height="24" rx="3" fill="#000"/></mask></defs>'
             f'<circle cx="40" cy="41" r="28" fill="none" stroke="#F3862B" stroke-width="24"/>'
-            f'<g transform="rotate(45 126 41)"><path fill="#E2741A" fill-rule="evenodd" d="'
+            f'<g transform="rotate(45 126 41)"><path fill="#F3862B" fill-rule="evenodd" d="'
             f'M103 10 h46 a8 8 0 0 1 8 8 v46 a8 8 0 0 1 -8 8 h-46 a8 8 0 0 1 -8 -8 v-46 a8 8 0 0 1 8 -8 Z '
             f'M116.5 31.5 h19 v19 h-19 Z"/></g>'
             f'<rect x="172" y="6" width="72" height="70" rx="7" fill="#F3862B" mask="url(#lm{uid})"/></svg>')
@@ -77,13 +77,13 @@ section{{position:relative;overflow:hidden;background:
 .win__x::after{{transform:rotate(-45deg)}}
 .win__tab{{position:absolute;left:50%;top:3px;transform:translateX(-50%);background:{OR};color:#fff;border:1.5px solid #fff;border-radius:999px;font:500 14px/1 'Gmarket';padding:4px 16px 3px;letter-spacing:.02em;white-space:nowrap}}
 .win i{{display:block;width:100%;background-size:100% 100%}}
-.win__tab--lg{{top:5px;font-size:24px;padding:7px 26px 5px;border-width:2px}}
+.win__tab--lg{{top:50%;transform:translate(-50%,-44%);background:none;border:0;padding:0;font:700 30px/1 'Gmarket';letter-spacing:.06em;text-shadow:0 1px 3px rgba(190,90,20,.45)}}
 .win--lg .win__x{{top:9px;right:10px;width:22px;height:22px}}
 .win--lg .win__x::before,.win--lg .win__x::after{{left:4px;top:8.5px;width:11px;height:2px}}
 .box{{position:absolute;background:#FFF8EE;border:3px solid #F8B072;border-radius:24px;box-shadow:7px 7px 0 {OR};padding:42px 30px 26px 34px}}
-.box__tab{{position:absolute;left:28px;top:-22px;background:{OR};color:#fff;border-radius:999px;font:500 20px/1 'Gmarket';padding:11px 22px 9px}}
+.box__tab{{position:absolute;left:28px;top:-24px;background:{OR};color:#fff;border-radius:999px;font:500 24px/1 'Gmarket';padding:11px 22px 9px}}
 .box ul{{list-style:none}}
-.box li{{position:relative;padding-left:40px;font:700 24px/1.75 'Gmarket';color:{HL};letter-spacing:-.045em;white-space:nowrap}}
+.box li{{position:relative;padding-left:40px;font:700 27px/1.72 'Gmarket';color:{HL};letter-spacing:-.045em;white-space:nowrap}}
 .box li::before{{content:"";position:absolute;left:4px;top:12px;width:15px;height:8px;border-left:3px solid {OR2};border-bottom:3px solid {OR2};transform:rotate(-45deg)}}
 .grad{{background:linear-gradient(#F7B36C,{OR});-webkit-background-clip:text;color:transparent}}
 
@@ -93,81 +93,82 @@ section{{position:relative;overflow:hidden;background:
  linear-gradient(rgba(255,255,255,.75) 2px,transparent 2px) 0 0/215px 215px,
  linear-gradient(90deg,rgba(255,255,255,.75) 2px,transparent 2px) 0 0/215px 215px,
  linear-gradient(180deg,#FFF6EA,{BG} 45%,#FCE6CC)}}
-.h__sub{{top:226px;font:500 27px/1 'Gmarket';color:{INK};letter-spacing:-.05em}}
+.h__sub{{top:226px;font:500 33px/1 'Gmarket';color:{INK};letter-spacing:-.05em}}
 .h__sub b{{color:{OR};font-weight:700}}
-.h__t{{top:276px;font:700 58px/1.3 'Gmarket';color:#1c1714;letter-spacing:-.065em}}
+.h__t{{top:276px;font:700 68px/1.28 'Gmarket';color:#1c1714;letter-spacing:-.065em}}
 .h__t em{{font-style:normal;display:inline-block;background:{OR};color:#fff;padding:6px 14px 0;line-height:1.08;box-shadow:0 6px 14px rgba(214,110,30,.25);margin-right:4px}}
 .tags{{top:470px;display:flex;justify-content:center;gap:10px}}
-.tags span{{background:#fff;border:2px solid #F8B072;border-radius:999px;padding:10px 18px 8px;font:700 20px/1 'Gmarket';color:{HL};letter-spacing:-.04em}}
-.kw{{position:absolute;z-index:6;display:flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:12px 20px 10px 14px;font:700 22px/1 'Gmarket';color:#2a211c;letter-spacing:-.05em;box-shadow:0 8px 18px rgba(214,120,40,.2);white-space:nowrap}}
+.tags span{{background:#fff;border:2px solid #F8B072;border-radius:999px;padding:12px 20px 9px;font:700 26px/1 'Gmarket';color:{HL};letter-spacing:-.04em}}
+.kw{{position:absolute;z-index:6;display:flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:13px 22px 11px 14px;font:700 27px/1 'Gmarket';color:#2a211c;letter-spacing:-.05em;box-shadow:0 8px 18px rgba(214,120,40,.2);white-space:nowrap}}
 .kw i{{width:24px;height:24px;border-radius:50%;background:{OR};flex:none;position:relative}}
 .kw i::after{{content:"";position:absolute;left:7px;top:6px;width:9px;height:5px;border-left:2.5px solid #fff;border-bottom:2.5px solid #fff;transform:rotate(-45deg)}}
-.h__foot{{top:1346px;font:700 17px/1 'Gmarket';color:{OR};letter-spacing:.28em}}
+.h__foot{{top:1346px;font:700 21px/1 'Gmarket';color:{OR};letter-spacing:.28em}}
 
 /* REAL BEFORE SELFIE */
 .pre{{height:1720px}}
 .sec__en{{font:700 72px/1 'Gmarket';letter-spacing:-.03em}}
-.sec__ko{{font:500 26px/1 'Gmarket';color:{INK};letter-spacing:-.04em}}
+.sec__ko{{font:500 31px/1 'Gmarket';color:{INK};letter-spacing:-.04em}}
 .flab{{display:inline-block;background:{OR};color:#fff;font:700 28px/1 'Gmarket';padding:13px 24px 10px;letter-spacing:-.05em;border-radius:4px}}
-.lock{{font:700 46px/1.4 'Gmarket';color:#1c1714;letter-spacing:-.05em}}
-.lock small{{display:block;font:500 34px/1 'Gmarket';color:{INK};margin-bottom:8px}}
-.lock .x{{display:block;font:500 40px/1 'Gmarket';color:{OR};margin:12px 0 8px}}
-.lock b{{color:{OR}}}
+.lock{{font:700 54px/1.4 'Gmarket';color:#fff;letter-spacing:-.05em}}
+.lock small{{display:block;font:500 40px/1 'Gmarket';color:#fff;margin-bottom:8px}}
+.lock .x{{display:block;font:500 46px/1 'Gmarket';color:#FFE2C2;margin:12px 0 8px}}
+.lock b{{color:#fff}}
+.pre{{background:{OR} !important}}
+.pre .box{{border-color:#fff;box-shadow:8px 8px 0 #D9671A}}
 
 /* TIME LINE */
 .tl{{padding:110px 0 30px}}
 .tl__head{{text-align:center;position:relative;z-index:3}}
-.tl__tag{{display:inline-block;margin-top:22px;background:{OR};color:#fff;font:700 30px/1 'Gmarket';padding:13px 26px 10px;letter-spacing:-.05em}}
+.tl__tag{{display:inline-block;margin-top:26px;background:{OR};color:#fff;font:700 42px/1 'Gmarket';padding:16px 32px 12px;letter-spacing:-.05em}}
 .sg{{position:relative;margin-top:70px}}
-.pillw{{position:absolute;background:#fff;border-radius:999px;font:700 25px/1 'Gmarket';padding:12px 26px 10px;color:#1d1d1d;letter-spacing:-.04em;box-shadow:0 4px 10px rgba(214,120,40,.12)}}
-.ttl{{position:absolute;font:700 29px/1 'Gmarket';color:#141414;letter-spacing:-.045em}}
+.pillw{{position:absolute;background:#fff;border-radius:999px;font:700 30px/1 'Gmarket';padding:12px 26px 10px;color:#1d1d1d;letter-spacing:-.04em;box-shadow:0 4px 10px rgba(214,120,40,.12)}}
+.ttl{{position:absolute;font:700 33px/1 'Gmarket';color:#141414;letter-spacing:-.045em}}
 .stg{{position:absolute;font:700 60px/1 'Gmarket';letter-spacing:-.03em;color:transparent;-webkit-text-stroke:2px #F6B777;z-index:1}}
 
-.selfie{{position:absolute;left:600px;top:-62px;transform:rotate(8deg);background:#fff;border:2.5px solid {OR};color:{OR};border-radius:999px;font:700 26px/1 'Gmarket';padding:11px 22px 8px;letter-spacing:.02em;box-shadow:4px 4px 0 #F8B072;z-index:5}}
+.selfie{{position:absolute;left:620px;top:-58px;transform:rotate(8deg);background:#fff;border:2.5px solid {OR};color:{OR};border-radius:999px;font:700 26px/1 'Gmarket';padding:11px 22px 8px;letter-spacing:.02em;box-shadow:4px 4px 0 #F8B072;z-index:5}}
 /* 전후 요약 */
 .ba{{height:1420px}}
-.ba__arr{{top:50px;font:700 34px/1 'Gmarket';color:{OR};letter-spacing:-.12em}}
-.ba__q{{top:110px;font:500 34px/1.5 'Gmarket';color:{INK};letter-spacing:-.05em}}
+.ba__arr{{top:50px;font:700 40px/1 'Gmarket';color:{OR};letter-spacing:-.12em}}
+.ba__q{{top:116px;font:500 39px/1.48 'Gmarket';color:{INK};letter-spacing:-.05em}}
 .ba__q b{{color:{OR};font-weight:700}}
-.ba__nm{{top:250px;font:700 76px/1 'Gmarket';letter-spacing:-.06em}}
-.ba__pill{{top:354px}}
-.ba__pill span{{display:inline-block;background:linear-gradient({OR2},{OR});color:#fff;border-radius:18px;padding:20px 46px 16px;font:700 40px/1 'Gmarket';letter-spacing:-.05em;box-shadow:0 8px 18px rgba(214,110,30,.28)}}
+.ba__nm{{top:268px;font:700 86px/1 'Gmarket';letter-spacing:-.06em}}
+.ba__pill{{top:384px}}
+.ba__pill span{{display:inline-block;background:linear-gradient({OR2},{OR});color:#fff;border-radius:18px;padding:22px 50px 17px;font:700 46px/1 'Gmarket';letter-spacing:-.05em;box-shadow:0 8px 18px rgba(214,110,30,.28)}}
 .cap{{position:absolute;z-index:7;font:700 21px/1.5 'Gmarket';letter-spacing:-.06em;text-align:center}}
-.disc{{padding:28px 40px 34px;background:#F7D3AE;color:#7a5536;font-size:16px;line-height:1.6;text-align:center}}
+.disc{{padding:28px 40px 34px;background:#F7D3AE;color:#7a5536;font-size:19px;line-height:1.6;text-align:center}}
 '''
 
 # ================= HERO =================
-hw = 470; HT = 470
-hwin, hh = win('hero_after_c', 195, HT, hw, AR['hero_after'], 'AFTER', z=4)   # 470 x 612+26
-eye_y = HT + 26 + round(330*hw/564)
+hw = 470; HT = 520
+hwin, hh = win('hero_after_c', 195, HT, hw, AR['hero_after'], 'AFTER', z=4, bar=50)   # 470 x 612+26
+eye_y = HT + 50 + round((330-20)*hw/424)
 hero = f"""<section class="hero" style="height:{HT+hh+130}px">
 {folder('folder_a',-60,HT+30,210,.55,-8,1,1.5)}{folder('folder_c',720,HT-10,170,.55,10,1,1.5)}
 {folder('folder_b',700,HT+hh-90,190,.5,6,1,2)}{folder('folder_c',-30,HT+hh-60,160,.45,-6,1,2)}
-<div class="abs" style="left:0;right:0;top:58px">{logo(176, False)}</div>
+<div class="abs" style="left:0;right:0;top:56px">{logo(180, False)}</div>
 <div class="c h__sub" style="top:150px">풀림 걱정 없이, <b>내 눈에 찰떡</b>으로!</div>
-<div class="c h__t" style="top:198px">내 눈에 가장 어울리는<br><em>인생 쌍꺼풀</em> 찾은 그날</div>
-<div class="c tags" style="top:392px"><span>#자연유착재수술</span><span>#풀린쌍꺼풀</span><span>#짝눈개선</span></div>
+<div class="c h__t" style="top:204px">내 눈에 가장 어울리는<br><em>인생 쌍꺼풀</em> 찾은 그날</div>
+<div class="c tags" style="top:428px"><span>#자연유착재수술</span><span>#풀린쌍꺼풀</span><span>#짝눈개선</span></div>
 {hwin}
-<div class="kw" style="left:38px;top:{eye_y-50}px"><i></i>선명한 인아웃 라인</div>
-<div class="kw" style="right:34px;top:{eye_y+90}px"><i></i>짝눈 GOOD BYE</div>
-<div class="kw" style="left:56px;top:{eye_y+230}px"><i></i>풀림 걱정 NO</div>
+<div class="kw" style="left:22px;top:{HT+120}px"><i></i>선명한 인아웃 라인</div>
+<div class="kw" style="right:22px;top:{HT+210}px"><i></i>짝눈 GOOD BYE</div>
+<div class="kw" style="left:40px;top:{HT+560}px"><i></i>풀림 걱정 NO</div>
 {star3d(600,HT-40,120,14,7)}{spark(150,HT,34)}{spark(720,HT+200,28,'#FFE2C2')}{spark(100,HT+430,24)}{spark(710,HT+hh-40,26)}
 <div class="c h__foot" style="top:{HT+hh+58}px">AMOND NONHYEON · REAL STORY</div>
 </section>"""
 
 # ================= REAL BEFORE SELFIE =================
-W = 620; X0 = (860-W)//2; PT = 330
-pf, pfh = win('pre_face_c', X0, PT, W, AR['pre_face'], '재수술 전', z=3)
+W = 620; X0 = (860-W)//2; PT = 350
+pf, pfh = win('pre_face_c', X0, PT, W, AR['pre_face'], '재수술 전', z=3, bar=50)
 ey = PT + pfh + 34
 pe, peh = win('pre_eye', X0, ey, W, AR['pre_eye'], z=3)
 by = ey + peh + 76
-pre = f"""<section class="pre" style="height:{by+500}px">
-{folder('folder_b',-40,260,150,.6,-10)}{folder('folder_c',750,440,140,.6,8)}{folder('folder_a',-70,ey+30,170,.55,-6)}{folder('folder_b',760,ey+peh-70,130,.6,8)}
-<div class="c" style="top:90px"><div class="sec__en grad" style="font-size:76px;line-height:1.02">REAL<br>BEFORE SELFIE</div><div class="sec__ko" style="margin-top:20px">아몬드 논현 자연유착 재수술</div></div>
+pre = f"""<section class="pre" style="height:{by+560}px">
+<div class="c" style="top:90px"><div class="sec__en" style="font-size:80px;line-height:1.02;color:#fff">REAL<br>BEFORE SELFIE</div><div class="sec__ko" style="margin-top:22px;color:#fff">아몬드 논현 자연유착 재수술</div></div>
 {pf}{pe}
 {box('CHECK LIST',['눈 뜰때 불편함','수술 후 풀려버린 한쪽 쌍꺼풀','양쪽이 다른 어색하고 낮은 쌍꺼풀 라인'],100,by,660)}
-<div class="c lock" style="top:{by+290}px"><small>아몬드 논현 눈성형</small><span class="x">X</span><b>자연유착 재수술</b></div>
-{spark(790,240,30)}{spark(56,by-40,24)}{star3d(X0+W-50,ey-60,80,18,6)}
+<div class="c lock" style="top:{by+300}px"><small>아몬드 논현 눈성형</small><span class="x">X</span><b>자연유착 재수술</b></div>
+{spark(790,240,30)}{spark(56,by-40,24)}{star3d(X0+W-50,ey-60,80,18,6)}{spark(30,700,28)}{spark(800,1100,22)}
 </section>"""
 
 # ================= TIME LINE =================
@@ -197,12 +198,12 @@ for k, (lab, key, pts) in enumerate(stages):
     sgs.append(f'<div class="sg" style="height:{py+210}px">{body}</div>')
 tl = f"""<section class="tl">
 {folder('folder_a',-40,40,200,.5,-6,1,1.5)}{folder('folder_b',700,60,170,.5,8,1,1.5)}
-<div class="tl__head"><div class="selfie">#SELFIE</div><div class="sec__en grad" style="font-size:70px">아몬드 논현</div><div class="sec__en grad" style="margin-top:6px;font-size:92px">TIME LINE</div><span class="tl__tag">자연유착 재수술</span></div>
+<div class="tl__head"><div class="selfie">#SELFIE</div><div class="sec__en grad" style="font-size:104px">아몬드 논현</div><div class="sec__en grad" style="margin-top:8px;font-size:104px">TIME LINE</div><span class="tl__tag">자연유착 재수술</span></div>
 {''.join(sgs)}
 </section>"""
 
 # ================= 전후 요약 =================
-BB = 44; AT = 500
+BB = 50; AT = 540
 aw = 500
 aft, ah = win('ba_after', 316, AT, aw, AR['ba'], 'AFTER', z=4, bar=BB)
 bw = 280
