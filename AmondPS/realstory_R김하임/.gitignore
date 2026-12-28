@@ -6,3 +6,5 @@ hero/img/*.jpg
 hero/*.png
 bg_options/img/*.jpg
 bg_options/*.png
+story/img/cl_*
+story/*.png
